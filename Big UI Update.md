@@ -1,8 +1,14 @@
 # Big UI Update — Plan
 
-**Goal.** One app named **DnD_DM_Toolkit**: a single MonoGame (DesktopGL) window
-that hosts every existing console tool as a UI screen. The console programs
-keep working unchanged; the GUI reuses the same logic code.
+**Goal.** One app named **DnD_DM_Toolkit**: a single MonoGame (DesktopGL)
+window that hosts every tool as a UI screen.
+
+**Architecture (one project, not six).** Instead of six separate console
+csproj files, there is **one** root csproj that compiles all tool code.
+Tool code lives in its own folder (`Dice_Roller/`, …) but has **no**
+per-tool csproj. There is a single `conf/` at the root. The app is the
+only entry point — the six `Program.Main` methods are dropped; each tool's
+logic becomes a module/screen inside the GUI.
 
 **Style.** D&D rule book: parchment panels, dark ink text, gold/red accents,
 serif-feel headings, ornate border frames. The UI library ships this theme as
@@ -24,6 +30,9 @@ the default so every screen looks consistent without per-screen work.
 `RPG_Game/` is a "Hello, World!" skeleton — not a tool. Either delete it or
 leave it out of the GUI. (Not counted above.)
 
+The `Program.cs`/`UI.cs` (Entry + Console-coupled part) are the pieces that
+get deleted in the restructure; the `Logic` column is what survives.
+
 **Coupling pattern found in every tool.** Logic classes call
 `Console.WriteLine` directly and read static `Options` classes
 (e.g. `Dice.Roll_Dice()` prints its own result and reads
@@ -32,28 +41,34 @@ leave it out of the GUI. (Not counted above.)
 1. **Extract the decision, inject the report.** Each method that today
    computes-and-prints becomes a method that *returns data*
    (a result record) and never touches `Console`.
-2. **Keep the console app working.** `Program.cs`/`UI.cs` keep their
-   behavior; they just consume the returned data now. CLI flags
-   (`--help`, `-d`, `--carac`, …) and French output stay identical.
-3. **The GUI consumes the same data.** A screen calls the same logic
-   and renders the result with the UI library.
+2. **Drop the console front-end.** `Program.cs`/`UI.cs` are removed (the
+   six `Main` methods go away — one assembly can hold only one `Main`).
+   The logic classes are the survivors; they now only return data.
+3. **The GUI is the only front-end.** A screen calls the same logic and
+   renders the result with the UI library. There is a single app binary.
 
-This is a refactor, not a rewrite: no new repo, same folder per tool,
-no behavior change for the console build.
+This is a refactor, not a rewrite: tool code stays in its folder, one root
+project compiles it all, no new repo. The cost: no more terminal access —
+everything is reached through the app.
 
 ## 2. How we convert (order + steps)
 
 Phase order = ship value early. Each phase ends with a working app.
 
-- **Phase 0 — Shell.** New project `DnD_DM_Toolkit` (MonoGame DesktopGL,
-  net10.0, same csproj pattern as `RPG_Game_UI/RPGGame.csproj`).
+- **Phase 0 — Root project + shell.** One root csproj `DnD_DM_Toolkit.csproj`
+  (MonoGame DesktopGL, net10.0, same pattern as `RPG_Game_UI/RPGGame.csproj`).
+  It globs all tool source folders (`**/*.cs`, excluding `Program.cs`,
+  `UI.cs`, `bin/`, `obj/`). No per-tool csproj. Single `conf/` at root.
   Window 1280×720, Main Menu with 6 entries + Quit. Screen = class with
   `Update(input)` / `Draw(ui)`; a tiny `ScreenManager` stack handles
-  Esc = back. Console tools still build/publish as before.
+  Esc = back. The 6 `Program.Main` methods are dropped — the app `Main`
+  is the only entry point. Per-tool `publish.sh` and `ToolkitUI/` are
+  removed; the root has one publish.
 - **Phase 1 — UI library** (section 3). No tool logic yet.
 - **Phase 2 — Easy tools.** Dice, CR, Loot: refactor logic to return
-  data (§1 rule), add `src/Modules/DiceModule.cs` etc. in the GUI project
-  that call it. Result panels, re-roll buttons.
+  data (§1 rule); add `Modules/DiceModule.cs` etc. that call it.
+  Delete their `Program.cs`/`UI.cs` (console front-end gone).
+  Result panels, re-roll buttons.
 - **Phase 3 — NPC.** Generator forms (race/class pickers), fields for
   apparence/personnalité/motivation/intro, save/load JSON, export txt/pdf.
 - **Phase 4 — Enemy.** Search-by-CR/type browser + humanoid generator
@@ -62,53 +77,50 @@ Phase order = ship value early. Each phase ends with a working app.
   combat controls (next turn, damage/heal), save state.
   Reuse `Combat.cs` turn engine + `EnemyLoader`.
 - **Phase 6 — Polish.** Theme pass, keyboard-only nav audit,
-  `publish.sh` for the GUI app, add executables to releases.
+  root `publish.sh`, add the app executable to releases.
 
-### Project layout (kept organized)
+### Project layout (one project, tool folders as source roots)
 
 ```
 DnD_DM_Toolkit/
-  CR_Calculator/ … Loot_Generator/   # console tools, unchanged layout
-  PublishProfiles/                   # shared publish script
-  ToolkitUI/                         # NEW: the GUI app
-    ToolkitUI.csproj
-    Program.cs                       # Game entry
-    src/
-      Core/         ScreenManager.cs, Screen.cs, Input.cs, Theme.cs
-      Ui/           UiCanvas.cs (DrawText/DrawOptions/...), Widgets.cs
-      Screens/      MainMenuScreen.cs, DiceScreen.cs, ...
-      Modules/      DiceModule.cs, CrModule.cs, ...   # glue: logic -> UI data
+  DnD_DM_Toolkit.csproj      # the ONLY project; globs every tool folder
+  conf/                      # single shared config
+  Program.cs                 # app entry (Game.Main)
+  Dice_Roller/               # tool code, NO csproj inside
+    src/Dice.cs
+    ...
+  CR_Calculator/
+    src/Calculator.cs
+    ...
+  (Loot_Generator/, NPC_Generator/, Enemy_Generator/, Encouter_runner/)
+  Core/                      # app infrastructure
+    ScreenManager.cs  Screen.cs  Input.cs  Theme.cs
+  Ui/                        # the UI library (section 3)
+    UiCanvas.cs  Widgets.cs
+  Screens/                   # MainMenuScreen.cs, DiceScreen.cs, ...
+  Modules/                   # glue: tool logic -> UI data
+  PublishProfiles/           # single publish script (root level)
   Ideas.md, Big UI Update.md, README.md
 ```
 
-`ToolkitUI` references the tool projects via `<ProjectReference>` so logic
-refactors land once and both front-ends use them. Tools keep their own
-`Program` classes as entry points (multiple `Main`: disable with
-`<GenerateProgramFile>false</GenerateProgramFile>` or keep tools as
-libraries — decision in Phase 0: add
-`<OutputType>Library</OutputType>`-friendly split or reference source files
-directly; simplest robust route is `ProjectReference` + renaming each
-tool's `Main` or using an `InternalsVisibleTo`-free shared source link).
+The root csproj `<Compile>` glob is `**/*.cs`, with `Remove` for the six
+`Program.cs` (dropped `Main`s) and `**/bin/**`, `**/obj/**`, and
+`**/Exports/**` (data, not code). Each tool folder keeps its layout but
+loses its `*.csproj`, `publish.sh`, `Program.cs`, and `UI.cs`.
 
-**Chosen approach (simple + no new repo):** each console csproj gains
-nothing; the GUI csproj includes the tool logic files with
-`<Compile Include="..\Tool\src\Logic.cs" />` links, or — cleaner — each
-tool csproj adds a second target framework? **No.** Final call:
-`ToolkitUI.csproj` uses `<Compile Include="..">` links to the exact logic
-files listed in §1 (`Dice.cs`, `Calculator.cs`, `tables.cs`,
-`LootGenerator.cs`, `JsonFileReader.cs`, `HumanoidGenerator.cs`,
-`search.cs`, `JsonReader.cs`, `Enemy/*.cs`, `Combat.cs`, ...). Tools stay
-standalone console exes; GUI compiles the same sources. No csproj surgery
-on the tools.
+**Chosen approach (simple + no new repo):** one csproj at root, tool
+folders are source-only. No `<ProjectReference>`, no `ToolkitUI/`, no
+per-tool build. Logic refactors land once and the single app uses them.
+Console front-ends are gone by design (user's call), so the multiple-`Main`
+problem vanishes — the app `Main` is the only entry point.
 
 ### Git / releases
 
-- Branch per phase (`ui/phase-0-shell`, …), PR into `main`, merge when the
+- Branch per phase (`ui/phase-0-root`, …), PR into `main`, merge when the
   phase's tools work in the GUI.
 - Repo: `https://github.com/sanjamillo2010-dotcom/DnD_DM_Toolkit`
-- v1.0 release ships console executables (already done).
-- Each phase merge can cut a release; GUI builds join releases from
-  Phase 6.
+- v1.0 release ships the old 6 console executables (already done).
+- From Phase 0 the release is a **single** app binary per platform.
 
 ## 3. In-app UI library — required functions
 
@@ -207,6 +219,16 @@ public interface IScreen
 ## 5. Non-goals
 
 - No network / online features.
-- No replacing the console tools; both front-ends coexist.
-- No content rewrite of the French strings (UI labels may be English;
-  tool output stays French until Phase 6 i18n decision).
+- The console tools are **retired** in the restructure (single app is the
+  only front-end). v1.0's released console binaries remain downloadable.
+- No content rewrite of the French strings.
+
+## 6. Naming policy
+
+- **Technical = English.** Commands, files, classes, project names:
+  `DiceRoller`, `CRCalculator`, `LootGenerator`, `NPCGenerator`,
+  `EnemyGenerator`, `EncounterRunner` (assembly names + CLI commands).
+- **In-app + console UI = French.** Every user-facing string, label,
+  prompt, and result text stays French (e.g. "Lanceur de dés").
+- **Later:** auto-translation layer (i18n) added in a future phase, so
+  the French-first UI can ship in more languages without touching logic.
