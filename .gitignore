@@ -11,3 +11,7 @@ publish/
 *.swp
 *.swo
 .DS_Store
+
+# stray built binaries at project root
+Encouter_runner/CR_Calculator
+Encouter_runner/Enemy_Generator
