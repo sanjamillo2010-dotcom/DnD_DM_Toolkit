@@ -1,0 +1,150 @@
+{
+  "id": "doppelganger",
+  "name": "Doppelganger",
+  "source": "D&D 5e 2014 (SRD 5.1)",
+  "type": "Monstrosity",
+  "subtype": "Shapechanger",
+  "size": "Medium",
+  "alignment": "Unaligned",
+  "challengeRating": 3.0,
+  "experiencePoints": 700,
+  "proficiencyBonus": 2,
+  "baseValues": {
+    "hitDice": "8d8",
+    "hitPoints": 52,
+    "hitPointsRoll": "8d8+16",
+    "armorClass": 14,
+    "speed": {
+      "walk": 30,
+      "fly": 0,
+      "swim": 0,
+      "climb": 0,
+      "burrow": 0,
+      "hover": false
+    },
+    "strength": 11,
+    "dexterity": 18,
+    "constitution": 14,
+    "intelligence": 11,
+    "wisdom": 12,
+    "charisma": 14
+  },
+  "armorClassDetails": [
+    {
+      "type": "dex",
+      "value": 14,
+      "source": ""
+    }
+  ],
+  "savingThrows": {},
+  "skills": {
+    "deception": 6,
+    "insight": 3
+  },
+  "damageVulnerabilities": [],
+  "damageResistances": [],
+  "damageImmunities": [],
+  "conditionImmunities": [
+    "charmed"
+  ],
+  "senses": {
+    "darkvision": 60,
+    "blindsight": 0,
+    "truesight": 0,
+    "tremorsense": 0,
+    "passivePerception": 11,
+    "blindBeyondRadius": false,
+    "notes": ""
+  },
+  "languages": [
+    "Common"
+  ],
+  "multiattack": {
+    "description": "The doppelganger makes two melee attacks.",
+    "sequences": [
+      [
+        {
+          "name": "Slam",
+          "count": 2,
+          "countExpression": "",
+          "type": "melee"
+        }
+      ]
+    ]
+  },
+  "attacks": [
+    {
+      "name": "Slam",
+      "description": "Melee Weapon Attack: +6 to hit, reach 5 ft., one target. Hit: 7 (1d6 + 4) bludgeoning damage.",
+      "attackType": "melee",
+      "attackKind": "weapon",
+      "attackBonus": 6,
+      "reach": 5,
+      "rangeNormal": 0,
+      "rangeLong": 0,
+      "damage": [
+        {
+          "dice": "1d6+4",
+          "type": "bludgeoning",
+          "notes": "",
+          "savingThrow": {}
+        }
+      ],
+      "damageOptions": [],
+      "savingThrow": {},
+      "usage": {},
+      "variants": []
+    }
+  ],
+  "actions": [
+    {
+      "name": "Read Thoughts",
+      "description": "The doppelganger magically reads the surface thoughts of one creature within 60 ft. of it. The effect can penetrate barriers, but 3 ft. of wood or dirt, 2 ft. of stone, 2 inches of metal, or a thin sheet of lead blocks it. While the target is in range, the doppelganger can continue reading its thoughts, as long as the doppelganger's concentration isn't broken (as if concentrating on a spell). While reading the target's mind, the doppelganger has advantage on Wisdom (Insight) and Charisma (Deception, Intimidation, and Persuasion) checks against the target.",
+      "usage": {},
+      "savingThrow": {},
+      "damage": [],
+      "damageOptions": [],
+      "variants": []
+    }
+  ],
+  "abilities": [
+    {
+      "name": "Shapechanger",
+      "description": "The doppelganger can use its action to polymorph into a Small or Medium humanoid it has seen, or back into its true form. Its statistics, other than its size, are the same in each form. Any equipment it is wearing or carrying isn't transformed. It reverts to its true form if it dies.",
+      "usage": {},
+      "savingThrow": {},
+      "damage": [],
+      "damageOptions": [],
+      "spellcasting": {}
+    },
+    {
+      "name": "Ambusher",
+      "description": "In the first round of combat, the doppelganger has advantage on attack rolls against any creature it has surprised.",
+      "usage": {},
+      "savingThrow": {},
+      "damage": [],
+      "damageOptions": [],
+      "spellcasting": {}
+    },
+    {
+      "name": "Surprise Attack",
+      "description": "If the doppelganger surprises a creature and hits it with an attack during the first round of combat, the target takes an extra 10 (3d6) damage from the attack.",
+      "usage": {},
+      "savingThrow": {},
+      "damage": [],
+      "damageOptions": [],
+      "spellcasting": {}
+    }
+  ],
+  "reactions": [],
+  "legendaryActions": [],
+  "relatedForms": [],
+  "description": "",
+  "dataQuality": {
+    "origin": "5e-bits/5e-database (SRD 5.1, 2014)",
+    "missingFields": [
+      "description"
+    ],
+    "notes": []
+  }
+}

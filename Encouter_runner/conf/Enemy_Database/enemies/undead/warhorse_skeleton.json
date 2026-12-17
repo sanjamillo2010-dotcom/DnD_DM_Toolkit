@@ -1,0 +1,103 @@
+{
+  "id": "warhorse_skeleton",
+  "name": "Warhorse Skeleton",
+  "source": "D&D 5e 2014 (SRD 5.1)",
+  "type": "Undead",
+  "subtype": "",
+  "size": "Large",
+  "alignment": "Lawful Evil",
+  "challengeRating": 0.5,
+  "experiencePoints": 100,
+  "proficiencyBonus": 2,
+  "baseValues": {
+    "hitDice": "3d10",
+    "hitPoints": 22,
+    "hitPointsRoll": "3d10+6",
+    "armorClass": 13,
+    "speed": {
+      "walk": 60,
+      "fly": 0,
+      "swim": 0,
+      "climb": 0,
+      "burrow": 0,
+      "hover": false
+    },
+    "strength": 18,
+    "dexterity": 12,
+    "constitution": 15,
+    "intelligence": 2,
+    "wisdom": 8,
+    "charisma": 5
+  },
+  "armorClassDetails": [
+    {
+      "type": "armor",
+      "value": 13,
+      "source": ""
+    }
+  ],
+  "savingThrows": {},
+  "skills": {},
+  "damageVulnerabilities": [
+    "bludgeoning"
+  ],
+  "damageResistances": [],
+  "damageImmunities": [
+    "poison"
+  ],
+  "conditionImmunities": [
+    "exhaustion",
+    "poisoned"
+  ],
+  "senses": {
+    "darkvision": 60,
+    "blindsight": 0,
+    "truesight": 0,
+    "tremorsense": 0,
+    "passivePerception": 9,
+    "blindBeyondRadius": false,
+    "notes": ""
+  },
+  "languages": [],
+  "multiattack": {
+    "description": "",
+    "sequences": []
+  },
+  "attacks": [
+    {
+      "name": "Hooves",
+      "description": "Melee Weapon Attack: +6 to hit, reach 5 ft., one target. Hit: 11 (2d6 + 4) bludgeoning damage.",
+      "attackType": "melee",
+      "attackKind": "weapon",
+      "attackBonus": 6,
+      "reach": 5,
+      "rangeNormal": 0,
+      "rangeLong": 0,
+      "damage": [
+        {
+          "dice": "2d6+4",
+          "type": "bludgeoning",
+          "notes": "",
+          "savingThrow": {}
+        }
+      ],
+      "damageOptions": [],
+      "savingThrow": {},
+      "usage": {},
+      "variants": []
+    }
+  ],
+  "actions": [],
+  "abilities": [],
+  "reactions": [],
+  "legendaryActions": [],
+  "relatedForms": [],
+  "description": "",
+  "dataQuality": {
+    "origin": "5e-bits/5e-database (SRD 5.1, 2014)",
+    "missingFields": [
+      "description"
+    ],
+    "notes": []
+  }
+}

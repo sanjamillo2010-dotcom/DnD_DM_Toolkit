@@ -1,0 +1,147 @@
+{
+  "id": "giant_spider",
+  "name": "Giant Spider",
+  "source": "D&D 5e 2014 (SRD 5.1)",
+  "type": "Beast",
+  "subtype": "",
+  "size": "Large",
+  "alignment": "Unaligned",
+  "challengeRating": 1.0,
+  "experiencePoints": 200,
+  "proficiencyBonus": 2,
+  "baseValues": {
+    "hitDice": "4d10",
+    "hitPoints": 26,
+    "hitPointsRoll": "4d10+4",
+    "armorClass": 14,
+    "speed": {
+      "walk": 30,
+      "fly": 0,
+      "swim": 0,
+      "climb": 30,
+      "burrow": 0,
+      "hover": false
+    },
+    "strength": 14,
+    "dexterity": 16,
+    "constitution": 12,
+    "intelligence": 2,
+    "wisdom": 11,
+    "charisma": 4
+  },
+  "armorClassDetails": [
+    {
+      "type": "natural",
+      "value": 14,
+      "source": ""
+    }
+  ],
+  "savingThrows": {},
+  "skills": {
+    "stealth": 7
+  },
+  "damageVulnerabilities": [],
+  "damageResistances": [],
+  "damageImmunities": [],
+  "conditionImmunities": [],
+  "senses": {
+    "darkvision": 60,
+    "blindsight": 10,
+    "truesight": 0,
+    "tremorsense": 0,
+    "passivePerception": 10,
+    "blindBeyondRadius": false,
+    "notes": ""
+  },
+  "languages": [],
+  "multiattack": {
+    "description": "",
+    "sequences": []
+  },
+  "attacks": [
+    {
+      "name": "Bite",
+      "description": "Melee Weapon Attack: +5 to hit, reach 5 ft., one creature. Hit: 7 (1d8 + 3) piercing damage, and the target must make a DC 11 Constitution saving throw, taking 9 (2d8) poison damage on a failed save, or half as much damage on a successful one. If the poison damage reduces the target to 0 hit points, the target is stable but poisoned for 1 hour, even after regaining hit points, and is paralyzed while poisoned in this way.",
+      "attackType": "melee",
+      "attackKind": "weapon",
+      "attackBonus": 5,
+      "reach": 5,
+      "rangeNormal": 0,
+      "rangeLong": 0,
+      "damage": [
+        {
+          "dice": "1d8+3",
+          "type": "piercing",
+          "notes": "",
+          "savingThrow": {}
+        }
+      ],
+      "damageOptions": [],
+      "savingThrow": {},
+      "usage": {},
+      "variants": []
+    },
+    {
+      "name": "Web",
+      "description": "Ranged Weapon Attack: +5 to hit, range 30/60 ft., one creature. Hit: The target is restrained by webbing. As an action, the restrained target can make a DC 12 Strength check, bursting the webbing on a success. The webbing can also be attacked and destroyed (AC 10; hp 5; vulnerability to fire damage; immunity to bludgeoning, poison, and psychic damage).",
+      "attackType": "ranged",
+      "attackKind": "weapon",
+      "attackBonus": 5,
+      "reach": 0,
+      "rangeNormal": 30,
+      "rangeLong": 60,
+      "damage": [],
+      "damageOptions": [],
+      "savingThrow": {},
+      "usage": {
+        "type": "recharge on roll",
+        "times": 0,
+        "dice": "1d6",
+        "minValue": 5,
+        "restTypes": []
+      },
+      "variants": []
+    }
+  ],
+  "actions": [],
+  "abilities": [
+    {
+      "name": "Spider Climb",
+      "description": "The spider can climb difficult surfaces, including upside down on ceilings, without needing to make an ability check.",
+      "usage": {},
+      "savingThrow": {},
+      "damage": [],
+      "damageOptions": [],
+      "spellcasting": {}
+    },
+    {
+      "name": "Web Sense",
+      "description": "While in contact with a web, the spider knows the exact location of any other creature in contact with the same web.",
+      "usage": {},
+      "savingThrow": {},
+      "damage": [],
+      "damageOptions": [],
+      "spellcasting": {}
+    },
+    {
+      "name": "Web Walker",
+      "description": "The spider ignores movement restrictions caused by webbing.",
+      "usage": {},
+      "savingThrow": {},
+      "damage": [],
+      "damageOptions": [],
+      "spellcasting": {}
+    }
+  ],
+  "reactions": [],
+  "legendaryActions": [],
+  "relatedForms": [],
+  "description": "",
+  "dataQuality": {
+    "origin": "5e-bits/5e-database (SRD 5.1, 2014)",
+    "missingFields": [
+      "description"
+    ],
+    "notes": []
+  }
+}

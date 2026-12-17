@@ -1,0 +1,170 @@
+{
+  "id": "knight",
+  "name": "Knight",
+  "source": "D&D 5e 2014 (SRD 5.1)",
+  "type": "Humanoid",
+  "subtype": "Any Race",
+  "size": "Medium",
+  "alignment": "Any Alignment",
+  "challengeRating": 3.0,
+  "experiencePoints": 700,
+  "proficiencyBonus": 2,
+  "baseValues": {
+    "hitDice": "8d8",
+    "hitPoints": 52,
+    "hitPointsRoll": "8d8+16",
+    "armorClass": 18,
+    "speed": {
+      "walk": 30,
+      "fly": 0,
+      "swim": 0,
+      "climb": 0,
+      "burrow": 0,
+      "hover": false
+    },
+    "strength": 16,
+    "dexterity": 11,
+    "constitution": 14,
+    "intelligence": 11,
+    "wisdom": 11,
+    "charisma": 15
+  },
+  "armorClassDetails": [
+    {
+      "type": "armor",
+      "value": 18,
+      "source": "Plate Armor"
+    }
+  ],
+  "savingThrows": {
+    "constitution": 4,
+    "wisdom": 2
+  },
+  "skills": {},
+  "damageVulnerabilities": [],
+  "damageResistances": [],
+  "damageImmunities": [],
+  "conditionImmunities": [],
+  "senses": {
+    "darkvision": 0,
+    "blindsight": 0,
+    "truesight": 0,
+    "tremorsense": 0,
+    "passivePerception": 10,
+    "blindBeyondRadius": false,
+    "notes": ""
+  },
+  "languages": [
+    "any one language (usually Common)"
+  ],
+  "multiattack": {
+    "description": "The knight makes two melee attacks.",
+    "sequences": [
+      [
+        {
+          "name": "Greatsword",
+          "count": 2,
+          "countExpression": "",
+          "type": "melee"
+        }
+      ]
+    ]
+  },
+  "attacks": [
+    {
+      "name": "Greatsword",
+      "description": "Melee Weapon Attack: +5 to hit, reach 5 ft., one target. Hit: 10 (2d6 + 3) slashing damage.",
+      "attackType": "melee",
+      "attackKind": "weapon",
+      "attackBonus": 5,
+      "reach": 5,
+      "rangeNormal": 0,
+      "rangeLong": 0,
+      "damage": [
+        {
+          "dice": "2d6+3",
+          "type": "slashing",
+          "notes": "",
+          "savingThrow": {}
+        }
+      ],
+      "damageOptions": [],
+      "savingThrow": {},
+      "usage": {},
+      "variants": []
+    },
+    {
+      "name": "Heavy Crossbow",
+      "description": "Ranged Weapon Attack: +2 to hit, range 100/400 ft., one target. Hit: 5 (1d10) piercing damage.",
+      "attackType": "ranged",
+      "attackKind": "weapon",
+      "attackBonus": 2,
+      "reach": 0,
+      "rangeNormal": 100,
+      "rangeLong": 400,
+      "damage": [
+        {
+          "dice": "1d10",
+          "type": "piercing",
+          "notes": "",
+          "savingThrow": {}
+        }
+      ],
+      "damageOptions": [],
+      "savingThrow": {},
+      "usage": {},
+      "variants": []
+    }
+  ],
+  "actions": [
+    {
+      "name": "Leadership",
+      "description": "For 1 minute, the knight can utter a special command or warning whenever a nonhostile creature that it can see within 30 ft. of it makes an attack roll or a saving throw. The creature can add a d4 to its roll provided it can hear and understand the knight. A creature can benefit from only one Leadership die at a time. This effect ends if the knight is incapacitated.",
+      "usage": {
+        "type": "recharge after rest",
+        "times": 0,
+        "dice": "",
+        "minValue": 0,
+        "restTypes": [
+          "short",
+          "long"
+        ]
+      },
+      "savingThrow": {},
+      "damage": [],
+      "damageOptions": [],
+      "variants": []
+    }
+  ],
+  "abilities": [
+    {
+      "name": "Brave",
+      "description": "The knight has advantage on saving throws against being frightened.",
+      "usage": {},
+      "savingThrow": {},
+      "damage": [],
+      "damageOptions": [],
+      "spellcasting": {}
+    }
+  ],
+  "reactions": [
+    {
+      "name": "Parry",
+      "description": "The knight adds 2 to its AC against one melee attack that would hit it. To do so, the knight must see the attacker and be wielding a melee weapon.",
+      "usage": {},
+      "savingThrow": {},
+      "damage": [],
+      "damageOptions": []
+    }
+  ],
+  "legendaryActions": [],
+  "relatedForms": [],
+  "description": "",
+  "dataQuality": {
+    "origin": "5e-bits/5e-database (SRD 5.1, 2014)",
+    "missingFields": [
+      "description"
+    ],
+    "notes": []
+  }
+}

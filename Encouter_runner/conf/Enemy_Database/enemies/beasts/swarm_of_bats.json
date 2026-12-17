@@ -1,0 +1,137 @@
+{
+  "id": "swarm_of_bats",
+  "name": "Swarm of Bats",
+  "source": "D&D 5e 2014 (SRD 5.1)",
+  "type": "Beast",
+  "subtype": "Swarm",
+  "size": "Medium",
+  "alignment": "Unaligned",
+  "challengeRating": 0.25,
+  "experiencePoints": 50,
+  "proficiencyBonus": 2,
+  "baseValues": {
+    "hitDice": "5d8",
+    "hitPoints": 22,
+    "hitPointsRoll": "5d8",
+    "armorClass": 12,
+    "speed": {
+      "walk": 0,
+      "fly": 30,
+      "swim": 0,
+      "climb": 0,
+      "burrow": 0,
+      "hover": false
+    },
+    "strength": 5,
+    "dexterity": 15,
+    "constitution": 10,
+    "intelligence": 2,
+    "wisdom": 12,
+    "charisma": 4
+  },
+  "armorClassDetails": [
+    {
+      "type": "dex",
+      "value": 12,
+      "source": ""
+    }
+  ],
+  "savingThrows": {},
+  "skills": {},
+  "damageVulnerabilities": [],
+  "damageResistances": [
+    "bludgeoning",
+    "piercing",
+    "slashing"
+  ],
+  "damageImmunities": [],
+  "conditionImmunities": [
+    "charmed",
+    "frightened",
+    "grappled",
+    "paralyzed",
+    "petrified",
+    "prone",
+    "restrained",
+    "stunned"
+  ],
+  "senses": {
+    "darkvision": 0,
+    "blindsight": 60,
+    "truesight": 0,
+    "tremorsense": 0,
+    "passivePerception": 11,
+    "blindBeyondRadius": false,
+    "notes": ""
+  },
+  "languages": [],
+  "multiattack": {
+    "description": "",
+    "sequences": []
+  },
+  "attacks": [
+    {
+      "name": "Bites",
+      "description": "Melee Weapon Attack: +4 to hit, reach 0 ft., one creature in the swarm's space. Hit: 5 (2d4) piercing damage, or 2 (1d4) piercing damage if the swarm has half of its hit points or fewer.",
+      "attackType": "melee",
+      "attackKind": "weapon",
+      "attackBonus": 4,
+      "reach": 0,
+      "rangeNormal": 0,
+      "rangeLong": 0,
+      "damage": [
+        {
+          "dice": "2d4",
+          "type": "piercing",
+          "notes": "",
+          "savingThrow": {}
+        }
+      ],
+      "damageOptions": [],
+      "savingThrow": {},
+      "usage": {},
+      "variants": []
+    }
+  ],
+  "actions": [],
+  "abilities": [
+    {
+      "name": "Echolocation",
+      "description": "The swarm can't use its blindsight while deafened.",
+      "usage": {},
+      "savingThrow": {},
+      "damage": [],
+      "damageOptions": [],
+      "spellcasting": {}
+    },
+    {
+      "name": "Keen Hearing",
+      "description": "The swarm has advantage on Wisdom (Perception) checks that rely on hearing.",
+      "usage": {},
+      "savingThrow": {},
+      "damage": [],
+      "damageOptions": [],
+      "spellcasting": {}
+    },
+    {
+      "name": "Swarm",
+      "description": "The swarm can occupy another creature's space and vice versa, and the swarm can move through any opening large enough for a Tiny bat. The swarm can't regain hit points or gain temporary hit points.",
+      "usage": {},
+      "savingThrow": {},
+      "damage": [],
+      "damageOptions": [],
+      "spellcasting": {}
+    }
+  ],
+  "reactions": [],
+  "legendaryActions": [],
+  "relatedForms": [],
+  "description": "",
+  "dataQuality": {
+    "origin": "5e-bits/5e-database (SRD 5.1, 2014)",
+    "missingFields": [
+      "description"
+    ],
+    "notes": []
+  }
+}

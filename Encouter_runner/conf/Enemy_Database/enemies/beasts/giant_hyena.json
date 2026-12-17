@@ -1,0 +1,108 @@
+{
+  "id": "giant_hyena",
+  "name": "Giant Hyena",
+  "source": "D&D 5e 2014 (SRD 5.1)",
+  "type": "Beast",
+  "subtype": "",
+  "size": "Large",
+  "alignment": "Unaligned",
+  "challengeRating": 1.0,
+  "experiencePoints": 200,
+  "proficiencyBonus": 2,
+  "baseValues": {
+    "hitDice": "6d10",
+    "hitPoints": 45,
+    "hitPointsRoll": "6d10+12",
+    "armorClass": 12,
+    "speed": {
+      "walk": 50,
+      "fly": 0,
+      "swim": 0,
+      "climb": 0,
+      "burrow": 0,
+      "hover": false
+    },
+    "strength": 16,
+    "dexterity": 14,
+    "constitution": 14,
+    "intelligence": 2,
+    "wisdom": 12,
+    "charisma": 7
+  },
+  "armorClassDetails": [
+    {
+      "type": "dex",
+      "value": 12,
+      "source": ""
+    }
+  ],
+  "savingThrows": {},
+  "skills": {
+    "perception": 3
+  },
+  "damageVulnerabilities": [],
+  "damageResistances": [],
+  "damageImmunities": [],
+  "conditionImmunities": [],
+  "senses": {
+    "darkvision": 0,
+    "blindsight": 0,
+    "truesight": 0,
+    "tremorsense": 0,
+    "passivePerception": 13,
+    "blindBeyondRadius": false,
+    "notes": ""
+  },
+  "languages": [],
+  "multiattack": {
+    "description": "",
+    "sequences": []
+  },
+  "attacks": [
+    {
+      "name": "Bite",
+      "description": "Melee Weapon Attack: +5 to hit, reach 5 ft., one target. Hit: 10 (2d6 + 3) piercing damage.",
+      "attackType": "melee",
+      "attackKind": "weapon",
+      "attackBonus": 5,
+      "reach": 5,
+      "rangeNormal": 0,
+      "rangeLong": 0,
+      "damage": [
+        {
+          "dice": "2d6+3",
+          "type": "piercing",
+          "notes": "",
+          "savingThrow": {}
+        }
+      ],
+      "damageOptions": [],
+      "savingThrow": {},
+      "usage": {},
+      "variants": []
+    }
+  ],
+  "actions": [],
+  "abilities": [
+    {
+      "name": "Rampage",
+      "description": "When the hyena reduces a creature to 0 hit points with a melee attack on its turn, the hyena can take a bonus action to move up to half its speed and make a bite attack.",
+      "usage": {},
+      "savingThrow": {},
+      "damage": [],
+      "damageOptions": [],
+      "spellcasting": {}
+    }
+  ],
+  "reactions": [],
+  "legendaryActions": [],
+  "relatedForms": [],
+  "description": "",
+  "dataQuality": {
+    "origin": "5e-bits/5e-database (SRD 5.1, 2014)",
+    "missingFields": [
+      "description"
+    ],
+    "notes": []
+  }
+}

@@ -1,0 +1,121 @@
+{
+  "id": "ogre",
+  "name": "Ogre",
+  "source": "D&D 5e 2014 (SRD 5.1)",
+  "type": "Giant",
+  "subtype": "",
+  "size": "Large",
+  "alignment": "Chaotic Evil",
+  "challengeRating": 2.0,
+  "experiencePoints": 450,
+  "proficiencyBonus": 2,
+  "baseValues": {
+    "hitDice": "7d10",
+    "hitPoints": 59,
+    "hitPointsRoll": "7d10+21",
+    "armorClass": 11,
+    "speed": {
+      "walk": 40,
+      "fly": 0,
+      "swim": 0,
+      "climb": 0,
+      "burrow": 0,
+      "hover": false
+    },
+    "strength": 19,
+    "dexterity": 8,
+    "constitution": 16,
+    "intelligence": 5,
+    "wisdom": 7,
+    "charisma": 7
+  },
+  "armorClassDetails": [
+    {
+      "type": "armor",
+      "value": 11,
+      "source": "Hide Armor"
+    }
+  ],
+  "savingThrows": {},
+  "skills": {},
+  "damageVulnerabilities": [],
+  "damageResistances": [],
+  "damageImmunities": [],
+  "conditionImmunities": [],
+  "senses": {
+    "darkvision": 60,
+    "blindsight": 0,
+    "truesight": 0,
+    "tremorsense": 0,
+    "passivePerception": 8,
+    "blindBeyondRadius": false,
+    "notes": ""
+  },
+  "languages": [
+    "Common",
+    "Giant"
+  ],
+  "multiattack": {
+    "description": "",
+    "sequences": []
+  },
+  "attacks": [
+    {
+      "name": "Greatclub",
+      "description": "Melee Weapon Attack: +6 to hit, reach 5 ft., one target. Hit: 13 (2d8 + 4) bludgeoning damage.",
+      "attackType": "melee",
+      "attackKind": "weapon",
+      "attackBonus": 6,
+      "reach": 5,
+      "rangeNormal": 0,
+      "rangeLong": 0,
+      "damage": [
+        {
+          "dice": "2d8+4",
+          "type": "bludgeoning",
+          "notes": "",
+          "savingThrow": {}
+        }
+      ],
+      "damageOptions": [],
+      "savingThrow": {},
+      "usage": {},
+      "variants": []
+    },
+    {
+      "name": "Javelin",
+      "description": "Melee or Ranged Weapon Attack: +6 to hit, reach 5 ft. or range 30/120 ft., one target. Hit: 11 (2d6 + 4) piercing damage.",
+      "attackType": "melee_or_ranged",
+      "attackKind": "weapon",
+      "attackBonus": 6,
+      "reach": 5,
+      "rangeNormal": 30,
+      "rangeLong": 120,
+      "damage": [
+        {
+          "dice": "2d6+4",
+          "type": "piercing",
+          "notes": "",
+          "savingThrow": {}
+        }
+      ],
+      "damageOptions": [],
+      "savingThrow": {},
+      "usage": {},
+      "variants": []
+    }
+  ],
+  "actions": [],
+  "abilities": [],
+  "reactions": [],
+  "legendaryActions": [],
+  "relatedForms": [],
+  "description": "",
+  "dataQuality": {
+    "origin": "5e-bits/5e-database (SRD 5.1, 2014)",
+    "missingFields": [
+      "description"
+    ],
+    "notes": []
+  }
+}

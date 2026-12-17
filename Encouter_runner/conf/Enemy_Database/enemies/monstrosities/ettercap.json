@@ -1,0 +1,192 @@
+{
+  "id": "ettercap",
+  "name": "Ettercap",
+  "source": "D&D 5e 2014 (SRD 5.1)",
+  "type": "Monstrosity",
+  "subtype": "",
+  "size": "Medium",
+  "alignment": "Neutral Evil",
+  "challengeRating": 2.0,
+  "experiencePoints": 450,
+  "proficiencyBonus": 2,
+  "baseValues": {
+    "hitDice": "8d8",
+    "hitPoints": 44,
+    "hitPointsRoll": "8d8+8",
+    "armorClass": 13,
+    "speed": {
+      "walk": 30,
+      "fly": 0,
+      "swim": 0,
+      "climb": 30,
+      "burrow": 0,
+      "hover": false
+    },
+    "strength": 14,
+    "dexterity": 15,
+    "constitution": 13,
+    "intelligence": 7,
+    "wisdom": 12,
+    "charisma": 8
+  },
+  "armorClassDetails": [
+    {
+      "type": "natural",
+      "value": 13,
+      "source": ""
+    }
+  ],
+  "savingThrows": {},
+  "skills": {
+    "perception": 3,
+    "stealth": 4,
+    "survival": 3
+  },
+  "damageVulnerabilities": [],
+  "damageResistances": [],
+  "damageImmunities": [],
+  "conditionImmunities": [],
+  "senses": {
+    "darkvision": 60,
+    "blindsight": 0,
+    "truesight": 0,
+    "tremorsense": 0,
+    "passivePerception": 13,
+    "blindBeyondRadius": false,
+    "notes": ""
+  },
+  "languages": [],
+  "multiattack": {
+    "description": "The ettercap makes two attacks: one with its bite and one with its claws.",
+    "sequences": [
+      [
+        {
+          "name": "Bite",
+          "count": 1,
+          "countExpression": "",
+          "type": "melee"
+        },
+        {
+          "name": "Claws",
+          "count": 1,
+          "countExpression": "",
+          "type": "melee"
+        }
+      ]
+    ]
+  },
+  "attacks": [
+    {
+      "name": "Bite",
+      "description": "Melee Weapon Attack: +4 to hit, reach 5 ft., one creature. Hit: 6 (1d8 + 2) piercing damage plus 4 (1d8) poison damage. The target must succeed on a DC 11 Constitution saving throw or be poisoned for 1 minute. The creature can repeat the saving throw at the end of each of its turns, ending the effect on itself on a success.",
+      "attackType": "melee",
+      "attackKind": "weapon",
+      "attackBonus": 4,
+      "reach": 5,
+      "rangeNormal": 0,
+      "rangeLong": 0,
+      "damage": [
+        {
+          "dice": "1d8+2",
+          "type": "piercing",
+          "notes": "",
+          "savingThrow": {}
+        },
+        {
+          "dice": "1d8",
+          "type": "poison",
+          "notes": "",
+          "savingThrow": {}
+        }
+      ],
+      "damageOptions": [],
+      "savingThrow": {},
+      "usage": {},
+      "variants": []
+    },
+    {
+      "name": "Claws",
+      "description": "Melee Weapon Attack: +4 to hit, reach 5 ft., one target. Hit: 7 (2d4 + 2) slashing damage.",
+      "attackType": "melee",
+      "attackKind": "weapon",
+      "attackBonus": 4,
+      "reach": 5,
+      "rangeNormal": 0,
+      "rangeLong": 0,
+      "damage": [
+        {
+          "dice": "2d4+2",
+          "type": "slashing",
+          "notes": "",
+          "savingThrow": {}
+        }
+      ],
+      "damageOptions": [],
+      "savingThrow": {},
+      "usage": {},
+      "variants": []
+    },
+    {
+      "name": "Web",
+      "description": "Ranged Weapon Attack: +4 to hit, range 30/60 ft., one Large or smaller creature. Hit: The creature is restrained by webbing. As an action, the restrained creature can make a DC 11 Strength check, escaping from the webbing on a success. The effect ends if the webbing is destroyed. The webbing has AC 10, 5 hit points, is vulnerable to fire damage and immune to bludgeoning damage.",
+      "attackType": "ranged",
+      "attackKind": "weapon",
+      "attackBonus": 4,
+      "reach": 0,
+      "rangeNormal": 30,
+      "rangeLong": 60,
+      "damage": [],
+      "damageOptions": [],
+      "savingThrow": {},
+      "usage": {
+        "type": "recharge on roll",
+        "times": 0,
+        "dice": "1d6",
+        "minValue": 5,
+        "restTypes": []
+      },
+      "variants": []
+    }
+  ],
+  "actions": [],
+  "abilities": [
+    {
+      "name": "Spider Climb",
+      "description": "The ettercap can climb difficult surfaces, including upside down on ceilings, without needing to make an ability check.",
+      "usage": {},
+      "savingThrow": {},
+      "damage": [],
+      "damageOptions": [],
+      "spellcasting": {}
+    },
+    {
+      "name": "Web Sense",
+      "description": "While in contact with a web, the ettercap knows the exact location of any other creature in contact with the same web.",
+      "usage": {},
+      "savingThrow": {},
+      "damage": [],
+      "damageOptions": [],
+      "spellcasting": {}
+    },
+    {
+      "name": "Web Walker",
+      "description": "The ettercap ignores movement restrictions caused by webbing.",
+      "usage": {},
+      "savingThrow": {},
+      "damage": [],
+      "damageOptions": [],
+      "spellcasting": {}
+    }
+  ],
+  "reactions": [],
+  "legendaryActions": [],
+  "relatedForms": [],
+  "description": "",
+  "dataQuality": {
+    "origin": "5e-bits/5e-database (SRD 5.1, 2014)",
+    "missingFields": [
+      "description"
+    ],
+    "notes": []
+  }
+}

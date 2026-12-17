@@ -1,0 +1,227 @@
+{
+  "id": "iron_golem",
+  "name": "Iron Golem",
+  "source": "D&D 5e 2014 (SRD 5.1)",
+  "type": "Construct",
+  "subtype": "",
+  "size": "Large",
+  "alignment": "Unaligned",
+  "challengeRating": 16.0,
+  "experiencePoints": 15000,
+  "proficiencyBonus": 5,
+  "baseValues": {
+    "hitDice": "20d10",
+    "hitPoints": 210,
+    "hitPointsRoll": "20d10+100",
+    "armorClass": 20,
+    "speed": {
+      "walk": 30,
+      "fly": 0,
+      "swim": 0,
+      "climb": 0,
+      "burrow": 0,
+      "hover": false
+    },
+    "strength": 24,
+    "dexterity": 9,
+    "constitution": 20,
+    "intelligence": 3,
+    "wisdom": 11,
+    "charisma": 1
+  },
+  "armorClassDetails": [
+    {
+      "type": "natural",
+      "value": 20,
+      "source": ""
+    }
+  ],
+  "savingThrows": {},
+  "skills": {},
+  "damageVulnerabilities": [],
+  "damageResistances": [],
+  "damageImmunities": [
+    "fire",
+    "poison",
+    "psychic",
+    "bludgeoning, piercing, and slashing from nonmagical weapons that aren't adamantine"
+  ],
+  "conditionImmunities": [
+    "charmed",
+    "exhaustion",
+    "frightened",
+    "paralyzed",
+    "petrified",
+    "poisoned"
+  ],
+  "senses": {
+    "darkvision": 120,
+    "blindsight": 0,
+    "truesight": 0,
+    "tremorsense": 0,
+    "passivePerception": 10,
+    "blindBeyondRadius": false,
+    "notes": ""
+  },
+  "languages": [
+    "understands the languages of its creator but can't speak"
+  ],
+  "multiattack": {
+    "description": "The golem makes two melee attacks.",
+    "sequences": [
+      [
+        {
+          "name": "Slam",
+          "count": 2,
+          "countExpression": "",
+          "type": "melee"
+        }
+      ],
+      [
+        {
+          "name": "Sword",
+          "count": 2,
+          "countExpression": "",
+          "type": "melee"
+        }
+      ],
+      [
+        {
+          "name": "Slam",
+          "count": 1,
+          "countExpression": "",
+          "type": "melee"
+        },
+        {
+          "name": "Sword",
+          "count": 1,
+          "countExpression": "",
+          "type": "melee"
+        }
+      ]
+    ]
+  },
+  "attacks": [
+    {
+      "name": "Slam",
+      "description": "Melee Weapon Attack: +13 to hit, reach 5 ft., one target. Hit: 20 (3d8 + 7) bludgeoning damage.",
+      "attackType": "melee",
+      "attackKind": "weapon",
+      "attackBonus": 13,
+      "reach": 5,
+      "rangeNormal": 0,
+      "rangeLong": 0,
+      "damage": [
+        {
+          "dice": "3d8+7",
+          "type": "bludgeoning",
+          "notes": "",
+          "savingThrow": {}
+        }
+      ],
+      "damageOptions": [],
+      "savingThrow": {},
+      "usage": {},
+      "variants": []
+    },
+    {
+      "name": "Sword",
+      "description": "Melee Weapon Attack: +13 to hit, reach 10 ft., one target. Hit: 23 (3d10 + 7) slashing damage.",
+      "attackType": "melee",
+      "attackKind": "weapon",
+      "attackBonus": 13,
+      "reach": 10,
+      "rangeNormal": 0,
+      "rangeLong": 0,
+      "damage": [
+        {
+          "dice": "3d10+7",
+          "type": "slashing",
+          "notes": "",
+          "savingThrow": {}
+        }
+      ],
+      "damageOptions": [],
+      "savingThrow": {},
+      "usage": {},
+      "variants": []
+    }
+  ],
+  "actions": [
+    {
+      "name": "Poison Breath",
+      "description": "The golem exhales poisonous gas in a 15-foot cone. Each creature in that area must make a DC 19 Constitution saving throw, taking 45 (10d8) poison damage on a failed save, or half as much damage on a successful one.",
+      "usage": {
+        "type": "recharge on roll",
+        "times": 0,
+        "dice": "1d6",
+        "minValue": 5,
+        "restTypes": []
+      },
+      "savingThrow": {
+        "ability": "constitution",
+        "dc": 19,
+        "onSuccess": "half"
+      },
+      "damage": [
+        {
+          "dice": "10d8",
+          "type": "poison",
+          "notes": "",
+          "savingThrow": {}
+        }
+      ],
+      "damageOptions": [],
+      "variants": []
+    }
+  ],
+  "abilities": [
+    {
+      "name": "Fire Absorption",
+      "description": "Whenever the golem is subjected to fire damage, it takes no damage and instead regains a number of hit points equal to the fire damage dealt.",
+      "usage": {},
+      "savingThrow": {},
+      "damage": [],
+      "damageOptions": [],
+      "spellcasting": {}
+    },
+    {
+      "name": "Immutable Form",
+      "description": "The golem is immune to any spell or effect that would alter its form.",
+      "usage": {},
+      "savingThrow": {},
+      "damage": [],
+      "damageOptions": [],
+      "spellcasting": {}
+    },
+    {
+      "name": "Magic Resistance",
+      "description": "The golem has advantage on saving throws against spells and other magical effects.",
+      "usage": {},
+      "savingThrow": {},
+      "damage": [],
+      "damageOptions": [],
+      "spellcasting": {}
+    },
+    {
+      "name": "Magic Weapons",
+      "description": "The golem's weapon attacks are magical.",
+      "usage": {},
+      "savingThrow": {},
+      "damage": [],
+      "damageOptions": [],
+      "spellcasting": {}
+    }
+  ],
+  "reactions": [],
+  "legendaryActions": [],
+  "relatedForms": [],
+  "description": "",
+  "dataQuality": {
+    "origin": "5e-bits/5e-database (SRD 5.1, 2014)",
+    "missingFields": [
+      "description"
+    ],
+    "notes": []
+  }
+}

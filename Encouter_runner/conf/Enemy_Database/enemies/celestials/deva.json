@@ -1,0 +1,228 @@
+{
+  "id": "deva",
+  "name": "Deva",
+  "source": "D&D 5e 2014 (SRD 5.1)",
+  "type": "Celestial",
+  "subtype": "",
+  "size": "Medium",
+  "alignment": "Lawful Good",
+  "challengeRating": 10.0,
+  "experiencePoints": 5900,
+  "proficiencyBonus": 4,
+  "baseValues": {
+    "hitDice": "16d8",
+    "hitPoints": 136,
+    "hitPointsRoll": "16d8+64",
+    "armorClass": 17,
+    "speed": {
+      "walk": 30,
+      "fly": 90,
+      "swim": 0,
+      "climb": 0,
+      "burrow": 0,
+      "hover": false
+    },
+    "strength": 18,
+    "dexterity": 18,
+    "constitution": 18,
+    "intelligence": 17,
+    "wisdom": 20,
+    "charisma": 20
+  },
+  "armorClassDetails": [
+    {
+      "type": "natural",
+      "value": 17,
+      "source": ""
+    }
+  ],
+  "savingThrows": {
+    "wisdom": 9,
+    "charisma": 9
+  },
+  "skills": {
+    "insight": 9,
+    "perception": 9
+  },
+  "damageVulnerabilities": [],
+  "damageResistances": [
+    "radiant",
+    "bludgeoning, piercing, and slashing from nonmagical weapons"
+  ],
+  "damageImmunities": [],
+  "conditionImmunities": [
+    "charmed",
+    "exhaustion",
+    "frightened"
+  ],
+  "senses": {
+    "darkvision": 120,
+    "blindsight": 0,
+    "truesight": 0,
+    "tremorsense": 0,
+    "passivePerception": 19,
+    "blindBeyondRadius": false,
+    "notes": ""
+  },
+  "languages": [
+    "all",
+    "telepathy 120 ft."
+  ],
+  "multiattack": {
+    "description": "The deva makes two melee attacks.",
+    "sequences": [
+      [
+        {
+          "name": "Mace",
+          "count": 2,
+          "countExpression": "",
+          "type": "melee"
+        }
+      ]
+    ]
+  },
+  "attacks": [
+    {
+      "name": "Mace",
+      "description": "Melee Weapon Attack: +8 to hit, reach 5 ft., one target. Hit: 7 (1d6 + 4) bludgeoning damage plus 18 (4d8) radiant damage.",
+      "attackType": "melee",
+      "attackKind": "weapon",
+      "attackBonus": 8,
+      "reach": 5,
+      "rangeNormal": 0,
+      "rangeLong": 0,
+      "damage": [
+        {
+          "dice": "1d6+4",
+          "type": "bludgeoning",
+          "notes": "",
+          "savingThrow": {}
+        },
+        {
+          "dice": "4d8",
+          "type": "radiant",
+          "notes": "",
+          "savingThrow": {}
+        }
+      ],
+      "damageOptions": [],
+      "savingThrow": {},
+      "usage": {},
+      "variants": []
+    }
+  ],
+  "actions": [
+    {
+      "name": "Healing Touch",
+      "description": "The deva touches another creature. The target magically regains 20 (4d8 + 2) hit points and is freed from any curse, disease, poison, blindness, or deafness.",
+      "usage": {
+        "type": "per day",
+        "times": 3,
+        "dice": "",
+        "minValue": 0,
+        "restTypes": []
+      },
+      "savingThrow": {},
+      "damage": [],
+      "damageOptions": [],
+      "variants": []
+    },
+    {
+      "name": "Change Shape",
+      "description": "The deva magically polymorphs into a humanoid or beast that has a challenge rating equal to or less than its own, or back into its true form. It reverts to its true form if it dies. Any equipment it is wearing or carrying is absorbed or borne by the new form (the deva's choice).\nIn a new form, the deva retains its game statistics and ability to speak, but its AC, movement modes, Strength, Dexterity, and special senses are replaced by those of the new form, and it gains any statistics and capabilities (except class features, legendary actions, and lair actions) that the new form has but that it lacks.",
+      "usage": {},
+      "savingThrow": {},
+      "damage": [],
+      "damageOptions": [],
+      "variants": []
+    }
+  ],
+  "abilities": [
+    {
+      "name": "Angelic Weapons",
+      "description": "The deva's weapon attacks are magical. When the deva hits with any weapon, the weapon deals an extra 4d8 radiant damage (included in the attack).",
+      "usage": {},
+      "savingThrow": {},
+      "damage": [],
+      "damageOptions": [],
+      "spellcasting": {}
+    },
+    {
+      "name": "Innate Spellcasting",
+      "description": "The deva's spellcasting ability is Charisma (spell save DC 17). The deva can innately cast the following spells, requiring only verbal components:\nAt will: detect evil and good\n1/day each: commune, raise dead",
+      "usage": {},
+      "savingThrow": {},
+      "damage": [],
+      "damageOptions": [],
+      "spellcasting": {
+        "level": 0,
+        "ability": "charisma",
+        "saveDc": 17,
+        "attackBonus": 0,
+        "spellList": "",
+        "slots": {},
+        "componentsRequired": [
+          "V"
+        ],
+        "spells": [
+          {
+            "name": "Detect Evil and Good",
+            "level": 1,
+            "usage": {
+              "type": "at will",
+              "times": 0,
+              "dice": "",
+              "minValue": 0,
+              "restTypes": []
+            },
+            "notes": ""
+          },
+          {
+            "name": "Commune",
+            "level": 5,
+            "usage": {
+              "type": "per day",
+              "times": 1,
+              "dice": "",
+              "minValue": 0,
+              "restTypes": []
+            },
+            "notes": ""
+          },
+          {
+            "name": "Raise Dead",
+            "level": 5,
+            "usage": {
+              "type": "per day",
+              "times": 1,
+              "dice": "",
+              "minValue": 0,
+              "restTypes": []
+            },
+            "notes": ""
+          }
+        ]
+      }
+    },
+    {
+      "name": "Magic Resistance",
+      "description": "The deva has advantage on saving throws against spells and other magical effects.",
+      "usage": {},
+      "savingThrow": {},
+      "damage": [],
+      "damageOptions": [],
+      "spellcasting": {}
+    }
+  ],
+  "reactions": [],
+  "legendaryActions": [],
+  "relatedForms": [],
+  "description": "",
+  "dataQuality": {
+    "origin": "5e-bits/5e-database (SRD 5.1, 2014)",
+    "missingFields": [
+      "description"
+    ],
+    "notes": []
+  }
+}

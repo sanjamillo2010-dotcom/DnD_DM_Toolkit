@@ -1,0 +1,124 @@
+{
+  "id": "silver_dragon_wyrmling",
+  "name": "Silver Dragon Wyrmling",
+  "source": "D&D 5e 2014 (SRD 5.1)",
+  "type": "Dragon",
+  "subtype": "",
+  "size": "Medium",
+  "alignment": "Lawful Good",
+  "challengeRating": 2.0,
+  "experiencePoints": 450,
+  "proficiencyBonus": 2,
+  "baseValues": {
+    "hitDice": "6d8",
+    "hitPoints": 45,
+    "hitPointsRoll": "6d8+18",
+    "armorClass": 17,
+    "speed": {
+      "walk": 30,
+      "fly": 60,
+      "swim": 0,
+      "climb": 0,
+      "burrow": 0,
+      "hover": false
+    },
+    "strength": 19,
+    "dexterity": 10,
+    "constitution": 17,
+    "intelligence": 12,
+    "wisdom": 11,
+    "charisma": 15
+  },
+  "armorClassDetails": [
+    {
+      "type": "natural",
+      "value": 17,
+      "source": ""
+    }
+  ],
+  "savingThrows": {
+    "dexterity": 2,
+    "constitution": 5,
+    "wisdom": 2,
+    "charisma": 4
+  },
+  "skills": {
+    "perception": 4,
+    "stealth": 2
+  },
+  "damageVulnerabilities": [],
+  "damageResistances": [],
+  "damageImmunities": [
+    "cold"
+  ],
+  "conditionImmunities": [],
+  "senses": {
+    "darkvision": 60,
+    "blindsight": 10,
+    "truesight": 0,
+    "tremorsense": 0,
+    "passivePerception": 14,
+    "blindBeyondRadius": false,
+    "notes": ""
+  },
+  "languages": [
+    "Draconic"
+  ],
+  "multiattack": {
+    "description": "",
+    "sequences": []
+  },
+  "attacks": [
+    {
+      "name": "Bite",
+      "description": "Melee Weapon Attack: +6 to hit, reach 5 ft., one target. Hit: 9 (1d10 + 4) piercing damage.",
+      "attackType": "melee",
+      "attackKind": "weapon",
+      "attackBonus": 6,
+      "reach": 5,
+      "rangeNormal": 0,
+      "rangeLong": 0,
+      "damage": [
+        {
+          "dice": "1d10+4",
+          "type": "piercing",
+          "notes": "",
+          "savingThrow": {}
+        }
+      ],
+      "damageOptions": [],
+      "savingThrow": {},
+      "usage": {},
+      "variants": []
+    }
+  ],
+  "actions": [
+    {
+      "name": "Breath Weapons",
+      "description": "The dragon uses one of the following breath weapons.\nCold Breath. The dragon exhales an icy blast in a 15-foot cone. Each creature in that area must make a DC 13 Constitution saving throw, taking 18 (4d8) cold damage on a failed save, or half as much damage on a successful one.\nParalyzing Breath. The dragon exhales paralyzing gas in a 15-foot cone. Each creature in that area must succeed on a DC 13 Constitution saving throw or be paralyzed for 1 minute. A creature can repeat the saving throw at the end of each of its turns, ending the effect on itself on a success.",
+      "usage": {
+        "type": "recharge on roll",
+        "times": 0,
+        "dice": "1d6",
+        "minValue": 5,
+        "restTypes": []
+      },
+      "savingThrow": {},
+      "damage": [],
+      "damageOptions": [],
+      "variants": []
+    }
+  ],
+  "abilities": [],
+  "reactions": [],
+  "legendaryActions": [],
+  "relatedForms": [],
+  "description": "",
+  "dataQuality": {
+    "origin": "5e-bits/5e-database (SRD 5.1, 2014)",
+    "missingFields": [
+      "description"
+    ],
+    "notes": []
+  }
+}

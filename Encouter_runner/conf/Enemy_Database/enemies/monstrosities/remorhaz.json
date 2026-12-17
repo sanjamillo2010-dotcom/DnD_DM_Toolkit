@@ -1,0 +1,132 @@
+{
+  "id": "remorhaz",
+  "name": "Remorhaz",
+  "source": "D&D 5e 2014 (SRD 5.1)",
+  "type": "Monstrosity",
+  "subtype": "",
+  "size": "Huge",
+  "alignment": "Unaligned",
+  "challengeRating": 11.0,
+  "experiencePoints": 7200,
+  "proficiencyBonus": 4,
+  "baseValues": {
+    "hitDice": "17d12",
+    "hitPoints": 195,
+    "hitPointsRoll": "17d12+85",
+    "armorClass": 17,
+    "speed": {
+      "walk": 30,
+      "fly": 0,
+      "swim": 0,
+      "climb": 0,
+      "burrow": 20,
+      "hover": false
+    },
+    "strength": 24,
+    "dexterity": 13,
+    "constitution": 21,
+    "intelligence": 4,
+    "wisdom": 10,
+    "charisma": 5
+  },
+  "armorClassDetails": [
+    {
+      "type": "natural",
+      "value": 17,
+      "source": ""
+    }
+  ],
+  "savingThrows": {},
+  "skills": {},
+  "damageVulnerabilities": [],
+  "damageResistances": [],
+  "damageImmunities": [
+    "cold",
+    "fire"
+  ],
+  "conditionImmunities": [],
+  "senses": {
+    "darkvision": 60,
+    "blindsight": 0,
+    "truesight": 0,
+    "tremorsense": 60,
+    "passivePerception": 10,
+    "blindBeyondRadius": false,
+    "notes": ""
+  },
+  "languages": [],
+  "multiattack": {
+    "description": "",
+    "sequences": []
+  },
+  "attacks": [
+    {
+      "name": "Bite",
+      "description": "Melee Weapon Attack: +11 to hit, reach 10 ft., one target. Hit: 40 (6d10 + 7) piercing damage plus 10 (3d6) fire damage. If the target is a creature, it is grappled (escape DC 17). Until this grapple ends, the target is restrained, and the remorhaz can't bite another target.",
+      "attackType": "melee",
+      "attackKind": "weapon",
+      "attackBonus": 11,
+      "reach": 10,
+      "rangeNormal": 0,
+      "rangeLong": 0,
+      "damage": [
+        {
+          "dice": "6d10+7",
+          "type": "piercing",
+          "notes": "",
+          "savingThrow": {}
+        },
+        {
+          "dice": "3d6",
+          "type": "fire",
+          "notes": "",
+          "savingThrow": {}
+        }
+      ],
+      "damageOptions": [],
+      "savingThrow": {},
+      "usage": {},
+      "variants": []
+    }
+  ],
+  "actions": [
+    {
+      "name": "Swallow",
+      "description": "The remorhaz makes one bite attack against a Medium or smaller creature it is grappling. If the attack hits, that creature takes the bite's damage and is swallowed, and the grapple ends. While swallowed, the creature is blinded and restrained, it has total cover against attacks and other effects outside the remorhaz, and it takes 21 (6d6) acid damage at the start of each of the remorhaz's turns.\nIf the remorhaz takes 30 damage or more on a single turn from a creature inside it, the remorhaz must succeed on a DC 15 Constitution saving throw at the end of that turn or regurgitate all swallowed creatures, which fall prone in a space within 10 feet of the remorhaz. If the remorhaz dies, a swallowed creature is no longer restrained by it and can escape from the corpse using 15 feet of movement, exiting prone.",
+      "usage": {},
+      "savingThrow": {},
+      "damage": [],
+      "damageOptions": [],
+      "variants": []
+    }
+  ],
+  "abilities": [
+    {
+      "name": "Heated Body",
+      "description": "A creature that touches the remorhaz or hits it with a melee attack while within 5 feet of it takes 10 (3d6) fire damage.",
+      "usage": {},
+      "savingThrow": {},
+      "damage": [
+        {
+          "dice": "3d6",
+          "type": "fire",
+          "notes": "",
+          "savingThrow": {}
+        }
+      ],
+      "damageOptions": [],
+      "spellcasting": {}
+    }
+  ],
+  "reactions": [],
+  "legendaryActions": [],
+  "relatedForms": [],
+  "description": "",
+  "dataQuality": {
+    "origin": "5e-bits/5e-database (SRD 5.1, 2014)",
+    "missingFields": [
+      "description"
+    ],
+    "notes": []
+  }
+}

@@ -1,0 +1,336 @@
+{
+  "id": "couatl",
+  "name": "Couatl",
+  "source": "D&D 5e 2014 (SRD 5.1)",
+  "type": "Celestial",
+  "subtype": "",
+  "size": "Medium",
+  "alignment": "Lawful Good",
+  "challengeRating": 4.0,
+  "experiencePoints": 1100,
+  "proficiencyBonus": 2,
+  "baseValues": {
+    "hitDice": "13d8",
+    "hitPoints": 97,
+    "hitPointsRoll": "13d8+39",
+    "armorClass": 19,
+    "speed": {
+      "walk": 30,
+      "fly": 90,
+      "swim": 0,
+      "climb": 0,
+      "burrow": 0,
+      "hover": false
+    },
+    "strength": 16,
+    "dexterity": 20,
+    "constitution": 17,
+    "intelligence": 18,
+    "wisdom": 20,
+    "charisma": 18
+  },
+  "armorClassDetails": [
+    {
+      "type": "natural",
+      "value": 19,
+      "source": ""
+    }
+  ],
+  "savingThrows": {
+    "constitution": 5,
+    "wisdom": 7,
+    "charisma": 6
+  },
+  "skills": {},
+  "damageVulnerabilities": [],
+  "damageResistances": [
+    "radiant"
+  ],
+  "damageImmunities": [
+    "psychic",
+    "bludgeoning, piercing, and slashing from nonmagical weapons"
+  ],
+  "conditionImmunities": [],
+  "senses": {
+    "darkvision": 0,
+    "blindsight": 0,
+    "truesight": 120,
+    "tremorsense": 0,
+    "passivePerception": 15,
+    "blindBeyondRadius": false,
+    "notes": ""
+  },
+  "languages": [
+    "all",
+    "telepathy 120 ft."
+  ],
+  "multiattack": {
+    "description": "",
+    "sequences": []
+  },
+  "attacks": [
+    {
+      "name": "Bite",
+      "description": "Melee Weapon Attack: +8 to hit, reach 5 ft., one creature. Hit: 8 (1d6 + 5) piercing damage, and the target must succeed on a DC 13 Constitution saving throw or be poisoned for 24 hours. Until this poison ends, the target is unconscious. Another creature can use an action to shake the target awake.",
+      "attackType": "melee",
+      "attackKind": "weapon",
+      "attackBonus": 8,
+      "reach": 5,
+      "rangeNormal": 0,
+      "rangeLong": 0,
+      "damage": [
+        {
+          "dice": "1d6+5",
+          "type": "piercing",
+          "notes": "",
+          "savingThrow": {}
+        }
+      ],
+      "damageOptions": [],
+      "savingThrow": {},
+      "usage": {},
+      "variants": []
+    },
+    {
+      "name": "Constrict",
+      "description": "Melee Weapon Attack: +6 to hit, reach 10 ft., one Medium or smaller creature. Hit: 10 (2d6 + 3) bludgeoning damage, and the target is grappled (escape DC 15). Until this grapple ends, the target is restrained, and the couatl can't constrict another target.",
+      "attackType": "melee",
+      "attackKind": "weapon",
+      "attackBonus": 6,
+      "reach": 10,
+      "rangeNormal": 0,
+      "rangeLong": 0,
+      "damage": [
+        {
+          "dice": "2d6+3",
+          "type": "bludgeoning",
+          "notes": "",
+          "savingThrow": {}
+        }
+      ],
+      "damageOptions": [],
+      "savingThrow": {},
+      "usage": {},
+      "variants": []
+    }
+  ],
+  "actions": [
+    {
+      "name": "Change Shape",
+      "description": "The couatl magically polymorphs into a humanoid or beast that has a challenge rating equal to or less than its own, or back into its true form. It reverts to its true form if it dies. Any equipment it is wearing or carrying is absorbed or borne by the new form (the couatl's choice).\nIn a new form, the couatl retains its game statistics and ability to speak, but its AC, movement modes, Strength, Dexterity, and other actions are replaced by those of the new form, and it gains any statistics and capabilities (except class features, legendary actions, and lair actions) that the new form has but that it lacks. If the new form has a bite attack, the couatl can use its bite in that form.",
+      "usage": {},
+      "savingThrow": {},
+      "damage": [],
+      "damageOptions": [],
+      "variants": []
+    }
+  ],
+  "abilities": [
+    {
+      "name": "Innate Spellcasting",
+      "description": "The couatl's spellcasting ability is Charisma (spell save DC 14). It can innately cast the following spells, requiring only verbal components:\n\nAt will: detect evil and good, detect magic, detect thoughts\n3/day each: bless, create food and water, cure wounds, lesser restoration, protection from poison, sanctuary, shield\n1/day each: dream, greater restoration, scrying",
+      "usage": {},
+      "savingThrow": {},
+      "damage": [],
+      "damageOptions": [],
+      "spellcasting": {
+        "level": 0,
+        "ability": "charisma",
+        "saveDc": 14,
+        "attackBonus": 0,
+        "spellList": "",
+        "slots": {},
+        "componentsRequired": [
+          "V"
+        ],
+        "spells": [
+          {
+            "name": "Detect Evil and Good",
+            "level": 1,
+            "usage": {
+              "type": "at will",
+              "times": 0,
+              "dice": "",
+              "minValue": 0,
+              "restTypes": []
+            },
+            "notes": ""
+          },
+          {
+            "name": "Detect Magic",
+            "level": 1,
+            "usage": {
+              "type": "at will",
+              "times": 0,
+              "dice": "",
+              "minValue": 0,
+              "restTypes": []
+            },
+            "notes": ""
+          },
+          {
+            "name": "Detect Thoughts",
+            "level": 2,
+            "usage": {
+              "type": "at will",
+              "times": 0,
+              "dice": "",
+              "minValue": 0,
+              "restTypes": []
+            },
+            "notes": ""
+          },
+          {
+            "name": "Bless",
+            "level": 1,
+            "usage": {
+              "type": "per day",
+              "times": 3,
+              "dice": "",
+              "minValue": 0,
+              "restTypes": []
+            },
+            "notes": ""
+          },
+          {
+            "name": "Create Food and Water",
+            "level": 3,
+            "usage": {
+              "type": "per day",
+              "times": 3,
+              "dice": "",
+              "minValue": 0,
+              "restTypes": []
+            },
+            "notes": ""
+          },
+          {
+            "name": "Cure Wounds",
+            "level": 1,
+            "usage": {
+              "type": "per day",
+              "times": 3,
+              "dice": "",
+              "minValue": 0,
+              "restTypes": []
+            },
+            "notes": ""
+          },
+          {
+            "name": "Lesser Restoration",
+            "level": 2,
+            "usage": {
+              "type": "per day",
+              "times": 3,
+              "dice": "",
+              "minValue": 0,
+              "restTypes": []
+            },
+            "notes": ""
+          },
+          {
+            "name": "Protection from Poison",
+            "level": 2,
+            "usage": {
+              "type": "per day",
+              "times": 3,
+              "dice": "",
+              "minValue": 0,
+              "restTypes": []
+            },
+            "notes": ""
+          },
+          {
+            "name": "Sanctuary",
+            "level": 1,
+            "usage": {
+              "type": "per day",
+              "times": 3,
+              "dice": "",
+              "minValue": 0,
+              "restTypes": []
+            },
+            "notes": ""
+          },
+          {
+            "name": "Shield",
+            "level": 1,
+            "usage": {
+              "type": "per day",
+              "times": 3,
+              "dice": "",
+              "minValue": 0,
+              "restTypes": []
+            },
+            "notes": ""
+          },
+          {
+            "name": "Dream",
+            "level": 5,
+            "usage": {
+              "type": "per day",
+              "times": 1,
+              "dice": "",
+              "minValue": 0,
+              "restTypes": []
+            },
+            "notes": ""
+          },
+          {
+            "name": "Greater Restoration",
+            "level": 5,
+            "usage": {
+              "type": "per day",
+              "times": 1,
+              "dice": "",
+              "minValue": 0,
+              "restTypes": []
+            },
+            "notes": ""
+          },
+          {
+            "name": "Scrying",
+            "level": 5,
+            "usage": {
+              "type": "per day",
+              "times": 1,
+              "dice": "",
+              "minValue": 0,
+              "restTypes": []
+            },
+            "notes": ""
+          }
+        ]
+      }
+    },
+    {
+      "name": "Magic Weapons",
+      "description": "The couatl's weapon attacks are magical.",
+      "usage": {},
+      "savingThrow": {},
+      "damage": [],
+      "damageOptions": [],
+      "spellcasting": {}
+    },
+    {
+      "name": "Shielded Mind",
+      "description": "The couatl is immune to scrying and to any effect that would sense its emotions, read its thoughts, or detect its location.",
+      "usage": {},
+      "savingThrow": {},
+      "damage": [],
+      "damageOptions": [],
+      "spellcasting": {}
+    }
+  ],
+  "reactions": [],
+  "legendaryActions": [],
+  "relatedForms": [],
+  "description": "",
+  "dataQuality": {
+    "origin": "5e-bits/5e-database (SRD 5.1, 2014)",
+    "missingFields": [
+      "description"
+    ],
+    "notes": []
+  }
+}

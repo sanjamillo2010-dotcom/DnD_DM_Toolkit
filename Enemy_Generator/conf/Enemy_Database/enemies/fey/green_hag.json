@@ -1,0 +1,201 @@
+{
+  "id": "green_hag",
+  "name": "Green Hag",
+  "source": "D&D 5e 2014 (SRD 5.1)",
+  "type": "Fey",
+  "subtype": "",
+  "size": "Medium",
+  "alignment": "Neutral Evil",
+  "challengeRating": 3.0,
+  "experiencePoints": 700,
+  "proficiencyBonus": 2,
+  "baseValues": {
+    "hitDice": "11d8",
+    "hitPoints": 82,
+    "hitPointsRoll": "11d8+33",
+    "armorClass": 17,
+    "speed": {
+      "walk": 30,
+      "fly": 0,
+      "swim": 0,
+      "climb": 0,
+      "burrow": 0,
+      "hover": false
+    },
+    "strength": 18,
+    "dexterity": 12,
+    "constitution": 16,
+    "intelligence": 13,
+    "wisdom": 14,
+    "charisma": 14
+  },
+  "armorClassDetails": [
+    {
+      "type": "natural",
+      "value": 17,
+      "source": ""
+    }
+  ],
+  "savingThrows": {},
+  "skills": {
+    "arcana": 3,
+    "deception": 4,
+    "perception": 4,
+    "stealth": 3
+  },
+  "damageVulnerabilities": [],
+  "damageResistances": [],
+  "damageImmunities": [],
+  "conditionImmunities": [],
+  "senses": {
+    "darkvision": 60,
+    "blindsight": 0,
+    "truesight": 0,
+    "tremorsense": 0,
+    "passivePerception": 14,
+    "blindBeyondRadius": false,
+    "notes": ""
+  },
+  "languages": [
+    "Common",
+    "Draconic",
+    "Sylvan"
+  ],
+  "multiattack": {
+    "description": "",
+    "sequences": []
+  },
+  "attacks": [
+    {
+      "name": "Claws",
+      "description": "Melee Weapon Attack: +6 to hit, reach 5 ft., one target. Hit: 13 (2d8 + 4) slashing damage.",
+      "attackType": "melee",
+      "attackKind": "weapon",
+      "attackBonus": 6,
+      "reach": 5,
+      "rangeNormal": 0,
+      "rangeLong": 0,
+      "damage": [
+        {
+          "dice": "2d8+4",
+          "type": "slashing",
+          "notes": "",
+          "savingThrow": {}
+        }
+      ],
+      "damageOptions": [],
+      "savingThrow": {},
+      "usage": {},
+      "variants": []
+    }
+  ],
+  "actions": [
+    {
+      "name": "Illusory Appearance",
+      "description": "The hag covers herself and anything she is wearing or carrying with a magical illusion that makes her look like another creature of her general size and humanoid shape. The illusion ends if the hag takes a bonus action to end it or if she dies.\nThe changes wrought by this effect fail to hold up to physical inspection. For example, the hag could appear to have smooth skin, but someone touching her would feel her rough flesh. Otherwise, a creature must take an action to visually inspect the illusion and succeed on a DC 20 Intelligence (Investigation) check to discern that the hag is disguised.",
+      "usage": {},
+      "savingThrow": {},
+      "damage": [],
+      "damageOptions": [],
+      "variants": []
+    },
+    {
+      "name": "Invisible Passage",
+      "description": "The hag magically turns invisible until she attacks or casts a spell, or until her concentration ends (as if concentrating on a spell). While invisible, she leaves no physical evidence of her passage, so she can be tracked only by magic. Any equipment she wears or carries is invisible with her.",
+      "usage": {},
+      "savingThrow": {},
+      "damage": [],
+      "damageOptions": [],
+      "variants": []
+    }
+  ],
+  "abilities": [
+    {
+      "name": "Amphibious",
+      "description": "The hag can breathe air and water.",
+      "usage": {},
+      "savingThrow": {},
+      "damage": [],
+      "damageOptions": [],
+      "spellcasting": {}
+    },
+    {
+      "name": "Innate Spellcasting",
+      "description": "The hag's innate spellcasting ability is Charisma (spell save DC 12). She can innately cast the following spells, requiring no material components:\n\nAt will: dancing lights, minor illusion, vicious mockery",
+      "usage": {},
+      "savingThrow": {},
+      "damage": [],
+      "damageOptions": [],
+      "spellcasting": {
+        "level": 0,
+        "ability": "charisma",
+        "saveDc": 12,
+        "attackBonus": 0,
+        "spellList": "",
+        "slots": {},
+        "componentsRequired": [
+          "V",
+          "S"
+        ],
+        "spells": [
+          {
+            "name": "Dancing Lights",
+            "level": 0,
+            "usage": {
+              "type": "at will",
+              "times": 0,
+              "dice": "",
+              "minValue": 0,
+              "restTypes": []
+            },
+            "notes": ""
+          },
+          {
+            "name": "Minor Illusion",
+            "level": 0,
+            "usage": {
+              "type": "at will",
+              "times": 0,
+              "dice": "",
+              "minValue": 0,
+              "restTypes": []
+            },
+            "notes": ""
+          },
+          {
+            "name": "Vicious Mockery",
+            "level": 0,
+            "usage": {
+              "type": "at will",
+              "times": 0,
+              "dice": "",
+              "minValue": 0,
+              "restTypes": []
+            },
+            "notes": ""
+          }
+        ]
+      }
+    },
+    {
+      "name": "Mimicry",
+      "description": "The hag can mimic animal sounds and humanoid voices. A creature that hears the sounds can tell they are imitations with a successful DC 14 Wisdom (Insight) check.",
+      "usage": {},
+      "savingThrow": {},
+      "damage": [],
+      "damageOptions": [],
+      "spellcasting": {}
+    }
+  ],
+  "reactions": [],
+  "legendaryActions": [],
+  "relatedForms": [],
+  "description": "",
+  "dataQuality": {
+    "origin": "5e-bits/5e-database (SRD 5.1, 2014)",
+    "missingFields": [
+      "description"
+    ],
+    "notes": []
+  }
+}

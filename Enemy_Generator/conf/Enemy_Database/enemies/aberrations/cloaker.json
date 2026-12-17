@@ -1,0 +1,198 @@
+{
+  "id": "cloaker",
+  "name": "Cloaker",
+  "source": "D&D 5e 2014 (SRD 5.1)",
+  "type": "Aberration",
+  "subtype": "",
+  "size": "Large",
+  "alignment": "Chaotic Neutral",
+  "challengeRating": 8.0,
+  "experiencePoints": 3900,
+  "proficiencyBonus": 3,
+  "baseValues": {
+    "hitDice": "12d10",
+    "hitPoints": 78,
+    "hitPointsRoll": "12d10+12",
+    "armorClass": 14,
+    "speed": {
+      "walk": 10,
+      "fly": 40,
+      "swim": 0,
+      "climb": 0,
+      "burrow": 0,
+      "hover": false
+    },
+    "strength": 17,
+    "dexterity": 15,
+    "constitution": 12,
+    "intelligence": 13,
+    "wisdom": 12,
+    "charisma": 14
+  },
+  "armorClassDetails": [
+    {
+      "type": "natural",
+      "value": 14,
+      "source": ""
+    }
+  ],
+  "savingThrows": {},
+  "skills": {
+    "stealth": 5
+  },
+  "damageVulnerabilities": [],
+  "damageResistances": [],
+  "damageImmunities": [],
+  "conditionImmunities": [],
+  "senses": {
+    "darkvision": 60,
+    "blindsight": 0,
+    "truesight": 0,
+    "tremorsense": 0,
+    "passivePerception": 11,
+    "blindBeyondRadius": false,
+    "notes": ""
+  },
+  "languages": [
+    "Deep Speech",
+    "Undercommon"
+  ],
+  "multiattack": {
+    "description": "The cloaker makes two attacks: one with its bite and one with its tail.",
+    "sequences": [
+      [
+        {
+          "name": "Bite",
+          "count": 1,
+          "countExpression": "",
+          "type": "melee"
+        },
+        {
+          "name": "Tail",
+          "count": 1,
+          "countExpression": "",
+          "type": "melee"
+        }
+      ]
+    ]
+  },
+  "attacks": [
+    {
+      "name": "Bite",
+      "description": "Melee Weapon Attack: +6 to hit, reach 5 ft., one creature. Hit: 10 (2d6 + 3) piercing damage, and if the target is Large or smaller, the cloaker attaches to it. If the cloaker has advantage against the target, the cloaker attaches to the target's head, and the target is blinded and unable to breathe while the cloaker is attached. While attached, the cloaker can make this attack only against the target and has advantage on the attack roll. The cloaker can detach itself by spending 5 feet of its movement. A creature, including the target, can take its action to detach the cloaker by succeeding on a DC 16 Strength check.",
+      "attackType": "melee",
+      "attackKind": "weapon",
+      "attackBonus": 6,
+      "reach": 5,
+      "rangeNormal": 0,
+      "rangeLong": 0,
+      "damage": [
+        {
+          "dice": "2d6+3",
+          "type": "piercing",
+          "notes": "",
+          "savingThrow": {}
+        }
+      ],
+      "damageOptions": [],
+      "savingThrow": {},
+      "usage": {},
+      "variants": []
+    },
+    {
+      "name": "Tail",
+      "description": "Melee Weapon Attack: +6 to hit, reach 10 ft., one creature. Hit: 7 (1d8 + 3) slashing damage.",
+      "attackType": "melee",
+      "attackKind": "weapon",
+      "attackBonus": 6,
+      "reach": 10,
+      "rangeNormal": 0,
+      "rangeLong": 0,
+      "damage": [
+        {
+          "dice": "1d8+3",
+          "type": "slashing",
+          "notes": "",
+          "savingThrow": {}
+        }
+      ],
+      "damageOptions": [],
+      "savingThrow": {},
+      "usage": {},
+      "variants": []
+    }
+  ],
+  "actions": [
+    {
+      "name": "Moan",
+      "description": "Each creature within 60 feet of the cloaker that can hear its moan and that isn't an aberration must succeed on a DC 13 Wisdom saving throw or become frightened until the end of the cloaker's next turn. If a creature's saving throw is successful, the creature is immune to the cloaker's moan for the next 24 hours.",
+      "usage": {},
+      "savingThrow": {
+        "ability": "wisdom",
+        "dc": 13,
+        "onSuccess": "none"
+      },
+      "damage": [],
+      "damageOptions": [],
+      "variants": []
+    },
+    {
+      "name": "Phantasms",
+      "description": "The cloaker magically creates three illusory duplicates of itself if it isn't in bright light. The duplicates move with it and mimic its actions, shifting position so as to make it impossible to track which cloaker is the real one. If the cloaker is ever in an area of bright light, the duplicates disappear.\nWhenever any creature targets the cloaker with an attack or a harmful spell while a duplicate remains, that creature rolls randomly to determine whether it targets the cloaker or one of the duplicates. A creature is unaffected by this magical effect if it can't see or if it relies on senses other than sight.\nA duplicate has the cloaker's AC and uses its saving throws. If an attack hits a duplicate, or if a duplicate fails a saving throw against an effect that deals damage, the duplicate disappears.",
+      "usage": {
+        "type": "recharge after rest",
+        "times": 0,
+        "dice": "",
+        "minValue": 0,
+        "restTypes": [
+          "short",
+          "long"
+        ]
+      },
+      "savingThrow": {},
+      "damage": [],
+      "damageOptions": [],
+      "variants": []
+    }
+  ],
+  "abilities": [
+    {
+      "name": "Damage Transfer",
+      "description": "While attached to a creature, the cloaker takes only half the damage dealt to it (rounded down). and that creature takes the other half.",
+      "usage": {},
+      "savingThrow": {},
+      "damage": [],
+      "damageOptions": [],
+      "spellcasting": {}
+    },
+    {
+      "name": "False Appearance",
+      "description": "While the cloaker remains motionless without its underside exposed, it is indistinguishable from a dark leather cloak.",
+      "usage": {},
+      "savingThrow": {},
+      "damage": [],
+      "damageOptions": [],
+      "spellcasting": {}
+    },
+    {
+      "name": "Light Sensitivity",
+      "description": "While in bright light, the cloaker has disadvantage on attack rolls and Wisdom (Perception) checks that rely on sight.",
+      "usage": {},
+      "savingThrow": {},
+      "damage": [],
+      "damageOptions": [],
+      "spellcasting": {}
+    }
+  ],
+  "reactions": [],
+  "legendaryActions": [],
+  "relatedForms": [],
+  "description": "",
+  "dataQuality": {
+    "origin": "5e-bits/5e-database (SRD 5.1, 2014)",
+    "missingFields": [
+      "description"
+    ],
+    "notes": []
+  }
+}

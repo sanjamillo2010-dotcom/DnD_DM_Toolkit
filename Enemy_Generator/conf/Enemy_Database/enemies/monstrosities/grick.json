@@ -1,0 +1,145 @@
+{
+  "id": "grick",
+  "name": "Grick",
+  "source": "D&D 5e 2014 (SRD 5.1)",
+  "type": "Monstrosity",
+  "subtype": "",
+  "size": "Medium",
+  "alignment": "Neutral",
+  "challengeRating": 2.0,
+  "experiencePoints": 450,
+  "proficiencyBonus": 2,
+  "baseValues": {
+    "hitDice": "6d8",
+    "hitPoints": 27,
+    "hitPointsRoll": "6d8",
+    "armorClass": 14,
+    "speed": {
+      "walk": 30,
+      "fly": 0,
+      "swim": 0,
+      "climb": 30,
+      "burrow": 0,
+      "hover": false
+    },
+    "strength": 14,
+    "dexterity": 14,
+    "constitution": 11,
+    "intelligence": 3,
+    "wisdom": 14,
+    "charisma": 5
+  },
+  "armorClassDetails": [
+    {
+      "type": "natural",
+      "value": 14,
+      "source": ""
+    }
+  ],
+  "savingThrows": {},
+  "skills": {},
+  "damageVulnerabilities": [],
+  "damageResistances": [
+    "bludgeoning, piercing, and slashing from nonmagical weapons"
+  ],
+  "damageImmunities": [],
+  "conditionImmunities": [],
+  "senses": {
+    "darkvision": 60,
+    "blindsight": 0,
+    "truesight": 0,
+    "tremorsense": 0,
+    "passivePerception": 12,
+    "blindBeyondRadius": false,
+    "notes": ""
+  },
+  "languages": [],
+  "multiattack": {
+    "description": "The grick makes one attack with its tentacles. If that attack hits, the grick can make one beak attack against the same target.",
+    "sequences": [
+      [
+        {
+          "name": "Tentacles",
+          "count": 1,
+          "countExpression": "",
+          "type": "melee"
+        },
+        {
+          "name": "Beak",
+          "count": 1,
+          "countExpression": "",
+          "type": "melee"
+        }
+      ]
+    ]
+  },
+  "attacks": [
+    {
+      "name": "Tentacles",
+      "description": "Melee Weapon Attack: +4 to hit, reach 5 ft., one target. Hit: 9 (2d6 + 2) slashing damage.",
+      "attackType": "melee",
+      "attackKind": "weapon",
+      "attackBonus": 4,
+      "reach": 5,
+      "rangeNormal": 0,
+      "rangeLong": 0,
+      "damage": [
+        {
+          "dice": "2d6+2",
+          "type": "slashing",
+          "notes": "",
+          "savingThrow": {}
+        }
+      ],
+      "damageOptions": [],
+      "savingThrow": {},
+      "usage": {},
+      "variants": []
+    },
+    {
+      "name": "Beak",
+      "description": "Melee Weapon Attack: +4 to hit, reach 5 ft., one target. Hit: 5 (1d6 + 2) piercing damage.",
+      "attackType": "melee",
+      "attackKind": "weapon",
+      "attackBonus": 4,
+      "reach": 5,
+      "rangeNormal": 0,
+      "rangeLong": 0,
+      "damage": [
+        {
+          "dice": "1d6+2",
+          "type": "piercing",
+          "notes": "",
+          "savingThrow": {}
+        }
+      ],
+      "damageOptions": [],
+      "savingThrow": {},
+      "usage": {},
+      "variants": []
+    }
+  ],
+  "actions": [],
+  "abilities": [
+    {
+      "name": "Stone Camouflage",
+      "description": "The grick has advantage on Dexterity (Stealth) checks made to hide in rocky terrain.",
+      "usage": {},
+      "savingThrow": {},
+      "damage": [],
+      "damageOptions": [],
+      "spellcasting": {}
+    }
+  ],
+  "reactions": [],
+  "legendaryActions": [],
+  "relatedForms": [],
+  "description": "",
+  "dataQuality": {
+    "origin": "5e-bits/5e-database (SRD 5.1, 2014)",
+    "missingFields": [
+      "description"
+    ],
+    "notes": []
+  }
+}

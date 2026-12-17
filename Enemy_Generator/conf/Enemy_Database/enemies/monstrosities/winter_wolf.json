@@ -1,0 +1,160 @@
+{
+  "id": "winter_wolf",
+  "name": "Winter Wolf",
+  "source": "D&D 5e 2014 (SRD 5.1)",
+  "type": "Monstrosity",
+  "subtype": "",
+  "size": "Large",
+  "alignment": "Neutral Evil",
+  "challengeRating": 3.0,
+  "experiencePoints": 700,
+  "proficiencyBonus": 2,
+  "baseValues": {
+    "hitDice": "10d10",
+    "hitPoints": 75,
+    "hitPointsRoll": "10d10+20",
+    "armorClass": 13,
+    "speed": {
+      "walk": 50,
+      "fly": 0,
+      "swim": 0,
+      "climb": 0,
+      "burrow": 0,
+      "hover": false
+    },
+    "strength": 18,
+    "dexterity": 13,
+    "constitution": 14,
+    "intelligence": 7,
+    "wisdom": 12,
+    "charisma": 8
+  },
+  "armorClassDetails": [
+    {
+      "type": "natural",
+      "value": 13,
+      "source": ""
+    }
+  ],
+  "savingThrows": {},
+  "skills": {
+    "perception": 5,
+    "stealth": 3
+  },
+  "damageVulnerabilities": [],
+  "damageResistances": [],
+  "damageImmunities": [
+    "cold"
+  ],
+  "conditionImmunities": [],
+  "senses": {
+    "darkvision": 0,
+    "blindsight": 0,
+    "truesight": 0,
+    "tremorsense": 0,
+    "passivePerception": 15,
+    "blindBeyondRadius": false,
+    "notes": ""
+  },
+  "languages": [
+    "Common",
+    "Giant",
+    "Winter Wolf"
+  ],
+  "multiattack": {
+    "description": "",
+    "sequences": []
+  },
+  "attacks": [
+    {
+      "name": "Bite",
+      "description": "Melee Weapon Attack: +6 to hit, reach 5 ft., one target. Hit: 11 (2d6 + 4) piercing damage. If the target is a creature, it must succeed on a DC 14 Strength saving throw or be knocked prone.",
+      "attackType": "melee",
+      "attackKind": "weapon",
+      "attackBonus": 6,
+      "reach": 5,
+      "rangeNormal": 0,
+      "rangeLong": 0,
+      "damage": [
+        {
+          "dice": "2d6+4",
+          "type": "piercing",
+          "notes": "",
+          "savingThrow": {}
+        }
+      ],
+      "damageOptions": [],
+      "savingThrow": {},
+      "usage": {},
+      "variants": []
+    }
+  ],
+  "actions": [
+    {
+      "name": "Cold Breath",
+      "description": "The wolf exhales a blast of freezing wind in a 15-foot cone. Each creature in that area must make a DC 12 Dexterity saving throw, taking 18 (4d8) cold damage on a failed save, or half as much damage on a successful one.",
+      "usage": {
+        "type": "recharge on roll",
+        "times": 0,
+        "dice": "1d6",
+        "minValue": 5,
+        "restTypes": []
+      },
+      "savingThrow": {
+        "ability": "dexterity",
+        "dc": 12,
+        "onSuccess": "none"
+      },
+      "damage": [
+        {
+          "dice": "4d8",
+          "type": "cold",
+          "notes": "",
+          "savingThrow": {}
+        }
+      ],
+      "damageOptions": [],
+      "variants": []
+    }
+  ],
+  "abilities": [
+    {
+      "name": "Keen Hearing and Smell",
+      "description": "The wolf has advantage on Wisdom (Perception) checks that rely on hearing or smell.",
+      "usage": {},
+      "savingThrow": {},
+      "damage": [],
+      "damageOptions": [],
+      "spellcasting": {}
+    },
+    {
+      "name": "Pack Tactics",
+      "description": "The wolf has advantage on an attack roll against a creature if at least one of the wolf's allies is within 5 ft. of the creature and the ally isn't incapacitated.",
+      "usage": {},
+      "savingThrow": {},
+      "damage": [],
+      "damageOptions": [],
+      "spellcasting": {}
+    },
+    {
+      "name": "Snow Camouflage",
+      "description": "The wolf has advantage on Dexterity (Stealth) checks made to hide in snowy terrain.",
+      "usage": {},
+      "savingThrow": {},
+      "damage": [],
+      "damageOptions": [],
+      "spellcasting": {}
+    }
+  ],
+  "reactions": [],
+  "legendaryActions": [],
+  "relatedForms": [],
+  "description": "",
+  "dataQuality": {
+    "origin": "5e-bits/5e-database (SRD 5.1, 2014)",
+    "missingFields": [
+      "description"
+    ],
+    "notes": []
+  }
+}

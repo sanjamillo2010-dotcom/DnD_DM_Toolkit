@@ -1,0 +1,96 @@
+{
+  "id": "scorpion",
+  "name": "Scorpion",
+  "source": "D&D 5e 2014 (SRD 5.1)",
+  "type": "Beast",
+  "subtype": "",
+  "size": "Tiny",
+  "alignment": "Unaligned",
+  "challengeRating": 0.0,
+  "experiencePoints": 10,
+  "proficiencyBonus": 2,
+  "baseValues": {
+    "hitDice": "1d4",
+    "hitPoints": 1,
+    "hitPointsRoll": "1d4-1",
+    "armorClass": 11,
+    "speed": {
+      "walk": 10,
+      "fly": 0,
+      "swim": 0,
+      "climb": 0,
+      "burrow": 0,
+      "hover": false
+    },
+    "strength": 2,
+    "dexterity": 11,
+    "constitution": 8,
+    "intelligence": 1,
+    "wisdom": 8,
+    "charisma": 2
+  },
+  "armorClassDetails": [
+    {
+      "type": "natural",
+      "value": 11,
+      "source": ""
+    }
+  ],
+  "savingThrows": {},
+  "skills": {},
+  "damageVulnerabilities": [],
+  "damageResistances": [],
+  "damageImmunities": [],
+  "conditionImmunities": [],
+  "senses": {
+    "darkvision": 0,
+    "blindsight": 10,
+    "truesight": 0,
+    "tremorsense": 0,
+    "passivePerception": 9,
+    "blindBeyondRadius": false,
+    "notes": ""
+  },
+  "languages": [],
+  "multiattack": {
+    "description": "",
+    "sequences": []
+  },
+  "attacks": [
+    {
+      "name": "Sting",
+      "description": "Melee Weapon Attack: +2 to hit, reach 5 ft., one creature. Hit: 1 piercing damage, and the target must make a DC 9 Constitution saving throw, taking 4 (1d8) poison damage on a failed save, or half as much damage on a successful one.",
+      "attackType": "melee",
+      "attackKind": "weapon",
+      "attackBonus": 2,
+      "reach": 5,
+      "rangeNormal": 0,
+      "rangeLong": 0,
+      "damage": [
+        {
+          "dice": "1",
+          "type": "piercing",
+          "notes": "",
+          "savingThrow": {}
+        }
+      ],
+      "damageOptions": [],
+      "savingThrow": {},
+      "usage": {},
+      "variants": []
+    }
+  ],
+  "actions": [],
+  "abilities": [],
+  "reactions": [],
+  "legendaryActions": [],
+  "relatedForms": [],
+  "description": "",
+  "dataQuality": {
+    "origin": "5e-bits/5e-database (SRD 5.1, 2014)",
+    "missingFields": [
+      "description"
+    ],
+    "notes": []
+  }
+}

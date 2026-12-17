@@ -1,0 +1,138 @@
+{
+  "id": "grimlock",
+  "name": "Grimlock",
+  "source": "D&D 5e 2014 (SRD 5.1)",
+  "type": "Humanoid",
+  "subtype": "Grimlock",
+  "size": "Medium",
+  "alignment": "Neutral Evil",
+  "challengeRating": 0.25,
+  "experiencePoints": 50,
+  "proficiencyBonus": 2,
+  "baseValues": {
+    "hitDice": "2d8",
+    "hitPoints": 11,
+    "hitPointsRoll": "2d8+2",
+    "armorClass": 11,
+    "speed": {
+      "walk": 30,
+      "fly": 0,
+      "swim": 0,
+      "climb": 0,
+      "burrow": 0,
+      "hover": false
+    },
+    "strength": 16,
+    "dexterity": 12,
+    "constitution": 12,
+    "intelligence": 9,
+    "wisdom": 8,
+    "charisma": 6
+  },
+  "armorClassDetails": [
+    {
+      "type": "dex",
+      "value": 11,
+      "source": ""
+    }
+  ],
+  "savingThrows": {},
+  "skills": {
+    "athletics": 5,
+    "perception": 3,
+    "stealth": 3
+  },
+  "damageVulnerabilities": [],
+  "damageResistances": [],
+  "damageImmunities": [],
+  "conditionImmunities": [
+    "blinded"
+  ],
+  "senses": {
+    "darkvision": 0,
+    "blindsight": 30,
+    "truesight": 0,
+    "tremorsense": 0,
+    "passivePerception": 13,
+    "blindBeyondRadius": true,
+    "notes": "30 ft. or 10 ft. while deafened (blind beyond this radius)"
+  },
+  "languages": [
+    "Undercommon"
+  ],
+  "multiattack": {
+    "description": "",
+    "sequences": []
+  },
+  "attacks": [
+    {
+      "name": "Spiked Bone Club",
+      "description": "Melee Weapon Attack: +5 to hit, reach 5 ft., one target. Hit: 5 (1d4 + 3) bludgeoning damage plus 2 (1d4) piercing damage.",
+      "attackType": "melee",
+      "attackKind": "weapon",
+      "attackBonus": 5,
+      "reach": 5,
+      "rangeNormal": 0,
+      "rangeLong": 0,
+      "damage": [
+        {
+          "dice": "1d4+3",
+          "type": "bludgeoning",
+          "notes": "",
+          "savingThrow": {}
+        },
+        {
+          "dice": "1d4",
+          "type": "piercing",
+          "notes": "",
+          "savingThrow": {}
+        }
+      ],
+      "damageOptions": [],
+      "savingThrow": {},
+      "usage": {},
+      "variants": []
+    }
+  ],
+  "actions": [],
+  "abilities": [
+    {
+      "name": "Blind Senses",
+      "description": "The grimlock can't use its blindsight while deafened and unable to smell.",
+      "usage": {},
+      "savingThrow": {},
+      "damage": [],
+      "damageOptions": [],
+      "spellcasting": {}
+    },
+    {
+      "name": "Keen Hearing and Smell",
+      "description": "The grimlock has advantage on Wisdom (Perception) checks that rely on hearing or smell.",
+      "usage": {},
+      "savingThrow": {},
+      "damage": [],
+      "damageOptions": [],
+      "spellcasting": {}
+    },
+    {
+      "name": "Stone Camouflage",
+      "description": "The grimlock has advantage on Dexterity (Stealth) checks made to hide in rocky terrain.",
+      "usage": {},
+      "savingThrow": {},
+      "damage": [],
+      "damageOptions": [],
+      "spellcasting": {}
+    }
+  ],
+  "reactions": [],
+  "legendaryActions": [],
+  "relatedForms": [],
+  "description": "",
+  "dataQuality": {
+    "origin": "5e-bits/5e-database (SRD 5.1, 2014)",
+    "missingFields": [
+      "description"
+    ],
+    "notes": []
+  }
+}

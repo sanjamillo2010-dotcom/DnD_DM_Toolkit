@@ -1,0 +1,198 @@
+{
+  "id": "vrock",
+  "name": "Vrock",
+  "source": "D&D 5e 2014 (SRD 5.1)",
+  "type": "Fiend",
+  "subtype": "Demon",
+  "size": "Large",
+  "alignment": "Chaotic Evil",
+  "challengeRating": 6.0,
+  "experiencePoints": 2300,
+  "proficiencyBonus": 3,
+  "baseValues": {
+    "hitDice": "11d10",
+    "hitPoints": 104,
+    "hitPointsRoll": "11d10+44",
+    "armorClass": 15,
+    "speed": {
+      "walk": 40,
+      "fly": 60,
+      "swim": 0,
+      "climb": 0,
+      "burrow": 0,
+      "hover": false
+    },
+    "strength": 17,
+    "dexterity": 15,
+    "constitution": 18,
+    "intelligence": 8,
+    "wisdom": 13,
+    "charisma": 8
+  },
+  "armorClassDetails": [
+    {
+      "type": "natural",
+      "value": 15,
+      "source": ""
+    }
+  ],
+  "savingThrows": {
+    "dexterity": 5,
+    "wisdom": 4,
+    "charisma": 2
+  },
+  "skills": {},
+  "damageVulnerabilities": [],
+  "damageResistances": [
+    "cold",
+    "fire",
+    "lightning",
+    "bludgeoning, piercing, and slashing from nonmagical weapons"
+  ],
+  "damageImmunities": [
+    "poison"
+  ],
+  "conditionImmunities": [
+    "poisoned"
+  ],
+  "senses": {
+    "darkvision": 120,
+    "blindsight": 0,
+    "truesight": 0,
+    "tremorsense": 0,
+    "passivePerception": 11,
+    "blindBeyondRadius": false,
+    "notes": ""
+  },
+  "languages": [
+    "Abyssal",
+    "telepathy 120 ft."
+  ],
+  "multiattack": {
+    "description": "The vrock makes two attacks: one with its beak and one with its talons.",
+    "sequences": [
+      [
+        {
+          "name": "Beak",
+          "count": 1,
+          "countExpression": "",
+          "type": "melee"
+        },
+        {
+          "name": "Talons",
+          "count": 1,
+          "countExpression": "",
+          "type": "melee"
+        }
+      ]
+    ]
+  },
+  "attacks": [
+    {
+      "name": "Beak",
+      "description": "Melee Weapon Attack: +6 to hit, reach 5 ft., one target. Hit: 10 (2d6 + 3) piercing damage.",
+      "attackType": "melee",
+      "attackKind": "weapon",
+      "attackBonus": 6,
+      "reach": 5,
+      "rangeNormal": 0,
+      "rangeLong": 0,
+      "damage": [
+        {
+          "dice": "2d6+3",
+          "type": "piercing",
+          "notes": "",
+          "savingThrow": {}
+        }
+      ],
+      "damageOptions": [],
+      "savingThrow": {},
+      "usage": {},
+      "variants": []
+    },
+    {
+      "name": "Talons",
+      "description": "Melee Weapon Attack: +6 to hit, reach 5 ft., one target. Hit: 14 (2d10 + 3) slashing damage.",
+      "attackType": "melee",
+      "attackKind": "weapon",
+      "attackBonus": 6,
+      "reach": 5,
+      "rangeNormal": 0,
+      "rangeLong": 0,
+      "damage": [
+        {
+          "dice": "2d10+3",
+          "type": "slashing",
+          "notes": "",
+          "savingThrow": {}
+        }
+      ],
+      "damageOptions": [],
+      "savingThrow": {},
+      "usage": {},
+      "variants": []
+    }
+  ],
+  "actions": [
+    {
+      "name": "Spores",
+      "description": "A 15-foot-radius cloud of toxic spores extends out from the vrock. The spores spread around corners. Each creature in that area must succeed on a DC 14 Constitution saving throw or become poisoned. While poisoned in this way, a target takes 5 (1d10) poison damage at the start of each of its turns. A target can repeat the saving throw at the end of each of its turns, ending the effect on itself on a success. Emptying a vial of holy water on the target also ends the effect on it.",
+      "usage": {
+        "type": "recharge on roll",
+        "times": 0,
+        "dice": "1d6",
+        "minValue": 6,
+        "restTypes": []
+      },
+      "savingThrow": {
+        "ability": "constitution",
+        "dc": 14,
+        "onSuccess": "none"
+      },
+      "damage": [],
+      "damageOptions": [],
+      "variants": []
+    },
+    {
+      "name": "Stunning Screech",
+      "description": "The vrock emits a horrific screech. Each creature within 20 feet of it that can hear it and that isn't a demon must succeed on a DC 14 Constitution saving throw or be stunned until the end of the vrock's next turn .",
+      "usage": {
+        "type": "per day",
+        "times": 1,
+        "dice": "",
+        "minValue": 0,
+        "restTypes": []
+      },
+      "savingThrow": {
+        "ability": "constitution",
+        "dc": 14,
+        "onSuccess": "none"
+      },
+      "damage": [],
+      "damageOptions": [],
+      "variants": []
+    }
+  ],
+  "abilities": [
+    {
+      "name": "Magic Resistance",
+      "description": "The vrock has advantage on saving throws against spells and other magical effects.",
+      "usage": {},
+      "savingThrow": {},
+      "damage": [],
+      "damageOptions": [],
+      "spellcasting": {}
+    }
+  ],
+  "reactions": [],
+  "legendaryActions": [],
+  "relatedForms": [],
+  "description": "",
+  "dataQuality": {
+    "origin": "5e-bits/5e-database (SRD 5.1, 2014)",
+    "missingFields": [
+      "description"
+    ],
+    "notes": []
+  }
+}

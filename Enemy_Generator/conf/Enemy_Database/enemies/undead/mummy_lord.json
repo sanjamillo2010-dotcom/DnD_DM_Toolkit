@@ -1,0 +1,346 @@
+{
+  "id": "mummy_lord",
+  "name": "Mummy Lord",
+  "source": "D&D 5e 2014 (SRD 5.1)",
+  "type": "Undead",
+  "subtype": "",
+  "size": "Medium",
+  "alignment": "Lawful Evil",
+  "challengeRating": 15.0,
+  "experiencePoints": 13000,
+  "proficiencyBonus": 5,
+  "baseValues": {
+    "hitDice": "13d8",
+    "hitPoints": 97,
+    "hitPointsRoll": "13d8+39",
+    "armorClass": 17,
+    "speed": {
+      "walk": 20,
+      "fly": 0,
+      "swim": 0,
+      "climb": 0,
+      "burrow": 0,
+      "hover": false
+    },
+    "strength": 18,
+    "dexterity": 10,
+    "constitution": 17,
+    "intelligence": 11,
+    "wisdom": 18,
+    "charisma": 16
+  },
+  "armorClassDetails": [
+    {
+      "type": "natural",
+      "value": 17,
+      "source": ""
+    }
+  ],
+  "savingThrows": {
+    "constitution": 8,
+    "intelligence": 5,
+    "wisdom": 9,
+    "charisma": 8
+  },
+  "skills": {
+    "history": 5,
+    "religion": 5
+  },
+  "damageVulnerabilities": [
+    "fire"
+  ],
+  "damageResistances": [],
+  "damageImmunities": [
+    "necrotic",
+    "poison",
+    "bludgeoning, piercing, and slashing from nonmagical weapons"
+  ],
+  "conditionImmunities": [
+    "charmed",
+    "exhaustion",
+    "frightened",
+    "paralyzed",
+    "poisoned"
+  ],
+  "senses": {
+    "darkvision": 60,
+    "blindsight": 0,
+    "truesight": 0,
+    "tremorsense": 0,
+    "passivePerception": 14,
+    "blindBeyondRadius": false,
+    "notes": ""
+  },
+  "languages": [
+    "the languages it knew in life"
+  ],
+  "multiattack": {
+    "description": "The mummy can use its Dreadful Glare and makes one attack with its rotting fist.",
+    "sequences": [
+      [
+        {
+          "name": "Dreadful Glare",
+          "count": 1,
+          "countExpression": "",
+          "type": "ability"
+        },
+        {
+          "name": "Rotting Fist",
+          "count": 1,
+          "countExpression": "",
+          "type": "melee"
+        }
+      ]
+    ]
+  },
+  "attacks": [
+    {
+      "name": "Rotting Fist",
+      "description": "Melee Weapon Attack: +9 to hit, reach 5 ft., one target. Hit: 14 (3d6 + 4) bludgeoning damage plus 21 (6d6) necrotic damage. If the target is a creature, it must succeed on a DC 16 Constitution saving throw or be cursed with mummy rot. The cursed target can't regain hit points, and its hit point maximum decreases by 10 (3d6) for every 24 hours that elapse. If the curse reduces the target's hit point maximum to 0, the target dies, and its body turns to dust. The curse lasts until removed by the remove curse spell or other magic.",
+      "attackType": "melee",
+      "attackKind": "weapon",
+      "attackBonus": 9,
+      "reach": 5,
+      "rangeNormal": 0,
+      "rangeLong": 0,
+      "damage": [
+        {
+          "dice": "3d6+4",
+          "type": "bludgeoning",
+          "notes": "",
+          "savingThrow": {}
+        },
+        {
+          "dice": "6d6",
+          "type": "necrotic",
+          "notes": "",
+          "savingThrow": {}
+        }
+      ],
+      "damageOptions": [],
+      "savingThrow": {},
+      "usage": {},
+      "variants": []
+    }
+  ],
+  "actions": [
+    {
+      "name": "Dreadful Glare",
+      "description": "The mummy lord targets one creature it can see within 60 feet of it. If the target can see the mummy lord, it must succeed on a DC 16 Wisdom saving throw against this magic or become frightened until the end of the mummy's next turn. If the target fails the saving throw by 5 or more, it is also paralyzed for the same duration. A target that succeeds on the saving throw is immune to the Dreadful Glare of all mummies and mummy lords for the next 24 hours.",
+      "usage": {},
+      "savingThrow": {
+        "ability": "wisdom",
+        "dc": 16,
+        "onSuccess": "none"
+      },
+      "damage": [],
+      "damageOptions": [],
+      "variants": []
+    }
+  ],
+  "abilities": [
+    {
+      "name": "Magic Resistance",
+      "description": "The mummy lord has advantage on saving throws against spells and other magical effects.",
+      "usage": {},
+      "savingThrow": {},
+      "damage": [],
+      "damageOptions": [],
+      "spellcasting": {}
+    },
+    {
+      "name": "Rejuvenation",
+      "description": "A destroyed mummy lord gains a new body in 24 hours if its heart is intact, regaining all its hit points and becoming active again. The new body appears within 5 feet of the mummy lord's heart.",
+      "usage": {},
+      "savingThrow": {},
+      "damage": [],
+      "damageOptions": [],
+      "spellcasting": {}
+    },
+    {
+      "name": "Spellcasting",
+      "description": "The mummy lord is a 10th-level spellcaster. Its spellcasting ability is Wisdom (spell save DC 17, +9 to hit with spell attacks). The mummy lord has the following cleric spells prepared:\n\n- Cantrips (at will): sacred flame, thaumaturgy\n- 1st level (4 slots): command, guiding bolt, shield of faith\n- 2nd level (3 slots): hold person, silence, spiritual weapon\n- 3rd level (3 slots): animate dead, dispel magic\n- 4th level (3 slots): divination, guardian of faith\n- 5th level (2 slots): contagion, insect plague\n- 6th level (1 slot): harm",
+      "usage": {},
+      "savingThrow": {},
+      "damage": [],
+      "damageOptions": [],
+      "spellcasting": {
+        "level": 10,
+        "ability": "wisdom",
+        "saveDc": 17,
+        "attackBonus": 9,
+        "spellList": "cleric",
+        "slots": {
+          "1": 4,
+          "2": 3,
+          "3": 3,
+          "4": 3,
+          "5": 2,
+          "6": 1
+        },
+        "componentsRequired": [
+          "V",
+          "S",
+          "M"
+        ],
+        "spells": [
+          {
+            "name": "Sacred Flame",
+            "level": 0,
+            "usage": {},
+            "notes": ""
+          },
+          {
+            "name": "Thaumaturgy",
+            "level": 0,
+            "usage": {},
+            "notes": ""
+          },
+          {
+            "name": "Command",
+            "level": 1,
+            "usage": {},
+            "notes": ""
+          },
+          {
+            "name": "Guiding Bolt",
+            "level": 1,
+            "usage": {},
+            "notes": ""
+          },
+          {
+            "name": "Shield of Faith",
+            "level": 1,
+            "usage": {},
+            "notes": ""
+          },
+          {
+            "name": "Hold Person",
+            "level": 2,
+            "usage": {},
+            "notes": ""
+          },
+          {
+            "name": "Silence",
+            "level": 2,
+            "usage": {},
+            "notes": ""
+          },
+          {
+            "name": "Spiritual Weapon",
+            "level": 2,
+            "usage": {},
+            "notes": ""
+          },
+          {
+            "name": "Animate Dead",
+            "level": 3,
+            "usage": {},
+            "notes": ""
+          },
+          {
+            "name": "Dispel Magic",
+            "level": 3,
+            "usage": {},
+            "notes": ""
+          },
+          {
+            "name": "Divination",
+            "level": 4,
+            "usage": {},
+            "notes": ""
+          },
+          {
+            "name": "Guardian of Faith",
+            "level": 4,
+            "usage": {},
+            "notes": ""
+          },
+          {
+            "name": "Contagion",
+            "level": 5,
+            "usage": {},
+            "notes": ""
+          },
+          {
+            "name": "Insect Plague",
+            "level": 5,
+            "usage": {},
+            "notes": ""
+          },
+          {
+            "name": "Harm",
+            "level": 6,
+            "usage": {},
+            "notes": ""
+          }
+        ]
+      }
+    }
+  ],
+  "reactions": [],
+  "legendaryActions": [
+    {
+      "name": "Attack",
+      "description": "The mummy lord makes one attack with its rotting fist or uses its Dreadful Glare.",
+      "cost": 1,
+      "attackBonus": 0,
+      "savingThrow": {},
+      "damage": [],
+      "damageOptions": []
+    },
+    {
+      "name": "Blinding Dust",
+      "description": "Blinding dust and sand swirls magically around the mummy lord. Each creature within 5 feet of the mummy lord must succeed on a DC 16 Constitution saving throw or be blinded until the end of the creature's next turn.",
+      "cost": 1,
+      "attackBonus": 0,
+      "savingThrow": {
+        "ability": "constitution",
+        "dc": 16,
+        "onSuccess": "none"
+      },
+      "damage": [],
+      "damageOptions": []
+    },
+    {
+      "name": "Blasphemous Word",
+      "description": "The mummy lord utters a blasphemous word. Each non-undead creature within 10 feet of the mummy lord that can hear the magical utterance must succeed on a DC 16 Constitution saving throw or be stunned until the end of the mummy lord's next turn.",
+      "cost": 2,
+      "attackBonus": 0,
+      "savingThrow": {
+        "ability": "constitution",
+        "dc": 16,
+        "onSuccess": "none"
+      },
+      "damage": [],
+      "damageOptions": []
+    },
+    {
+      "name": "Channel Negative Energy",
+      "description": "The mummy lord magically unleashes negative energy. Creatures within 60 feet of the mummy lord, including ones behind barriers and around corners, can't regain hit points until the end of the mummy lord's next turn.",
+      "cost": 2,
+      "attackBonus": 0,
+      "savingThrow": {},
+      "damage": [],
+      "damageOptions": []
+    },
+    {
+      "name": "Whirlwind of Sand",
+      "description": "The mummy lord magically transforms into a whirlwind of sand, moves up to 60 feet, and reverts to its normal form. While in whirlwind form, the mummy lord is immune to all damage, and it can't be grappled, petrified, knocked prone, restrained, or stunned. Equipment worn or carried by the mummy lord remain in its possession.",
+      "cost": 2,
+      "attackBonus": 0,
+      "savingThrow": {},
+      "damage": [],
+      "damageOptions": []
+    }
+  ],
+  "relatedForms": [],
+  "description": "",
+  "dataQuality": {
+    "origin": "5e-bits/5e-database (SRD 5.1, 2014)",
+    "missingFields": [
+      "description"
+    ],
+    "notes": []
+  }
+}

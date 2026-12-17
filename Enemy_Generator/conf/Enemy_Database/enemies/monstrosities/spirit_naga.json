@@ -1,0 +1,224 @@
+{
+  "id": "spirit_naga",
+  "name": "Spirit Naga",
+  "source": "D&D 5e 2014 (SRD 5.1)",
+  "type": "Monstrosity",
+  "subtype": "",
+  "size": "Large",
+  "alignment": "Chaotic Evil",
+  "challengeRating": 8.0,
+  "experiencePoints": 3900,
+  "proficiencyBonus": 3,
+  "baseValues": {
+    "hitDice": "10d10",
+    "hitPoints": 75,
+    "hitPointsRoll": "10d10+20",
+    "armorClass": 15,
+    "speed": {
+      "walk": 40,
+      "fly": 0,
+      "swim": 0,
+      "climb": 0,
+      "burrow": 0,
+      "hover": false
+    },
+    "strength": 18,
+    "dexterity": 17,
+    "constitution": 14,
+    "intelligence": 16,
+    "wisdom": 15,
+    "charisma": 16
+  },
+  "armorClassDetails": [
+    {
+      "type": "natural",
+      "value": 15,
+      "source": ""
+    }
+  ],
+  "savingThrows": {
+    "dexterity": 6,
+    "constitution": 5,
+    "wisdom": 5,
+    "charisma": 6
+  },
+  "skills": {},
+  "damageVulnerabilities": [],
+  "damageResistances": [],
+  "damageImmunities": [
+    "poison"
+  ],
+  "conditionImmunities": [
+    "charmed",
+    "poisoned"
+  ],
+  "senses": {
+    "darkvision": 60,
+    "blindsight": 0,
+    "truesight": 0,
+    "tremorsense": 0,
+    "passivePerception": 12,
+    "blindBeyondRadius": false,
+    "notes": ""
+  },
+  "languages": [
+    "Abyssal",
+    "Common"
+  ],
+  "multiattack": {
+    "description": "",
+    "sequences": []
+  },
+  "attacks": [
+    {
+      "name": "Bite",
+      "description": "Melee Weapon Attack: +7 to hit, reach 10 ft., one creature. Hit: 7 (1d6 + 4) piercing damage, and the target must make a DC 13 Constitution saving throw, taking 31 (7d8) poison damage on a failed save, or half as much damage on a successful one.",
+      "attackType": "melee",
+      "attackKind": "weapon",
+      "attackBonus": 7,
+      "reach": 10,
+      "rangeNormal": 0,
+      "rangeLong": 0,
+      "damage": [
+        {
+          "dice": "1d6+4",
+          "type": "piercing",
+          "notes": "",
+          "savingThrow": {}
+        }
+      ],
+      "damageOptions": [],
+      "savingThrow": {},
+      "usage": {},
+      "variants": []
+    }
+  ],
+  "actions": [],
+  "abilities": [
+    {
+      "name": "Rejuvenation",
+      "description": "If it dies, the naga returns to life in 1d6 days and regains all its hit points. Only a wish spell can prevent this trait from functioning.",
+      "usage": {},
+      "savingThrow": {},
+      "damage": [],
+      "damageOptions": [],
+      "spellcasting": {}
+    },
+    {
+      "name": "Spellcasting",
+      "description": "The naga is a 10th-level spellcaster. Its spellcasting ability is Intelligence (spell save DC 14, +6 to hit with spell attacks), and it needs only verbal components to cast its spells. It has the following wizard spells prepared:\n\n- Cantrips (at will): mage hand, minor illusion, ray of frost\n- 1st level (4 slots): charm person, detect magic, sleep\n- 2nd level (3 slots): detect thoughts, hold person\n- 3rd level (3 slots): lightning bolt, water breathing\n- 4th level (3 slots): blight, dimension door\n- 5th level (2 slots): dominate person",
+      "usage": {},
+      "savingThrow": {},
+      "damage": [],
+      "damageOptions": [],
+      "spellcasting": {
+        "level": 10,
+        "ability": "intelligence",
+        "saveDc": 14,
+        "attackBonus": 6,
+        "spellList": "wizard",
+        "slots": {
+          "1": 4,
+          "2": 3,
+          "3": 3,
+          "4": 3,
+          "5": 2
+        },
+        "componentsRequired": [
+          "V"
+        ],
+        "spells": [
+          {
+            "name": "Mage Hand",
+            "level": 0,
+            "usage": {},
+            "notes": ""
+          },
+          {
+            "name": "Minor Illusion",
+            "level": 0,
+            "usage": {},
+            "notes": ""
+          },
+          {
+            "name": "Ray of Frost",
+            "level": 0,
+            "usage": {},
+            "notes": ""
+          },
+          {
+            "name": "Charm Person",
+            "level": 1,
+            "usage": {},
+            "notes": ""
+          },
+          {
+            "name": "Detect Magic",
+            "level": 1,
+            "usage": {},
+            "notes": ""
+          },
+          {
+            "name": "Sleep",
+            "level": 1,
+            "usage": {},
+            "notes": ""
+          },
+          {
+            "name": "Detect Thoughts",
+            "level": 2,
+            "usage": {},
+            "notes": ""
+          },
+          {
+            "name": "Hold Person",
+            "level": 2,
+            "usage": {},
+            "notes": ""
+          },
+          {
+            "name": "Lightning Bolt",
+            "level": 3,
+            "usage": {},
+            "notes": ""
+          },
+          {
+            "name": "Water Breathing",
+            "level": 3,
+            "usage": {},
+            "notes": ""
+          },
+          {
+            "name": "Blight",
+            "level": 4,
+            "usage": {},
+            "notes": ""
+          },
+          {
+            "name": "Dimension Door",
+            "level": 4,
+            "usage": {},
+            "notes": ""
+          },
+          {
+            "name": "Dominate Person",
+            "level": 5,
+            "usage": {},
+            "notes": ""
+          }
+        ]
+      }
+    }
+  ],
+  "reactions": [],
+  "legendaryActions": [],
+  "relatedForms": [],
+  "description": "",
+  "dataQuality": {
+    "origin": "5e-bits/5e-database (SRD 5.1, 2014)",
+    "missingFields": [
+      "description"
+    ],
+    "notes": []
+  }
+}

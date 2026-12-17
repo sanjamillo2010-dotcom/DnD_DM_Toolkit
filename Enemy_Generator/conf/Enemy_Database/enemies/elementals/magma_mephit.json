@@ -1,0 +1,205 @@
+{
+  "id": "magma_mephit",
+  "name": "Magma Mephit",
+  "source": "D&D 5e 2014 (SRD 5.1)",
+  "type": "Elemental",
+  "subtype": "",
+  "size": "Small",
+  "alignment": "Neutral Evil",
+  "challengeRating": 0.5,
+  "experiencePoints": 100,
+  "proficiencyBonus": 2,
+  "baseValues": {
+    "hitDice": "5d6",
+    "hitPoints": 22,
+    "hitPointsRoll": "5d6+5",
+    "armorClass": 11,
+    "speed": {
+      "walk": 30,
+      "fly": 30,
+      "swim": 0,
+      "climb": 0,
+      "burrow": 0,
+      "hover": false
+    },
+    "strength": 8,
+    "dexterity": 12,
+    "constitution": 12,
+    "intelligence": 7,
+    "wisdom": 10,
+    "charisma": 10
+  },
+  "armorClassDetails": [
+    {
+      "type": "dex",
+      "value": 11,
+      "source": ""
+    }
+  ],
+  "savingThrows": {},
+  "skills": {
+    "stealth": 3
+  },
+  "damageVulnerabilities": [
+    "cold"
+  ],
+  "damageResistances": [],
+  "damageImmunities": [
+    "fire",
+    "poison"
+  ],
+  "conditionImmunities": [
+    "poisoned"
+  ],
+  "senses": {
+    "darkvision": 60,
+    "blindsight": 0,
+    "truesight": 0,
+    "tremorsense": 0,
+    "passivePerception": 10,
+    "blindBeyondRadius": false,
+    "notes": ""
+  },
+  "languages": [
+    "Ignan",
+    "Terran"
+  ],
+  "multiattack": {
+    "description": "",
+    "sequences": []
+  },
+  "attacks": [
+    {
+      "name": "Claws",
+      "description": "Melee Weapon Attack: +3 to hit, reach 5 ft., one creature. Hit: 3 (1d4 + 1) slashing damage plus 2 (1d4) fire damage.",
+      "attackType": "melee",
+      "attackKind": "weapon",
+      "attackBonus": 3,
+      "reach": 5,
+      "rangeNormal": 0,
+      "rangeLong": 0,
+      "damage": [
+        {
+          "dice": "1d4+1",
+          "type": "slashing",
+          "notes": "",
+          "savingThrow": {}
+        },
+        {
+          "dice": "1d4",
+          "type": "fire",
+          "notes": "",
+          "savingThrow": {}
+        }
+      ],
+      "damageOptions": [],
+      "savingThrow": {},
+      "usage": {},
+      "variants": []
+    }
+  ],
+  "actions": [
+    {
+      "name": "Fire Breath",
+      "description": "The mephit exhales a 15-foot cone of fire. Each creature in that area must make a DC 11 Dexterity saving throw, taking 7 (2d6) fire damage on a failed save, or half as much damage on a successful one.",
+      "usage": {
+        "type": "recharge on roll",
+        "times": 0,
+        "dice": "1d6",
+        "minValue": 6,
+        "restTypes": []
+      },
+      "savingThrow": {
+        "ability": "dexterity",
+        "dc": 11,
+        "onSuccess": "half"
+      },
+      "damage": [
+        {
+          "dice": "2d6",
+          "type": "fire",
+          "notes": "",
+          "savingThrow": {}
+        }
+      ],
+      "damageOptions": [],
+      "variants": []
+    }
+  ],
+  "abilities": [
+    {
+      "name": "Death Burst",
+      "description": "When the mephit dies, it explodes in a burst of lava. Each creature within 5 ft. of it must make a DC 11 Dexterity saving throw, taking 7 (2d6) fire damage on a failed save, or half as much damage on a successful one.",
+      "usage": {},
+      "savingThrow": {
+        "ability": "dexterity",
+        "dc": 11,
+        "onSuccess": "half"
+      },
+      "damage": [
+        {
+          "dice": "2d6",
+          "type": "fire",
+          "notes": "",
+          "savingThrow": {}
+        }
+      ],
+      "damageOptions": [],
+      "spellcasting": {}
+    },
+    {
+      "name": "False Appearance",
+      "description": "While the mephit remains motionless, it is indistinguishable from an ordinary mound of magma.",
+      "usage": {},
+      "savingThrow": {},
+      "damage": [],
+      "damageOptions": [],
+      "spellcasting": {}
+    },
+    {
+      "name": "Innate Spellcasting",
+      "description": "The mephit can innately cast heat metal (spell save DC 10), requiring no material components. Its innate spellcasting ability is Charisma.",
+      "usage": {},
+      "savingThrow": {},
+      "damage": [],
+      "damageOptions": [],
+      "spellcasting": {
+        "level": 0,
+        "ability": "charisma",
+        "saveDc": 10,
+        "attackBonus": 0,
+        "spellList": "",
+        "slots": {},
+        "componentsRequired": [
+          "V",
+          "S"
+        ],
+        "spells": [
+          {
+            "name": "Heat Metal",
+            "level": 2,
+            "usage": {
+              "type": "per day",
+              "times": 1,
+              "dice": "",
+              "minValue": 0,
+              "restTypes": []
+            },
+            "notes": ""
+          }
+        ]
+      }
+    }
+  ],
+  "reactions": [],
+  "legendaryActions": [],
+  "relatedForms": [],
+  "description": "",
+  "dataQuality": {
+    "origin": "5e-bits/5e-database (SRD 5.1, 2014)",
+    "missingFields": [
+      "description"
+    ],
+    "notes": []
+  }
+}

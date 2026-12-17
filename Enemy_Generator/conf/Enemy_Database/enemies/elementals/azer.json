@@ -1,0 +1,158 @@
+{
+  "id": "azer",
+  "name": "Azer",
+  "source": "D&D 5e 2014 (SRD 5.1)",
+  "type": "Elemental",
+  "subtype": "",
+  "size": "Medium",
+  "alignment": "Lawful Neutral",
+  "challengeRating": 2.0,
+  "experiencePoints": 450,
+  "proficiencyBonus": 2,
+  "baseValues": {
+    "hitDice": "6d8",
+    "hitPoints": 39,
+    "hitPointsRoll": "6d8+12",
+    "armorClass": 15,
+    "speed": {
+      "walk": 30,
+      "fly": 0,
+      "swim": 0,
+      "climb": 0,
+      "burrow": 0,
+      "hover": false
+    },
+    "strength": 17,
+    "dexterity": 12,
+    "constitution": 15,
+    "intelligence": 12,
+    "wisdom": 13,
+    "charisma": 10
+  },
+  "armorClassDetails": [
+    {
+      "type": "natural",
+      "value": 15,
+      "source": ""
+    },
+    {
+      "type": "armor",
+      "value": 17,
+      "source": "Shield"
+    }
+  ],
+  "savingThrows": {
+    "constitution": 4
+  },
+  "skills": {},
+  "damageVulnerabilities": [],
+  "damageResistances": [],
+  "damageImmunities": [
+    "fire",
+    "poison"
+  ],
+  "conditionImmunities": [
+    "poisoned"
+  ],
+  "senses": {
+    "darkvision": 0,
+    "blindsight": 0,
+    "truesight": 0,
+    "tremorsense": 0,
+    "passivePerception": 11,
+    "blindBeyondRadius": false,
+    "notes": ""
+  },
+  "languages": [
+    "Ignan"
+  ],
+  "multiattack": {
+    "description": "",
+    "sequences": []
+  },
+  "attacks": [
+    {
+      "name": "Warhammer",
+      "description": "Melee Weapon Attack: +5 to hit, reach 5 ft., one target. Hit: 7 (1d8 + 3) bludgeoning damage, or 8 (1d10 + 3) bludgeoning damage if used with two hands to make a melee attack, plus 3 (1d6) fire damage.",
+      "attackType": "melee",
+      "attackKind": "weapon",
+      "attackBonus": 5,
+      "reach": 5,
+      "rangeNormal": 0,
+      "rangeLong": 0,
+      "damage": [
+        {
+          "dice": "1d8+3",
+          "type": "bludgeoning",
+          "notes": "",
+          "savingThrow": {}
+        },
+        {
+          "dice": "1d6",
+          "type": "fire",
+          "notes": "",
+          "savingThrow": {}
+        }
+      ],
+      "damageOptions": [],
+      "savingThrow": {},
+      "usage": {},
+      "variants": []
+    }
+  ],
+  "actions": [],
+  "abilities": [
+    {
+      "name": "Heated Body",
+      "description": "A creature that touches the azer or hits it with a melee attack while within 5 ft. of it takes 5 (1d10) fire damage.",
+      "usage": {},
+      "savingThrow": {},
+      "damage": [
+        {
+          "dice": "1d10",
+          "type": "fire",
+          "notes": "",
+          "savingThrow": {}
+        }
+      ],
+      "damageOptions": [],
+      "spellcasting": {}
+    },
+    {
+      "name": "Heated Weapons",
+      "description": "When the azer hits with a metal melee weapon, it deals an extra 3 (1d6) fire damage (included in the attack).",
+      "usage": {},
+      "savingThrow": {},
+      "damage": [
+        {
+          "dice": "1d6",
+          "type": "fire",
+          "notes": "",
+          "savingThrow": {}
+        }
+      ],
+      "damageOptions": [],
+      "spellcasting": {}
+    },
+    {
+      "name": "Illumination",
+      "description": "The azer sheds bright light in a 10-foot radius and dim light for an additional 10 ft..",
+      "usage": {},
+      "savingThrow": {},
+      "damage": [],
+      "damageOptions": [],
+      "spellcasting": {}
+    }
+  ],
+  "reactions": [],
+  "legendaryActions": [],
+  "relatedForms": [],
+  "description": "",
+  "dataQuality": {
+    "origin": "5e-bits/5e-database (SRD 5.1, 2014)",
+    "missingFields": [
+      "description"
+    ],
+    "notes": []
+  }
+}

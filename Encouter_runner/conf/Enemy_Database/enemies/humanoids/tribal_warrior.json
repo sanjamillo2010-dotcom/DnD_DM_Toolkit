@@ -1,0 +1,114 @@
+{
+  "id": "tribal_warrior",
+  "name": "Tribal Warrior",
+  "source": "D&D 5e 2014 (SRD 5.1)",
+  "type": "Humanoid",
+  "subtype": "Any Race",
+  "size": "Medium",
+  "alignment": "Any Alignment",
+  "challengeRating": 0.125,
+  "experiencePoints": 25,
+  "proficiencyBonus": 2,
+  "baseValues": {
+    "hitDice": "2d8",
+    "hitPoints": 11,
+    "hitPointsRoll": "2d8+2",
+    "armorClass": 12,
+    "speed": {
+      "walk": 30,
+      "fly": 0,
+      "swim": 0,
+      "climb": 0,
+      "burrow": 0,
+      "hover": false
+    },
+    "strength": 13,
+    "dexterity": 11,
+    "constitution": 12,
+    "intelligence": 8,
+    "wisdom": 11,
+    "charisma": 8
+  },
+  "armorClassDetails": [
+    {
+      "type": "armor",
+      "value": 12,
+      "source": "Hide Armor"
+    }
+  ],
+  "savingThrows": {},
+  "skills": {},
+  "damageVulnerabilities": [],
+  "damageResistances": [],
+  "damageImmunities": [],
+  "conditionImmunities": [],
+  "senses": {
+    "darkvision": 0,
+    "blindsight": 0,
+    "truesight": 0,
+    "tremorsense": 0,
+    "passivePerception": 10,
+    "blindBeyondRadius": false,
+    "notes": ""
+  },
+  "languages": [
+    "any one language"
+  ],
+  "multiattack": {
+    "description": "",
+    "sequences": []
+  },
+  "attacks": [
+    {
+      "name": "Spear",
+      "description": "Melee or Ranged Weapon Attack: +3 to hit, reach 5 ft. or range 20/60 ft., one target. Hit: 4 (1d6 + 1) piercing damage, or 5 (1d8 + 1) piercing damage if used with two hands to make a melee attack.",
+      "attackType": "melee_or_ranged",
+      "attackKind": "weapon",
+      "attackBonus": 3,
+      "reach": 5,
+      "rangeNormal": 20,
+      "rangeLong": 60,
+      "damage": [],
+      "damageOptions": [
+        {
+          "dice": "1d6+1",
+          "type": "piercing",
+          "notes": "One handed",
+          "savingThrow": {}
+        },
+        {
+          "dice": "1d8+1",
+          "type": "piercing",
+          "notes": "Two handed",
+          "savingThrow": {}
+        }
+      ],
+      "savingThrow": {},
+      "usage": {},
+      "variants": []
+    }
+  ],
+  "actions": [],
+  "abilities": [
+    {
+      "name": "Pack Tactics",
+      "description": "The warrior has advantage on an attack roll against a creature if at least one of the warrior's allies is within 5 ft. of the creature and the ally isn't incapacitated.",
+      "usage": {},
+      "savingThrow": {},
+      "damage": [],
+      "damageOptions": [],
+      "spellcasting": {}
+    }
+  ],
+  "reactions": [],
+  "legendaryActions": [],
+  "relatedForms": [],
+  "description": "",
+  "dataQuality": {
+    "origin": "5e-bits/5e-database (SRD 5.1, 2014)",
+    "missingFields": [
+      "description"
+    ],
+    "notes": []
+  }
+}

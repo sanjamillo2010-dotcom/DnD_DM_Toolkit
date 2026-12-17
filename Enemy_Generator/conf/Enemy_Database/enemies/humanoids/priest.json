@@ -1,0 +1,199 @@
+{
+  "id": "priest",
+  "name": "Priest",
+  "source": "D&D 5e 2014 (SRD 5.1)",
+  "type": "Humanoid",
+  "subtype": "Any Race",
+  "size": "Medium",
+  "alignment": "Any Alignment",
+  "challengeRating": 2.0,
+  "experiencePoints": 450,
+  "proficiencyBonus": 2,
+  "baseValues": {
+    "hitDice": "5d8",
+    "hitPoints": 27,
+    "hitPointsRoll": "5d8+5",
+    "armorClass": 13,
+    "speed": {
+      "walk": 25,
+      "fly": 0,
+      "swim": 0,
+      "climb": 0,
+      "burrow": 0,
+      "hover": false
+    },
+    "strength": 10,
+    "dexterity": 10,
+    "constitution": 12,
+    "intelligence": 13,
+    "wisdom": 16,
+    "charisma": 13
+  },
+  "armorClassDetails": [
+    {
+      "type": "armor",
+      "value": 13,
+      "source": "Chain Shirt"
+    }
+  ],
+  "savingThrows": {},
+  "skills": {
+    "medicine": 7,
+    "persuasion": 3,
+    "religion": 4
+  },
+  "damageVulnerabilities": [],
+  "damageResistances": [],
+  "damageImmunities": [],
+  "conditionImmunities": [],
+  "senses": {
+    "darkvision": 0,
+    "blindsight": 0,
+    "truesight": 0,
+    "tremorsense": 0,
+    "passivePerception": 13,
+    "blindBeyondRadius": false,
+    "notes": ""
+  },
+  "languages": [
+    "any two languages"
+  ],
+  "multiattack": {
+    "description": "",
+    "sequences": []
+  },
+  "attacks": [
+    {
+      "name": "Mace",
+      "description": "Melee Weapon Attack: +2 to hit, reach 5 ft., one target. Hit: 3 (1d6) bludgeoning damage.",
+      "attackType": "melee",
+      "attackKind": "weapon",
+      "attackBonus": 2,
+      "reach": 5,
+      "rangeNormal": 0,
+      "rangeLong": 0,
+      "damage": [
+        {
+          "dice": "1d6",
+          "type": "bludgeoning",
+          "notes": "",
+          "savingThrow": {}
+        }
+      ],
+      "damageOptions": [],
+      "savingThrow": {},
+      "usage": {},
+      "variants": []
+    }
+  ],
+  "actions": [],
+  "abilities": [
+    {
+      "name": "Divine Eminence",
+      "description": "As a bonus action, the priest can expend a spell slot to cause its melee weapon attacks to magically deal an extra 10 (3d6) radiant damage to a target on a hit. This benefit lasts until the end of the turn. If the priest expends a spell slot of 2nd level or higher, the extra damage increases by 1d6 for each level above 1st.",
+      "usage": {},
+      "savingThrow": {},
+      "damage": [],
+      "damageOptions": [],
+      "spellcasting": {}
+    },
+    {
+      "name": "Spellcasting",
+      "description": "The priest is a 5th-level spellcaster. Its spellcasting ability is Wisdom (spell save DC 13, +5 to hit with spell attacks). The priest has the following cleric spells prepared:\n\n- Cantrips (at will): light, sacred flame, thaumaturgy\n- 1st level (4 slots): cure wounds, guiding bolt, sanctuary\n- 2nd level (3 slots): lesser restoration, spiritual weapon\n- 3rd level (2 slots): dispel magic, spirit guardians",
+      "usage": {},
+      "savingThrow": {},
+      "damage": [],
+      "damageOptions": [],
+      "spellcasting": {
+        "level": 5,
+        "ability": "wisdom",
+        "saveDc": 13,
+        "attackBonus": 5,
+        "spellList": "cleric",
+        "slots": {
+          "1": 4,
+          "2": 3,
+          "3": 2
+        },
+        "componentsRequired": [
+          "V",
+          "S",
+          "M"
+        ],
+        "spells": [
+          {
+            "name": "Light",
+            "level": 0,
+            "usage": {},
+            "notes": ""
+          },
+          {
+            "name": "Sacred Flame",
+            "level": 0,
+            "usage": {},
+            "notes": ""
+          },
+          {
+            "name": "Thaumaturgy",
+            "level": 0,
+            "usage": {},
+            "notes": ""
+          },
+          {
+            "name": "Cure Wounds",
+            "level": 1,
+            "usage": {},
+            "notes": ""
+          },
+          {
+            "name": "Guiding Bolt",
+            "level": 1,
+            "usage": {},
+            "notes": ""
+          },
+          {
+            "name": "Sanctuary",
+            "level": 1,
+            "usage": {},
+            "notes": ""
+          },
+          {
+            "name": "Lesser Restoration",
+            "level": 2,
+            "usage": {},
+            "notes": ""
+          },
+          {
+            "name": "Spiritual Weapon",
+            "level": 2,
+            "usage": {},
+            "notes": ""
+          },
+          {
+            "name": "Dispel Magic",
+            "level": 3,
+            "usage": {},
+            "notes": ""
+          },
+          {
+            "name": "Spirit Guardians",
+            "level": 3,
+            "usage": {},
+            "notes": ""
+          }
+        ]
+      }
+    }
+  ],
+  "reactions": [],
+  "legendaryActions": [],
+  "relatedForms": [],
+  "description": "",
+  "dataQuality": {
+    "origin": "5e-bits/5e-database (SRD 5.1, 2014)",
+    "missingFields": [
+      "description"
+    ],
+    "notes": []
+  }
+}

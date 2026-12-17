@@ -1,0 +1,133 @@
+{
+  "id": "goblin",
+  "name": "Goblin",
+  "source": "D&D 5e 2014 (SRD 5.1)",
+  "type": "Humanoid",
+  "subtype": "Goblinoid",
+  "size": "Small",
+  "alignment": "Neutral Evil",
+  "challengeRating": 0.25,
+  "experiencePoints": 50,
+  "proficiencyBonus": 2,
+  "baseValues": {
+    "hitDice": "2d6",
+    "hitPoints": 7,
+    "hitPointsRoll": "2d6",
+    "armorClass": 15,
+    "speed": {
+      "walk": 30,
+      "fly": 0,
+      "swim": 0,
+      "climb": 0,
+      "burrow": 0,
+      "hover": false
+    },
+    "strength": 8,
+    "dexterity": 14,
+    "constitution": 10,
+    "intelligence": 10,
+    "wisdom": 8,
+    "charisma": 8
+  },
+  "armorClassDetails": [
+    {
+      "type": "armor",
+      "value": 15,
+      "source": "Leather Armor, Shield"
+    }
+  ],
+  "savingThrows": {},
+  "skills": {
+    "stealth": 6
+  },
+  "damageVulnerabilities": [],
+  "damageResistances": [],
+  "damageImmunities": [],
+  "conditionImmunities": [],
+  "senses": {
+    "darkvision": 60,
+    "blindsight": 0,
+    "truesight": 0,
+    "tremorsense": 0,
+    "passivePerception": 9,
+    "blindBeyondRadius": false,
+    "notes": ""
+  },
+  "languages": [
+    "Common",
+    "Goblin"
+  ],
+  "multiattack": {
+    "description": "",
+    "sequences": []
+  },
+  "attacks": [
+    {
+      "name": "Scimitar",
+      "description": "Melee Weapon Attack: +4 to hit, reach 5 ft., one target. Hit: 5 (1d6 + 2) slashing damage.",
+      "attackType": "melee",
+      "attackKind": "weapon",
+      "attackBonus": 4,
+      "reach": 5,
+      "rangeNormal": 0,
+      "rangeLong": 0,
+      "damage": [
+        {
+          "dice": "1d6+2",
+          "type": "slashing",
+          "notes": "",
+          "savingThrow": {}
+        }
+      ],
+      "damageOptions": [],
+      "savingThrow": {},
+      "usage": {},
+      "variants": []
+    },
+    {
+      "name": "Shortbow",
+      "description": "Ranged Weapon Attack: +4 to hit, range 80/320 ft., one target. Hit: 5 (1d6 + 2) piercing damage.",
+      "attackType": "ranged",
+      "attackKind": "weapon",
+      "attackBonus": 4,
+      "reach": 0,
+      "rangeNormal": 80,
+      "rangeLong": 320,
+      "damage": [
+        {
+          "dice": "1d6+2",
+          "type": "piercing",
+          "notes": "",
+          "savingThrow": {}
+        }
+      ],
+      "damageOptions": [],
+      "savingThrow": {},
+      "usage": {},
+      "variants": []
+    }
+  ],
+  "actions": [],
+  "abilities": [
+    {
+      "name": "Nimble Escape",
+      "description": "The goblin can take the Disengage or Hide action as a bonus action on each of its turns.",
+      "usage": {},
+      "savingThrow": {},
+      "damage": [],
+      "damageOptions": [],
+      "spellcasting": {}
+    }
+  ],
+  "reactions": [],
+  "legendaryActions": [],
+  "relatedForms": [],
+  "description": "",
+  "dataQuality": {
+    "origin": "5e-bits/5e-database (SRD 5.1, 2014)",
+    "missingFields": [
+      "description"
+    ],
+    "notes": []
+  }
+}

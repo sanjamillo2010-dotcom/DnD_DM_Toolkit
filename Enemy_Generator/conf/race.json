@@ -1,0 +1,11 @@
+[
+  { "name": "Drakéide", "probability": 5 },
+  { "name": "Nain", "probability": 10 },
+  { "name": "Elfe", "probability": 15 },
+  { "name": "Gnome", "probability": 8 },
+  { "name": "Goliath", "probability": 5 },
+  { "name": "Halfelin", "probability": 8 },
+  { "name": "Humain", "probability": 35 },
+  { "name": "Orc", "probability": 8 },
+  { "name": "Tieffelin", "probability": 6 }
+]

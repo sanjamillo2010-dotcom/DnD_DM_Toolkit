@@ -1,0 +1,395 @@
+{
+  "id": "lich",
+  "name": "Lich",
+  "source": "D&D 5e 2014 (SRD 5.1)",
+  "type": "Undead",
+  "subtype": "",
+  "size": "Medium",
+  "alignment": "Any Evil Alignment",
+  "challengeRating": 21.0,
+  "experiencePoints": 33000,
+  "proficiencyBonus": 7,
+  "baseValues": {
+    "hitDice": "18d8",
+    "hitPoints": 135,
+    "hitPointsRoll": "18d8+54",
+    "armorClass": 17,
+    "speed": {
+      "walk": 30,
+      "fly": 0,
+      "swim": 0,
+      "climb": 0,
+      "burrow": 0,
+      "hover": false
+    },
+    "strength": 11,
+    "dexterity": 16,
+    "constitution": 16,
+    "intelligence": 20,
+    "wisdom": 14,
+    "charisma": 16
+  },
+  "armorClassDetails": [
+    {
+      "type": "natural",
+      "value": 17,
+      "source": ""
+    }
+  ],
+  "savingThrows": {
+    "constitution": 10,
+    "intelligence": 12,
+    "wisdom": 9
+  },
+  "skills": {
+    "arcana": 18,
+    "history": 12,
+    "insight": 9,
+    "perception": 9
+  },
+  "damageVulnerabilities": [],
+  "damageResistances": [
+    "cold",
+    "lightning",
+    "necrotic"
+  ],
+  "damageImmunities": [
+    "poison",
+    "bludgeoning, piercing, and slashing from nonmagical weapons"
+  ],
+  "conditionImmunities": [
+    "charmed",
+    "exhaustion",
+    "frightened",
+    "paralyzed",
+    "poisoned"
+  ],
+  "senses": {
+    "darkvision": 0,
+    "blindsight": 0,
+    "truesight": 120,
+    "tremorsense": 0,
+    "passivePerception": 19,
+    "blindBeyondRadius": false,
+    "notes": ""
+  },
+  "languages": [
+    "Common plus up to five other languages"
+  ],
+  "multiattack": {
+    "description": "",
+    "sequences": []
+  },
+  "attacks": [
+    {
+      "name": "Paralyzing Touch",
+      "description": "Melee Spell Attack: +12 to hit, reach 5 ft., one creature. Hit: 10 (3d6) cold damage. The target must succeed on a DC 18 Constitution saving throw or be paralyzed for 1 minute. The target can repeat the saving throw at the end of each of its turns, ending the effect on itself on a success.",
+      "attackType": "melee",
+      "attackKind": "spell",
+      "attackBonus": 12,
+      "reach": 5,
+      "rangeNormal": 0,
+      "rangeLong": 0,
+      "damage": [
+        {
+          "dice": "3d6",
+          "type": "cold",
+          "notes": "",
+          "savingThrow": {}
+        }
+      ],
+      "damageOptions": [],
+      "savingThrow": {},
+      "usage": {},
+      "variants": []
+    }
+  ],
+  "actions": [],
+  "abilities": [
+    {
+      "name": "Legendary Resistance",
+      "description": "If the lich fails a saving throw, it can choose to succeed instead.",
+      "usage": {
+        "type": "per day",
+        "times": 3,
+        "dice": "",
+        "minValue": 0,
+        "restTypes": []
+      },
+      "savingThrow": {},
+      "damage": [],
+      "damageOptions": [],
+      "spellcasting": {}
+    },
+    {
+      "name": "Rejuvenation",
+      "description": "If it has a phylactery, a destroyed lich gains a new body in 1d10 days, regaining all its hit points and becoming active again. The new body appears within 5 feet of the phylactery.",
+      "usage": {},
+      "savingThrow": {},
+      "damage": [],
+      "damageOptions": [],
+      "spellcasting": {}
+    },
+    {
+      "name": "Spellcasting",
+      "description": "The lich is an 18th-level spellcaster. Its spellcasting ability is Intelligence (spell save DC 20, +12 to hit with spell attacks). The lich has the following wizard spells prepared:\n\n- Cantrips (at will): mage hand, prestidigitation, ray of frost\n- 1st level (4 slots): detect magic, magic missile, shield, thunderwave\n- 2nd level (3 slots): acid arrow, detect thoughts, invisibility, mirror image\n- 3rd level (3 slots): animate dead, counterspell, dispel magic, fireball\n- 4th level (3 slots): blight, dimension door\n- 5th level (3 slots): cloudkill, scrying\n- 6th level (1 slot): disintegrate, globe of invulnerability\n- 7th level (1 slot): finger of death, plane shift\n- 8th level (1 slot): dominate monster, power word stun\n- 9th level (1 slot): power word kill",
+      "usage": {},
+      "savingThrow": {},
+      "damage": [],
+      "damageOptions": [],
+      "spellcasting": {
+        "level": 18,
+        "ability": "intelligence",
+        "saveDc": 20,
+        "attackBonus": 12,
+        "spellList": "wizard",
+        "slots": {
+          "1": 4,
+          "2": 3,
+          "3": 3,
+          "4": 3,
+          "5": 3,
+          "6": 1,
+          "7": 1,
+          "8": 1,
+          "9": 1
+        },
+        "componentsRequired": [
+          "V",
+          "S",
+          "M"
+        ],
+        "spells": [
+          {
+            "name": "Mage Hand",
+            "level": 0,
+            "usage": {},
+            "notes": ""
+          },
+          {
+            "name": "Prestidigitation",
+            "level": 0,
+            "usage": {},
+            "notes": ""
+          },
+          {
+            "name": "Ray of Frost",
+            "level": 0,
+            "usage": {},
+            "notes": ""
+          },
+          {
+            "name": "Detect Magic",
+            "level": 1,
+            "usage": {},
+            "notes": ""
+          },
+          {
+            "name": "Magic Missile",
+            "level": 1,
+            "usage": {},
+            "notes": ""
+          },
+          {
+            "name": "Shield",
+            "level": 1,
+            "usage": {},
+            "notes": ""
+          },
+          {
+            "name": "Thunderwave",
+            "level": 1,
+            "usage": {},
+            "notes": ""
+          },
+          {
+            "name": "Acid Arrow",
+            "level": 2,
+            "usage": {},
+            "notes": ""
+          },
+          {
+            "name": "Detect Thoughts",
+            "level": 2,
+            "usage": {},
+            "notes": ""
+          },
+          {
+            "name": "Invisibility",
+            "level": 2,
+            "usage": {},
+            "notes": ""
+          },
+          {
+            "name": "Mirror Image",
+            "level": 2,
+            "usage": {},
+            "notes": ""
+          },
+          {
+            "name": "Animate Dead",
+            "level": 3,
+            "usage": {},
+            "notes": ""
+          },
+          {
+            "name": "Counterspell",
+            "level": 3,
+            "usage": {},
+            "notes": ""
+          },
+          {
+            "name": "Dispel Magic",
+            "level": 3,
+            "usage": {},
+            "notes": ""
+          },
+          {
+            "name": "Fireball",
+            "level": 3,
+            "usage": {},
+            "notes": ""
+          },
+          {
+            "name": "Blight",
+            "level": 4,
+            "usage": {},
+            "notes": ""
+          },
+          {
+            "name": "Dimension Door",
+            "level": 4,
+            "usage": {},
+            "notes": ""
+          },
+          {
+            "name": "Cloudkill",
+            "level": 5,
+            "usage": {},
+            "notes": ""
+          },
+          {
+            "name": "Scrying",
+            "level": 5,
+            "usage": {},
+            "notes": ""
+          },
+          {
+            "name": "Disintegrate",
+            "level": 6,
+            "usage": {},
+            "notes": ""
+          },
+          {
+            "name": "Globe of Invulnerability",
+            "level": 6,
+            "usage": {},
+            "notes": ""
+          },
+          {
+            "name": "Finger of Death",
+            "level": 7,
+            "usage": {},
+            "notes": ""
+          },
+          {
+            "name": "Plane Shift",
+            "level": 7,
+            "usage": {},
+            "notes": ""
+          },
+          {
+            "name": "Dominate Monster",
+            "level": 8,
+            "usage": {},
+            "notes": ""
+          },
+          {
+            "name": "Power Word Stun",
+            "level": 8,
+            "usage": {},
+            "notes": ""
+          },
+          {
+            "name": "Power Word Kill",
+            "level": 9,
+            "usage": {},
+            "notes": ""
+          }
+        ]
+      }
+    },
+    {
+      "name": "Turn Resistance",
+      "description": "The lich has advantage on saving throws against any effect that turns undead.",
+      "usage": {},
+      "savingThrow": {},
+      "damage": [],
+      "damageOptions": [],
+      "spellcasting": {}
+    }
+  ],
+  "reactions": [],
+  "legendaryActions": [
+    {
+      "name": "Cantrip",
+      "description": "The lich casts a cantrip.",
+      "cost": 1,
+      "attackBonus": 0,
+      "savingThrow": {},
+      "damage": [],
+      "damageOptions": []
+    },
+    {
+      "name": "Paralyzing Touch",
+      "description": "The lich uses its Paralyzing Touch.",
+      "cost": 2,
+      "attackBonus": 0,
+      "savingThrow": {},
+      "damage": [],
+      "damageOptions": []
+    },
+    {
+      "name": "Frightening Gaze",
+      "description": "The lich fixes its gaze on one creature it can see within 10 feet of it. The target must succeed on a DC 18 Wisdom saving throw against this magic or become frightened for 1 minute. The frightened target can repeat the saving throw at the end of each of its turns, ending the effect on itself on a success. If a target's saving throw is successful or the effect ends for it, the target is immune to the lich's gaze for the next 24 hours.",
+      "cost": 2,
+      "attackBonus": 0,
+      "savingThrow": {
+        "ability": "wisdom",
+        "dc": 18,
+        "onSuccess": "none"
+      },
+      "damage": [],
+      "damageOptions": []
+    },
+    {
+      "name": "Disrupt Life",
+      "description": "Each living creature within 20 feet of the lich must make a DC 18 Constitution saving throw against this magic, taking 21 (6d6) necrotic damage on a failed save, or half as much damage on a successful one.",
+      "cost": 3,
+      "attackBonus": 0,
+      "savingThrow": {
+        "ability": "constitution",
+        "dc": 18,
+        "onSuccess": "none"
+      },
+      "damage": [
+        {
+          "dice": "6d6",
+          "type": "necrotic",
+          "notes": "",
+          "savingThrow": {}
+        }
+      ],
+      "damageOptions": []
+    }
+  ],
+  "relatedForms": [],
+  "description": "",
+  "dataQuality": {
+    "origin": "5e-bits/5e-database (SRD 5.1, 2014)",
+    "missingFields": [
+      "description"
+    ],
+    "notes": []
+  }
+}

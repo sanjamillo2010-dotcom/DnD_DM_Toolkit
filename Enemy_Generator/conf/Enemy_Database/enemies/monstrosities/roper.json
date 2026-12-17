@@ -1,0 +1,173 @@
+{
+  "id": "roper",
+  "name": "Roper",
+  "source": "D&D 5e 2014 (SRD 5.1)",
+  "type": "Monstrosity",
+  "subtype": "",
+  "size": "Large",
+  "alignment": "Neutral Evil",
+  "challengeRating": 5.0,
+  "experiencePoints": 1800,
+  "proficiencyBonus": 3,
+  "baseValues": {
+    "hitDice": "11d10",
+    "hitPoints": 93,
+    "hitPointsRoll": "11d10+33",
+    "armorClass": 20,
+    "speed": {
+      "walk": 10,
+      "fly": 0,
+      "swim": 0,
+      "climb": 10,
+      "burrow": 0,
+      "hover": false
+    },
+    "strength": 18,
+    "dexterity": 8,
+    "constitution": 17,
+    "intelligence": 7,
+    "wisdom": 16,
+    "charisma": 6
+  },
+  "armorClassDetails": [
+    {
+      "type": "natural",
+      "value": 20,
+      "source": ""
+    }
+  ],
+  "savingThrows": {},
+  "skills": {
+    "perception": 6,
+    "stealth": 5
+  },
+  "damageVulnerabilities": [],
+  "damageResistances": [],
+  "damageImmunities": [],
+  "conditionImmunities": [],
+  "senses": {
+    "darkvision": 60,
+    "blindsight": 0,
+    "truesight": 0,
+    "tremorsense": 0,
+    "passivePerception": 16,
+    "blindBeyondRadius": false,
+    "notes": ""
+  },
+  "languages": [],
+  "multiattack": {
+    "description": "The roper makes four attacks with its tendrils, uses Reel, and makes one attack with its bite.",
+    "sequences": [
+      [
+        {
+          "name": "Tendril",
+          "count": 4,
+          "countExpression": "",
+          "type": "melee"
+        },
+        {
+          "name": "Reel",
+          "count": 1,
+          "countExpression": "",
+          "type": "ability"
+        },
+        {
+          "name": "Bite",
+          "count": 1,
+          "countExpression": "",
+          "type": "melee"
+        }
+      ]
+    ]
+  },
+  "attacks": [
+    {
+      "name": "Bite",
+      "description": "Melee Weapon Attack: +7 to hit, reach 5 ft., one target. Hit: 22 (4d8 + 4) piercing damage.",
+      "attackType": "melee",
+      "attackKind": "weapon",
+      "attackBonus": 7,
+      "reach": 5,
+      "rangeNormal": 0,
+      "rangeLong": 0,
+      "damage": [
+        {
+          "dice": "4d8+4",
+          "type": "piercing",
+          "notes": "",
+          "savingThrow": {}
+        }
+      ],
+      "damageOptions": [],
+      "savingThrow": {},
+      "usage": {},
+      "variants": []
+    },
+    {
+      "name": "Tendril",
+      "description": "Melee Weapon Attack: +7 to hit, reach 50 ft., one creature. Hit: The target is grappled (escape DC 15). Until the grapple ends, the target is restrained and has disadvantage on Strength checks and Strength saving throws, and the roper can't use the same tendril on another target.",
+      "attackType": "melee",
+      "attackKind": "weapon",
+      "attackBonus": 7,
+      "reach": 50,
+      "rangeNormal": 0,
+      "rangeLong": 0,
+      "damage": [],
+      "damageOptions": [],
+      "savingThrow": {},
+      "usage": {},
+      "variants": []
+    }
+  ],
+  "actions": [
+    {
+      "name": "Reel",
+      "description": "The roper pulls each creature grappled by it up to 25 ft. straight toward it.",
+      "usage": {},
+      "savingThrow": {},
+      "damage": [],
+      "damageOptions": [],
+      "variants": []
+    }
+  ],
+  "abilities": [
+    {
+      "name": "False Appearance",
+      "description": "While the roper remains motionless, it is indistinguishable from a normal cave formation, such as a stalagmite.",
+      "usage": {},
+      "savingThrow": {},
+      "damage": [],
+      "damageOptions": [],
+      "spellcasting": {}
+    },
+    {
+      "name": "Grasping Tendrils",
+      "description": "The roper can have up to six tendrils at a time. Each tendril can be attacked (AC 20; 10 hit points; immunity to poison and psychic damage). Destroying a tendril deals no damage to the roper, which can extrude a replacement tendril on its next turn. A tendril can also be broken if a creature takes an action and succeeds on a DC 15 Strength check against it.",
+      "usage": {},
+      "savingThrow": {},
+      "damage": [],
+      "damageOptions": [],
+      "spellcasting": {}
+    },
+    {
+      "name": "Spider Climb",
+      "description": "The roper can climb difficult surfaces, including upside down on ceilings, without needing to make an ability check.",
+      "usage": {},
+      "savingThrow": {},
+      "damage": [],
+      "damageOptions": [],
+      "spellcasting": {}
+    }
+  ],
+  "reactions": [],
+  "legendaryActions": [],
+  "relatedForms": [],
+  "description": "",
+  "dataQuality": {
+    "origin": "5e-bits/5e-database (SRD 5.1, 2014)",
+    "missingFields": [
+      "description"
+    ],
+    "notes": []
+  }
+}

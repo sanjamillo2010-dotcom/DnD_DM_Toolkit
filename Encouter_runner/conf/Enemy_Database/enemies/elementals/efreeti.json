@@ -1,0 +1,289 @@
+{
+  "id": "efreeti",
+  "name": "Efreeti",
+  "source": "D&D 5e 2014 (SRD 5.1)",
+  "type": "Elemental",
+  "subtype": "",
+  "size": "Large",
+  "alignment": "Lawful Evil",
+  "challengeRating": 11.0,
+  "experiencePoints": 7200,
+  "proficiencyBonus": 4,
+  "baseValues": {
+    "hitDice": "16d10",
+    "hitPoints": 200,
+    "hitPointsRoll": "16d10+112",
+    "armorClass": 17,
+    "speed": {
+      "walk": 40,
+      "fly": 60,
+      "swim": 0,
+      "climb": 0,
+      "burrow": 0,
+      "hover": false
+    },
+    "strength": 22,
+    "dexterity": 12,
+    "constitution": 24,
+    "intelligence": 16,
+    "wisdom": 15,
+    "charisma": 16
+  },
+  "armorClassDetails": [
+    {
+      "type": "natural",
+      "value": 17,
+      "source": ""
+    }
+  ],
+  "savingThrows": {
+    "intelligence": 7,
+    "wisdom": 6,
+    "charisma": 7
+  },
+  "skills": {},
+  "damageVulnerabilities": [],
+  "damageResistances": [],
+  "damageImmunities": [
+    "fire"
+  ],
+  "conditionImmunities": [],
+  "senses": {
+    "darkvision": 120,
+    "blindsight": 0,
+    "truesight": 0,
+    "tremorsense": 0,
+    "passivePerception": 12,
+    "blindBeyondRadius": false,
+    "notes": ""
+  },
+  "languages": [
+    "Ignan"
+  ],
+  "multiattack": {
+    "description": "The efreeti makes two scimitar attacks or uses its Hurl Flame twice.",
+    "sequences": [
+      [
+        {
+          "name": "Scimitar",
+          "count": 2,
+          "countExpression": "",
+          "type": "melee"
+        }
+      ],
+      [
+        {
+          "name": "Hurl Flame",
+          "count": 2,
+          "countExpression": "",
+          "type": "ranged"
+        }
+      ]
+    ]
+  },
+  "attacks": [
+    {
+      "name": "Scimitar",
+      "description": "Melee Weapon Attack: +10 to hit, reach 5 ft., one target. Hit: 13 (2d6 + 6) slashing damage plus 7 (2d6) fire damage.",
+      "attackType": "melee",
+      "attackKind": "weapon",
+      "attackBonus": 10,
+      "reach": 5,
+      "rangeNormal": 0,
+      "rangeLong": 0,
+      "damage": [
+        {
+          "dice": "2d6+6",
+          "type": "slashing",
+          "notes": "",
+          "savingThrow": {}
+        },
+        {
+          "dice": "2d6",
+          "type": "fire",
+          "notes": "",
+          "savingThrow": {}
+        }
+      ],
+      "damageOptions": [],
+      "savingThrow": {},
+      "usage": {},
+      "variants": []
+    },
+    {
+      "name": "Hurl Flame",
+      "description": "Ranged Spell Attack: +7 to hit, range 120 ft., one target. Hit: 17 (5d6) fire damage.",
+      "attackType": "ranged",
+      "attackKind": "spell",
+      "attackBonus": 7,
+      "reach": 0,
+      "rangeNormal": 120,
+      "rangeLong": 0,
+      "damage": [
+        {
+          "dice": "5d6",
+          "type": "fire",
+          "notes": "",
+          "savingThrow": {}
+        }
+      ],
+      "damageOptions": [],
+      "savingThrow": {},
+      "usage": {},
+      "variants": []
+    }
+  ],
+  "actions": [],
+  "abilities": [
+    {
+      "name": "Elemental Demise",
+      "description": "If the efreeti dies, its body disintegrates in a flash of fire and puff of smoke, leaving behind only equipment the djinni was wearing or carrying.",
+      "usage": {},
+      "savingThrow": {},
+      "damage": [],
+      "damageOptions": [],
+      "spellcasting": {}
+    },
+    {
+      "name": "Innate Spellcasting",
+      "description": "The efreeti's innate spell casting ability is Charisma (spell save DC 15, +7 to hit with spell attacks). It can innately cast the following spells, requiring no material components:\n\nAt will: detect magic\n3/day: enlarge/reduce, tongues\n1/day each: conjure elemental (fire elemental only), gaseous form, invisibility, major image, plane shift, wall of fire",
+      "usage": {},
+      "savingThrow": {},
+      "damage": [],
+      "damageOptions": [],
+      "spellcasting": {
+        "level": 0,
+        "ability": "charisma",
+        "saveDc": 15,
+        "attackBonus": 7,
+        "spellList": "",
+        "slots": {},
+        "componentsRequired": [
+          "V",
+          "S"
+        ],
+        "spells": [
+          {
+            "name": "Detect Magic",
+            "level": 1,
+            "usage": {
+              "type": "at will",
+              "times": 0,
+              "dice": "",
+              "minValue": 0,
+              "restTypes": []
+            },
+            "notes": ""
+          },
+          {
+            "name": "Enlarge/Reduce",
+            "level": 2,
+            "usage": {
+              "type": "per day",
+              "times": 3,
+              "dice": "",
+              "minValue": 0,
+              "restTypes": []
+            },
+            "notes": ""
+          },
+          {
+            "name": "Tongues",
+            "level": 3,
+            "usage": {
+              "type": "per day",
+              "times": 3,
+              "dice": "",
+              "minValue": 0,
+              "restTypes": []
+            },
+            "notes": ""
+          },
+          {
+            "name": "Conjure Elemental",
+            "level": 5,
+            "usage": {
+              "type": "per day",
+              "times": 1,
+              "dice": "",
+              "minValue": 0,
+              "restTypes": []
+            },
+            "notes": "Fire Elemental only"
+          },
+          {
+            "name": "Gaseous Form",
+            "level": 3,
+            "usage": {
+              "type": "per day",
+              "times": 1,
+              "dice": "",
+              "minValue": 0,
+              "restTypes": []
+            },
+            "notes": ""
+          },
+          {
+            "name": "Invisibility",
+            "level": 2,
+            "usage": {
+              "type": "per day",
+              "times": 1,
+              "dice": "",
+              "minValue": 0,
+              "restTypes": []
+            },
+            "notes": ""
+          },
+          {
+            "name": "Major Image",
+            "level": 3,
+            "usage": {
+              "type": "per day",
+              "times": 1,
+              "dice": "",
+              "minValue": 0,
+              "restTypes": []
+            },
+            "notes": ""
+          },
+          {
+            "name": "Plane Shift",
+            "level": 7,
+            "usage": {
+              "type": "per day",
+              "times": 1,
+              "dice": "",
+              "minValue": 0,
+              "restTypes": []
+            },
+            "notes": ""
+          },
+          {
+            "name": "Wall of Fire",
+            "level": 4,
+            "usage": {
+              "type": "per day",
+              "times": 1,
+              "dice": "",
+              "minValue": 0,
+              "restTypes": []
+            },
+            "notes": ""
+          }
+        ]
+      }
+    }
+  ],
+  "reactions": [],
+  "legendaryActions": [],
+  "relatedForms": [],
+  "description": "",
+  "dataQuality": {
+    "origin": "5e-bits/5e-database (SRD 5.1, 2014)",
+    "missingFields": [
+      "description"
+    ],
+    "notes": []
+  }
+}

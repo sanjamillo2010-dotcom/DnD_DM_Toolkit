@@ -1,0 +1,155 @@
+{
+  "id": "spy",
+  "name": "Spy",
+  "source": "D&D 5e 2014 (SRD 5.1)",
+  "type": "Humanoid",
+  "subtype": "Any Race",
+  "size": "Medium",
+  "alignment": "Any Alignment",
+  "challengeRating": 1.0,
+  "experiencePoints": 200,
+  "proficiencyBonus": 2,
+  "baseValues": {
+    "hitDice": "6d8",
+    "hitPoints": 27,
+    "hitPointsRoll": "6d8",
+    "armorClass": 12,
+    "speed": {
+      "walk": 30,
+      "fly": 0,
+      "swim": 0,
+      "climb": 0,
+      "burrow": 0,
+      "hover": false
+    },
+    "strength": 10,
+    "dexterity": 15,
+    "constitution": 10,
+    "intelligence": 12,
+    "wisdom": 14,
+    "charisma": 16
+  },
+  "armorClassDetails": [
+    {
+      "type": "dex",
+      "value": 12,
+      "source": ""
+    }
+  ],
+  "savingThrows": {},
+  "skills": {
+    "deception": 5,
+    "insight": 4,
+    "investigation": 5,
+    "perception": 6,
+    "persuasion": 5,
+    "stealth": 4
+  },
+  "damageVulnerabilities": [],
+  "damageResistances": [],
+  "damageImmunities": [],
+  "conditionImmunities": [],
+  "senses": {
+    "darkvision": 0,
+    "blindsight": 0,
+    "truesight": 0,
+    "tremorsense": 0,
+    "passivePerception": 16,
+    "blindBeyondRadius": false,
+    "notes": ""
+  },
+  "languages": [
+    "any two languages"
+  ],
+  "multiattack": {
+    "description": "The spy makes two melee attacks.",
+    "sequences": [
+      [
+        {
+          "name": "Shortsword",
+          "count": 2,
+          "countExpression": "",
+          "type": "melee"
+        }
+      ]
+    ]
+  },
+  "attacks": [
+    {
+      "name": "Shortsword",
+      "description": "Melee Weapon Attack: +4 to hit, reach 5 ft., one target. Hit: 5 (1d6 + 2) piercing damage.",
+      "attackType": "melee",
+      "attackKind": "weapon",
+      "attackBonus": 4,
+      "reach": 5,
+      "rangeNormal": 0,
+      "rangeLong": 0,
+      "damage": [
+        {
+          "dice": "1d6+2",
+          "type": "piercing",
+          "notes": "",
+          "savingThrow": {}
+        }
+      ],
+      "damageOptions": [],
+      "savingThrow": {},
+      "usage": {},
+      "variants": []
+    },
+    {
+      "name": "Hand Crossbow",
+      "description": "Ranged Weapon Attack: +4 to hit, range 30/120 ft., one target. Hit: 5 (1d6 + 2) piercing damage.",
+      "attackType": "ranged",
+      "attackKind": "weapon",
+      "attackBonus": 4,
+      "reach": 0,
+      "rangeNormal": 30,
+      "rangeLong": 120,
+      "damage": [
+        {
+          "dice": "1d6+2",
+          "type": "piercing",
+          "notes": "",
+          "savingThrow": {}
+        }
+      ],
+      "damageOptions": [],
+      "savingThrow": {},
+      "usage": {},
+      "variants": []
+    }
+  ],
+  "actions": [],
+  "abilities": [
+    {
+      "name": "Cunning Action",
+      "description": "On each of its turns, the spy can use a bonus action to take the Dash, Disengage, or Hide action.",
+      "usage": {},
+      "savingThrow": {},
+      "damage": [],
+      "damageOptions": [],
+      "spellcasting": {}
+    },
+    {
+      "name": "Sneak Attack (1/Turn)",
+      "description": "The spy deals an extra 7 (2d6) damage when it hits a target with a weapon attack and has advantage on the attack roll, or when the target is within 5 ft. of an ally of the spy that isn't incapacitated and the spy doesn't have disadvantage on the attack roll.",
+      "usage": {},
+      "savingThrow": {},
+      "damage": [],
+      "damageOptions": [],
+      "spellcasting": {}
+    }
+  ],
+  "reactions": [],
+  "legendaryActions": [],
+  "relatedForms": [],
+  "description": "",
+  "dataQuality": {
+    "origin": "5e-bits/5e-database (SRD 5.1, 2014)",
+    "missingFields": [
+      "description"
+    ],
+    "notes": []
+  }
+}

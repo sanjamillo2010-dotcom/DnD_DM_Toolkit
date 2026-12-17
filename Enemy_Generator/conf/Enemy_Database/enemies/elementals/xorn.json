@@ -1,0 +1,168 @@
+{
+  "id": "xorn",
+  "name": "Xorn",
+  "source": "D&D 5e 2014 (SRD 5.1)",
+  "type": "Elemental",
+  "subtype": "",
+  "size": "Medium",
+  "alignment": "Neutral",
+  "challengeRating": 5.0,
+  "experiencePoints": 1800,
+  "proficiencyBonus": 3,
+  "baseValues": {
+    "hitDice": "7d8",
+    "hitPoints": 73,
+    "hitPointsRoll": "7d8+42",
+    "armorClass": 19,
+    "speed": {
+      "walk": 20,
+      "fly": 0,
+      "swim": 0,
+      "climb": 0,
+      "burrow": 20,
+      "hover": false
+    },
+    "strength": 17,
+    "dexterity": 10,
+    "constitution": 22,
+    "intelligence": 11,
+    "wisdom": 10,
+    "charisma": 11
+  },
+  "armorClassDetails": [
+    {
+      "type": "natural",
+      "value": 19,
+      "source": ""
+    }
+  ],
+  "savingThrows": {},
+  "skills": {
+    "perception": 6,
+    "stealth": 3
+  },
+  "damageVulnerabilities": [],
+  "damageResistances": [
+    "piercing and slashing from nonmagical weapons that aren't adamantine"
+  ],
+  "damageImmunities": [],
+  "conditionImmunities": [],
+  "senses": {
+    "darkvision": 60,
+    "blindsight": 0,
+    "truesight": 0,
+    "tremorsense": 60,
+    "passivePerception": 16,
+    "blindBeyondRadius": false,
+    "notes": ""
+  },
+  "languages": [
+    "Terran"
+  ],
+  "multiattack": {
+    "description": "The xorn makes three claw attacks and one bite attack.",
+    "sequences": [
+      [
+        {
+          "name": "Claw",
+          "count": 3,
+          "countExpression": "",
+          "type": "melee"
+        },
+        {
+          "name": "Bite",
+          "count": 1,
+          "countExpression": "",
+          "type": "melee"
+        }
+      ]
+    ]
+  },
+  "attacks": [
+    {
+      "name": "Bite",
+      "description": "Melee Weapon Attack: +6 to hit, reach 5 ft., one target. Hit: 13 (3d6 + 3) piercing damage.",
+      "attackType": "melee",
+      "attackKind": "weapon",
+      "attackBonus": 6,
+      "reach": 5,
+      "rangeNormal": 0,
+      "rangeLong": 0,
+      "damage": [
+        {
+          "dice": "3d6+3",
+          "type": "piercing",
+          "notes": "",
+          "savingThrow": {}
+        }
+      ],
+      "damageOptions": [],
+      "savingThrow": {},
+      "usage": {},
+      "variants": []
+    },
+    {
+      "name": "Claw",
+      "description": "Melee Weapon Attack: +6 to hit, reach 5 ft., one target. Hit: 6 (1d6 + 3) slashing damage.",
+      "attackType": "melee",
+      "attackKind": "weapon",
+      "attackBonus": 6,
+      "reach": 5,
+      "rangeNormal": 0,
+      "rangeLong": 0,
+      "damage": [
+        {
+          "dice": "1d6+3",
+          "type": "slashing",
+          "notes": "",
+          "savingThrow": {}
+        }
+      ],
+      "damageOptions": [],
+      "savingThrow": {},
+      "usage": {},
+      "variants": []
+    }
+  ],
+  "actions": [],
+  "abilities": [
+    {
+      "name": "Earth Glide",
+      "description": "The xorn can burrow through nonmagical, unworked earth and stone. While doing so, the xorn doesn't disturb the material it moves through.",
+      "usage": {},
+      "savingThrow": {},
+      "damage": [],
+      "damageOptions": [],
+      "spellcasting": {}
+    },
+    {
+      "name": "Stone Camouflage",
+      "description": "The xorn has advantage on Dexterity (Stealth) checks made to hide in rocky terrain.",
+      "usage": {},
+      "savingThrow": {},
+      "damage": [],
+      "damageOptions": [],
+      "spellcasting": {}
+    },
+    {
+      "name": "Treasure Sense",
+      "description": "The xorn can pinpoint, by scent, the location of precious metals and stones, such as coins and gems, within 60 ft. of it.",
+      "usage": {},
+      "savingThrow": {},
+      "damage": [],
+      "damageOptions": [],
+      "spellcasting": {}
+    }
+  ],
+  "reactions": [],
+  "legendaryActions": [],
+  "relatedForms": [],
+  "description": "",
+  "dataQuality": {
+    "origin": "5e-bits/5e-database (SRD 5.1, 2014)",
+    "missingFields": [
+      "description"
+    ],
+    "notes": []
+  }
+}

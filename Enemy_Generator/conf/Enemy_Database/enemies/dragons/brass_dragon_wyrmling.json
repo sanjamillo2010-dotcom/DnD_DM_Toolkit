@@ -1,0 +1,126 @@
+{
+  "id": "brass_dragon_wyrmling",
+  "name": "Brass Dragon Wyrmling",
+  "source": "D&D 5e 2014 (SRD 5.1)",
+  "type": "Dragon",
+  "subtype": "",
+  "size": "Medium",
+  "alignment": "Chaotic Good",
+  "challengeRating": 1.0,
+  "experiencePoints": 200,
+  "proficiencyBonus": 2,
+  "baseValues": {
+    "hitDice": "3d8",
+    "hitPoints": 16,
+    "hitPointsRoll": "3d8+3",
+    "armorClass": 16,
+    "speed": {
+      "walk": 30,
+      "fly": 60,
+      "swim": 0,
+      "climb": 0,
+      "burrow": 15,
+      "hover": false
+    },
+    "strength": 15,
+    "dexterity": 10,
+    "constitution": 13,
+    "intelligence": 10,
+    "wisdom": 11,
+    "charisma": 13
+  },
+  "armorClassDetails": [
+    {
+      "type": "natural",
+      "value": 16,
+      "source": ""
+    }
+  ],
+  "savingThrows": {
+    "dexterity": 2,
+    "constitution": 3,
+    "wisdom": 2,
+    "charisma": 3
+  },
+  "skills": {
+    "perception": 4,
+    "stealth": 2
+  },
+  "damageVulnerabilities": [],
+  "damageResistances": [],
+  "damageImmunities": [
+    "fire"
+  ],
+  "conditionImmunities": [],
+  "senses": {
+    "darkvision": 60,
+    "blindsight": 10,
+    "truesight": 0,
+    "tremorsense": 0,
+    "passivePerception": 14,
+    "blindBeyondRadius": false,
+    "notes": ""
+  },
+  "languages": [
+    "Draconic"
+  ],
+  "multiattack": {
+    "description": "",
+    "sequences": []
+  },
+  "attacks": [
+    {
+      "name": "Bite",
+      "description": "Melee Weapon Attack: +4 to hit, reach 5 ft., one target. Hit: 7 (1d10 + 2) piercing damage.",
+      "attackType": "melee",
+      "attackKind": "weapon",
+      "attackBonus": 4,
+      "reach": 5,
+      "rangeNormal": 0,
+      "rangeLong": 0,
+      "damage": [
+        {
+          "dice": "1d10+2",
+          "type": "piercing",
+          "notes": "",
+          "savingThrow": {}
+        }
+      ],
+      "damageOptions": [],
+      "savingThrow": {},
+      "usage": {},
+      "variants": []
+    }
+  ],
+  "actions": [
+    {
+      "name": "Breath Weapons",
+      "description": "The dragon uses one of the following breath weapons.\nFire Breath. The dragon exhales fire in an 20-foot line that is 5 feet wide. Each creature in that line must make a DC 11 Dexterity saving throw, taking 14 (4d6) fire damage on a failed save, or half as much damage on a successful one.\nSleep Breath. The dragon exhales sleep gas in a 15-foot cone. Each creature in that area must succeed on a DC 11 Constitution saving throw or fall unconscious for 1 minute. This effect ends for a creature if the creature takes damage or someone uses an action to wake it.",
+      "usage": {
+        "type": "recharge on roll",
+        "times": 0,
+        "dice": "1d6",
+        "minValue": 5,
+        "restTypes": []
+      },
+      "savingThrow": {},
+      "damage": [],
+      "damageOptions": [],
+      "variants": []
+    }
+  ],
+  "abilities": [],
+  "reactions": [],
+  "legendaryActions": [],
+  "relatedForms": [],
+  "description": "",
+  "dataQuality": {
+    "origin": "5e-bits/5e-database (SRD 5.1, 2014)",
+    "missingFields": [
+      "description"
+    ],
+    "notes": [
+      "experiencePoints corrigé: la source indiquait 100, la valeur SRD pour CR 1 est 200."
+    ]
+  }
+}

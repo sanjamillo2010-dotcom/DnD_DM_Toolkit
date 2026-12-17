@@ -1,0 +1,284 @@
+{
+  "id": "oni",
+  "name": "Oni",
+  "source": "D&D 5e 2014 (SRD 5.1)",
+  "type": "Giant",
+  "subtype": "",
+  "size": "Large",
+  "alignment": "Lawful Evil",
+  "challengeRating": 7.0,
+  "experiencePoints": 2900,
+  "proficiencyBonus": 3,
+  "baseValues": {
+    "hitDice": "13d10",
+    "hitPoints": 110,
+    "hitPointsRoll": "13d10+39",
+    "armorClass": 16,
+    "speed": {
+      "walk": 30,
+      "fly": 30,
+      "swim": 0,
+      "climb": 0,
+      "burrow": 0,
+      "hover": false
+    },
+    "strength": 19,
+    "dexterity": 11,
+    "constitution": 16,
+    "intelligence": 14,
+    "wisdom": 12,
+    "charisma": 15
+  },
+  "armorClassDetails": [
+    {
+      "type": "armor",
+      "value": 16,
+      "source": "Chain Mail"
+    }
+  ],
+  "savingThrows": {
+    "dexterity": 3,
+    "constitution": 6,
+    "wisdom": 4,
+    "charisma": 5
+  },
+  "skills": {
+    "arcana": 5,
+    "deception": 8,
+    "perception": 4
+  },
+  "damageVulnerabilities": [],
+  "damageResistances": [],
+  "damageImmunities": [],
+  "conditionImmunities": [],
+  "senses": {
+    "darkvision": 60,
+    "blindsight": 0,
+    "truesight": 0,
+    "tremorsense": 0,
+    "passivePerception": 14,
+    "blindBeyondRadius": false,
+    "notes": ""
+  },
+  "languages": [
+    "Common",
+    "Giant"
+  ],
+  "multiattack": {
+    "description": "The oni makes two attacks, either with its claws or its glaive.",
+    "sequences": [
+      [
+        {
+          "name": "Glaive",
+          "count": 2,
+          "countExpression": "",
+          "type": "melee"
+        }
+      ],
+      [
+        {
+          "name": "Claw (Oni Form Only)",
+          "count": 2,
+          "countExpression": "",
+          "type": "melee"
+        }
+      ],
+      [
+        {
+          "name": "Glaive",
+          "count": 1,
+          "countExpression": "",
+          "type": "melee"
+        },
+        {
+          "name": "Claw (Oni Form Only)",
+          "count": 1,
+          "countExpression": "",
+          "type": "melee"
+        }
+      ]
+    ]
+  },
+  "attacks": [
+    {
+      "name": "Claw (Oni Form Only)",
+      "description": "Melee Weapon Attack: +7 to hit, reach 5 ft., one target. Hit: 8 (1d8 + 4) slashing damage.",
+      "attackType": "melee",
+      "attackKind": "weapon",
+      "attackBonus": 7,
+      "reach": 5,
+      "rangeNormal": 0,
+      "rangeLong": 0,
+      "damage": [
+        {
+          "dice": "1d8+4",
+          "type": "slashing",
+          "notes": "",
+          "savingThrow": {}
+        }
+      ],
+      "damageOptions": [],
+      "savingThrow": {},
+      "usage": {},
+      "variants": []
+    },
+    {
+      "name": "Glaive",
+      "description": "Melee Weapon Attack: +7 to hit, reach 10 ft., one target. Hit: 15 (2d10 + 4) slashing damage, or 9 (1d10 + 4) slashing damage in Small or Medium form.",
+      "attackType": "melee",
+      "attackKind": "weapon",
+      "attackBonus": 7,
+      "reach": 10,
+      "rangeNormal": 0,
+      "rangeLong": 0,
+      "damage": [
+        {
+          "dice": "2d10+4",
+          "type": "slashing",
+          "notes": "",
+          "savingThrow": {}
+        }
+      ],
+      "damageOptions": [],
+      "savingThrow": {},
+      "usage": {},
+      "variants": []
+    }
+  ],
+  "actions": [
+    {
+      "name": "Change Shape",
+      "description": "The oni magically polymorphs into a Small or Medium humanoid, into a Large giant, or back into its true form. Other than its size, its statistics are the same in each form. The only equipment that is transformed is its glaive, which shrinks so that it can be wielded in humanoid form. If the oni dies, it reverts to its true form, and its glaive reverts to its normal size.",
+      "usage": {},
+      "savingThrow": {},
+      "damage": [],
+      "damageOptions": [],
+      "variants": []
+    }
+  ],
+  "abilities": [
+    {
+      "name": "Innate Spellcasting",
+      "description": "The oni's innate spellcasting ability is Charisma (spell save DC 13). The oni can innately cast the following spells, requiring no material components:\n\nAt will: darkness, invisibility\n1/day each: charm person, cone of cold, gaseous form, sleep",
+      "usage": {},
+      "savingThrow": {},
+      "damage": [],
+      "damageOptions": [],
+      "spellcasting": {
+        "level": 0,
+        "ability": "charisma",
+        "saveDc": 13,
+        "attackBonus": 0,
+        "spellList": "",
+        "slots": {},
+        "componentsRequired": [
+          "V",
+          "S"
+        ],
+        "spells": [
+          {
+            "name": "Darkness",
+            "level": 2,
+            "usage": {
+              "type": "at will",
+              "times": 0,
+              "dice": "",
+              "minValue": 0,
+              "restTypes": []
+            },
+            "notes": ""
+          },
+          {
+            "name": "Invisibility",
+            "level": 2,
+            "usage": {
+              "type": "at will",
+              "times": 0,
+              "dice": "",
+              "minValue": 0,
+              "restTypes": []
+            },
+            "notes": ""
+          },
+          {
+            "name": "Charm Person",
+            "level": 1,
+            "usage": {
+              "type": "per day",
+              "times": 1,
+              "dice": "",
+              "minValue": 0,
+              "restTypes": []
+            },
+            "notes": ""
+          },
+          {
+            "name": "Cone of Cold",
+            "level": 5,
+            "usage": {
+              "type": "per day",
+              "times": 1,
+              "dice": "",
+              "minValue": 0,
+              "restTypes": []
+            },
+            "notes": ""
+          },
+          {
+            "name": "Gaseous Form",
+            "level": 3,
+            "usage": {
+              "type": "per day",
+              "times": 1,
+              "dice": "",
+              "minValue": 0,
+              "restTypes": []
+            },
+            "notes": ""
+          },
+          {
+            "name": "Sleep",
+            "level": 1,
+            "usage": {
+              "type": "per day",
+              "times": 1,
+              "dice": "",
+              "minValue": 0,
+              "restTypes": []
+            },
+            "notes": ""
+          }
+        ]
+      }
+    },
+    {
+      "name": "Magic Weapons",
+      "description": "The oni's weapon attacks are magical.",
+      "usage": {},
+      "savingThrow": {},
+      "damage": [],
+      "damageOptions": [],
+      "spellcasting": {}
+    },
+    {
+      "name": "Regeneration",
+      "description": "The oni regains 10 hit points at the start of its turn if it has at least 1 hit point.",
+      "usage": {},
+      "savingThrow": {},
+      "damage": [],
+      "damageOptions": [],
+      "spellcasting": {}
+    }
+  ],
+  "reactions": [],
+  "legendaryActions": [],
+  "relatedForms": [],
+  "description": "",
+  "dataQuality": {
+    "origin": "5e-bits/5e-database (SRD 5.1, 2014)",
+    "missingFields": [
+      "description"
+    ],
+    "notes": []
+  }
+}

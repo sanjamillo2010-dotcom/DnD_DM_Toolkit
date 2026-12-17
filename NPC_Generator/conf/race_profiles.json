@@ -1,0 +1,436 @@
+{
+  "Drakéide": {
+    "names": [
+      "Rhazek Cendreforge",
+      "Kethra Vifécaille",
+      "Sszar Vieuxserment",
+      "Varesh Cœur-de-Braise",
+      "Tazra Écaillebrune",
+      "Merek Flamme-de-cuivre",
+      "Ishka Griffe-dorée"
+    ],
+    "appearances": [
+      "Des écailles cuivrées captent la lumière autour de ses yeux dorés.",
+      "Une corne est fendue et polie, comme si elle avait été réparée avec soin.",
+      "Il porte un manteau de voyage taillé pour laisser sa queue libre.",
+      "De fines écailles bleu nuit couvrent ses mains et remontent jusqu'aux poignets.",
+      "Une petite bouffée de fumée lui échappe parfois lorsqu'il rit.",
+      "Une écaille plus claire au-dessus de son sourcil ressemble à une petite flamme.",
+      "Des plaques de métal gravées protègent ses épaules sans cacher ses écailles.",
+      "Une sacoche contient des pierres polies qu’elle offre aux personnes qu’elle apprécie."
+    ],
+    "personalities": [
+      "Il choisit ses mots avec soin et tient chaque promesse comme un contrat.",
+      "Compétitif sans être mauvais perdant, il félicite toujours son adversaire.",
+      "Il pose des questions directes et préfère une réponse honnête à une réponse agréable.",
+      "Il garde son calme en public, mais rit volontiers avec les personnes de confiance.",
+      "Fier de son héritage, il aime pourtant apprendre les coutumes des autres.",
+      "Il prend le temps de comprendre un affront avant de décider s’il mérite une réponse.",
+      "Elle adore les concours de cuisine épicée et refuse de reconnaître ses limites.",
+      "Il garde les lettres de ses proches pliées dans une pochette imperméable."
+    ]
+  },
+  "Nain": {
+    "names": [
+      "Dagna Marteaugris",
+      "Borin Fendepierre",
+      "Orla Brassecuivre",
+      "Hadrik Forgebrune",
+      "Brynja Cœur-de-fer",
+      "Keldan Brassepierre",
+      "Marnie Marteau-doux"
+    ],
+    "appearances": [
+      "Sa barbe est tressée avec des anneaux gravés de dates importantes.",
+      "De la poussière de pierre reste incrustée dans les plis de ses manches.",
+      "Il porte un lourd manteau de laine et une broche représentant son clan.",
+      "Ses lunettes de travail sont perchées sur un nez marqué par la suie.",
+      "Une vieille hache de mineur lui sert maintenant de canne.",
+      "Un tablier de forgeron cache une tunique brodée aux couleurs de son clan.",
+      "Ses sourcils épais sont tressés avec du fil de cuivre.",
+      "Une sacoche de pierre à aiguiser pend à sa ceinture avec une précision maniaque."
+    ],
+    "personalities": [
+      "Elle se souvient des faveurs reçues et trouve toujours une façon de les rendre.",
+      "Patient avec les apprentis, il devient intraitable quand quelqu'un bâcle son travail.",
+      "Il raconte les longues histoires en commençant par la fin, juste pour voir qui écoute.",
+      "Prudent avec l'argent, elle se montre étonnamment généreuse pour un bon repas.",
+      "Il aime les débats francs et déteste qu'on confonde désaccord et manque de respect.",
+      "Elle juge une promesse à ce que la personne fait le lendemain matin.",
+      "Il collectionne les recettes de soupe et défend la sienne avec passion.",
+      "Elle supporte mal le gaspillage, mais prête volontiers ses outils."
+    ]
+  },
+  "Elfe": {
+    "names": [
+      "Aelwen Brumeclaire",
+      "Thael Silar",
+      "Nimra Feuillelune",
+      "Eryndor Rosée",
+      "Lethariel Aubeverte",
+      "Syrion Ventdoux",
+      "Mireth Ombre-de-saule"
+    ],
+    "appearances": [
+      "Ses longues oreilles sont ornées de fils d'argent et de petites feuilles séchées.",
+      "Des taches pâles sur sa peau dessinent une constellation irrégulière.",
+      "Elle porte des vêtements souples aux couleurs de l'écorce et de la mousse.",
+      "Ses cheveux clairs sont attachés par une branche vivante qui bourgeonne.",
+      "Ses yeux réfléchissent la lumière comme ceux d'un animal au crépuscule.",
+      "Une cape légère change de couleur avec la lumière, du vert mousse à l’argent.",
+      "Des bracelets de bois portent les noms de lieux qu’il a traversés.",
+      "Elle a noué un ruban de couleur différente autour de chaque mèche importante."
+    ],
+    "personalities": [
+      "Il laisse les silences durer et remarque ce que les autres n'osent pas dire.",
+      "Curieuse des vies brèves, elle collectionne les recettes et les anecdotes ordinaires.",
+      "Il planifie à long terme, mais sait reconnaître quand l'instant présent compte davantage.",
+      "Elle est franche sur ses sentiments et maladroite face aux politesses de cour.",
+      "Il aime transmettre son savoir, à condition que l'élève pose ses propres questions.",
+      "Elle écoute jusqu’au bout, puis pose la question que personne n’avait envisagé.",
+      "Il collectionne les chansons de voyage et oublie souvent de noter leur origine.",
+      "Elle préfère les petits actes de bonté aux serments solennels."
+    ]
+  },
+  "Gnome": {
+    "names": [
+      "Pipa Cuivregrain",
+      "Nimble Poussièrebleue",
+      "Tilo Rouagevert",
+      "Vessa Clochevive",
+      "Bibi Pince-rouage",
+      "Odo Pissenlit",
+      "Zella Tournevis"
+    ],
+    "appearances": [
+      "De petites lunettes grossissantes pendent au bout d'une chaîne colorée.",
+      "Ses poches tintent de pièces, de vis et d'objets dont l'usage reste mystérieux.",
+      "Une mèche rebelle dépasse d'un bonnet couvert de broderies.",
+      "Des taches d'encre et de poudre colorée décorent ses doigts.",
+      "Elle a customisé ses bottes avec des boucles qui cliquettent à chaque pas.",
+      "Une montre démontée est attachée à son col comme une broche.",
+      "Ses gants sans doigts portent des taches de peinture de toutes les couleurs.",
+      "Une minuscule boussole est cousue dans le revers de sa veste."
+    ],
+    "personalities": [
+      "Il transforme les problèmes en expériences et prend des notes même quand ça rate.",
+      "Elle s'enthousiasme vite, mais sait écouter quand quelqu'un lui demande une pause.",
+      "Il adore les énigmes et offre des indices plutôt que de donner la réponse.",
+      "Elle parle vite quand elle est nerveuse et encore plus vite quand elle est ravie.",
+      "Il préfère réparer un objet cassé que remplacer quelque chose qui peut encore servir.",
+      "Elle teste ses inventions sur des objets inanimés avant de les proposer aux autres.",
+      "Il adore expliquer ses idées, mais sait reconnaître quand quelqu’un a besoin de calme.",
+      "Elle tient un carnet de choses qui l’ont fait rire chaque jour."
+    ]
+  },
+  "Goliath": {
+    "names": [
+      "Korga Hautes-crêtes",
+      "Varn Pierre-de-givre",
+      "Sena Oragecalme",
+      "Thokar Pas-des-nuages",
+      "Runa Sommet-gris",
+      "Korran Neige-lente",
+      "Bera Marche-loin"
+    ],
+    "appearances": [
+      "De pâles marques minérales traversent ses épaules comme des veines de marbre.",
+      "Elle porte une cape épaisse dont les coutures racontent plusieurs voyages en montagne.",
+      "Ses cheveux sont noués par une corde tressée et une unique plume grise.",
+      "Une vieille entaille blanchit sa joue, mais son sourire reste facile.",
+      "Sa grande silhouette est enveloppée dans des vêtements simples, reprisés avec minutie.",
+      "Des motifs bleus peints sur ses bras rappellent les crêtes de sa montagne natale.",
+      "Elle porte une écharpe tricotée par une personne beaucoup plus petite qu’elle.",
+      "Une corde usée nouée à son poignet marque la fin d’un ancien voyage."
+    ],
+    "personalities": [
+      "Il mesure sa réussite à l'effort fourni, pas au fait d'avoir surpassé les autres.",
+      "Elle apprécie les défis, mais sait demander de l'aide sans y voir une faiblesse.",
+      "Il parle peu de ses propres exploits et se rappelle surtout ceux de ses compagnons.",
+      "Elle est calme sous pression et préfère désamorcer une dispute avant qu'elle ne dégénère.",
+      "Il prend les compétitions au sérieux, puis partage volontiers le repas avec ses rivaux.",
+      "Il ne confond jamais force et autorité, et demande l’avis des plus discrets.",
+      "Elle aime apprendre des jeux locaux et accepte volontiers de perdre au début.",
+      "Il garde une patience immense pour les enfants et très peu pour les fanfarons."
+    ]
+  },
+  "Halfelin": {
+    "names": [
+      "Lilo Bouton-d'Or",
+      "Merric Pommebrune",
+      "Tessa Piedléger",
+      "Perrin Farinefine",
+      "Mina Pétale-de-pomme",
+      "Tobin Trois-pommes",
+      "Lotte Chaussebrune"
+    ],
+    "appearances": [
+      "Ses boucles dépassent d'un foulard noué avec un soin impeccable.",
+      "Un sac de voyage bien trop grand pour lui est rempli de provisions maison.",
+      "Des chaussures robustes sont décorées de petites clochettes silencieuses.",
+      "Elle porte un gilet multicolore avec une poche secrète cousue par sa grand-mère.",
+      "De la farine sur sa manche trahit une récente visite en cuisine.",
+      "Une broche en forme de tarte est fixée sur son gilet impeccable.",
+      "Elle porte un parapluie coloré assez solide pour servir de bâton de marche.",
+      "Une ficelle autour de son poignet sert à mesurer tout ce qu’elle veut cuisiner."
+    ],
+    "personalities": [
+      "Il trouve facilement sa place dans un groupe sans chercher à en prendre la tête.",
+      "Elle fait preuve d'un courage tranquille dès qu'un ami est en difficulté.",
+      "Il connaît le nom des aubergistes sur plusieurs routes et se rappelle leurs histoires.",
+      "Elle aime les plaisirs simples, mais n'hésite pas à partir vers l'inconnu.",
+      "Il désamorce les tensions avec une remarque douce plutôt qu'une grande leçon.",
+      "Il offre d’abord du thé, même quand la situation semble réclamer une épée.",
+      "Elle est curieuse des inconnus, mais ne confie pas facilement les secrets de sa famille.",
+      "Il sait transformer un repas ordinaire en fête sans faire de grands préparatifs."
+    ]
+  },
+  "Humain": {
+    "names": [
+      "Mira Thorn",
+      "Aldric Voss",
+      "Nessa Reed",
+      "Bastien Ronce",
+      "Émilie Valbrume",
+      "Jonas Riveclaire",
+      "Sabine Corneille"
+    ],
+    "appearances": [
+      "Un uniforme soigneusement repris porte encore l'insigne d'une ancienne unité.",
+      "Ses mains calleuses contrastent avec une écriture étonnamment élégante.",
+      "Elle porte une collection de boutons dépareillés, chacun lié à un souvenir.",
+      "Un manteau usé est rapiécé avec des tissus venus de plusieurs régions.",
+      "Un petit carnet dépasse de sa poche, rempli de croquis et de rendez-vous.",
+      "Une manche porte le sceau effacé d’une ancienne compagnie de théâtre.",
+      "Il a une paire de lunettes réparée avec du fil de laiton.",
+      "Ses bottes sont impeccables, mais son sac de voyage semble avoir vécu dix ans."
+    ],
+    "personalities": [
+      "Il change d'avis quand les faits le convainquent et n'en a pas honte.",
+      "Elle se fait des alliés en posant des questions sincères plutôt qu'en promettant trop.",
+      "Il poursuit un objectif ambitieux sans oublier les petites responsabilités du quotidien.",
+      "Elle apprend vite les usages locaux et sait reconnaître ses erreurs.",
+      "Il garde une liste de dettes, non pour réclamer, mais pour ne pas oublier qui l'a aidé.",
+      "Elle change de sujet quand elle remarque que quelqu’un se sent exclu.",
+      "Il cache mal sa rivalité bon enfant avec son frère aîné.",
+      "Elle garde les reçus de ses achats et les classe avec un sérieux surprenant."
+    ]
+  },
+  "Orc": {
+    "names": [
+      "Grishka Brisefer",
+      "Morga Pluie-rouge",
+      "Urzog Main-d'argile",
+      "Rakka Vent-de-plaine",
+      "Dorga Deux-ruisseaux",
+      "Kragh Main-de-velours",
+      "Shuma Feu-de-foyer"
+    ],
+    "appearances": [
+      "De petites tresses maintiennent ses cheveux hors de son visage pendant le travail.",
+      "Une défense est cerclée d'or tandis que l'autre porte une simple ficelle nouée.",
+      "Il porte un manteau de laine épaisse, marqué par la pluie et les longs trajets.",
+      "Des motifs géométriques peints sur ses bras correspondent à une carte de voyage.",
+      "Sa vieille armure est décorée de rubans offerts par ses compagnons.",
+      "Ses défenses sont décorées de petites perles en bois offertes par ses neveux.",
+      "Une cape de pluie vert sombre est reprisée avec des fils orange vif.",
+      "Il porte une gourde sculptée et polie par un proche."
+    ],
+    "personalities": [
+      "Elle préfère la clarté aux sous-entendus et admet volontiers quand elle ne sait pas.",
+      "Il utilise sa force avec retenue et se méfie des gens qui cherchent à impressionner.",
+      "Elle aime les discussions animées, mais s'excuse vite si elle a blessé quelqu'un.",
+      "Il est loyal sans être docile et pose toujours des questions avant de suivre un ordre.",
+      "Elle se fixe des objectifs difficiles et encourage les autres à choisir les leurs.",
+      "Elle apprécie les excuses sincères et n’exige pas que les gens soient parfaits.",
+      "Il aime raconter les erreurs qu’il a commises pour éviter aux autres de les répéter.",
+      "Elle défend les siens sans hésiter, mais laisse chacun parler pour lui-même."
+    ]
+  },
+  "Tieffelin": {
+    "names": [
+      "Nym Vesper",
+      "Kael Ombreflamme",
+      "Sivra Cornebrune",
+      "Maelis Rougesonge",
+      "Veyra Cendrebleue",
+      "Riven Douce-épine",
+      "Selyne Étoile-rouge"
+    ],
+    "appearances": [
+      "Ses cornes sont gravées de minuscules motifs floraux plutôt que de runes.",
+      "Une queue fine s'enroule autour d'un tabouret quand elle se concentre.",
+      "Des yeux couleur d'ambre ressortent sur une peau bleu ardoise.",
+      "Il porte des gants brodés pour protéger ses paumes couvertes de petites écailles.",
+      "Un ruban vif noué à ses cornes contraste avec ses vêtements sobres.",
+      "Une chaîne fine relie ses cornes à une petite clochette en argent.",
+      "Il porte une écharpe longue qui s’enroule parfois autour de sa queue.",
+      "Des motifs d’encre blanche décorent ses cornes sans chercher à les cacher."
+    ],
+    "personalities": [
+      "Elle teste l'humour des gens avant de leur confier ses pensées sérieuses.",
+      "Il est attentif aux préjugés, mais refuse de laisser les autres dicter qui il doit être.",
+      "Elle sait retourner une conversation tendue avec une question inattendue.",
+      "Il protège farouchement sa vie privée et respecte celle des autres.",
+      "Elle est idéaliste en secret et cache mal sa joie quand quelqu'un agit avec bonté.",
+      "Il désamorce les curiosités indiscrètes par une plaisanterie bien placée.",
+      "Elle se méfie des promesses grandioses et croit davantage aux habitudes fiables.",
+      "Il aime les bals masqués, surtout parce qu’ils rendent les jugements moins rapides."
+    ]
+  },
+  "Aasimar": {
+    "names": [
+      "Elyra Aubeclaire",
+      "Soren Halo-doux",
+      "Mirelle Solstice",
+      "Iriane Cielcalme",
+      "Liora Matin-doux",
+      "Caël Lumière-de-pluie",
+      "Neria Cielargent"
+    ],
+    "appearances": [
+      "Une lueur discrète semble accrocher ses cheveux lorsqu'il se tient au soleil.",
+      "Ses yeux argentés brillent plus fort lorsqu'elle est émue.",
+      "De fines marques lumineuses apparaissent sur ses joues quand il se concentre.",
+      "Elle porte un médaillon terni qui ne la quitte jamais.",
+      "Une auréole de taches dorées entoure ses pupilles.",
+      "De fines lignes dorées apparaissent sur ses mains quand elle soigne quelqu’un.",
+      "Un manteau gris cache des vêtements brodés d’étoiles presque invisibles.",
+      "Ses cheveux ont une mèche blanche qui brille légèrement au clair de lune."
+    ],
+    "personalities": [
+      "Elle veut aider, mais apprend à demander aux autres ce dont ils ont réellement besoin.",
+      "Il doute parfois de sa vocation et préfère les gestes utiles aux grands discours.",
+      "Elle garde un humour sec qui surprend ceux qui s'attendent à une sainte.",
+      "Il se montre patient avec les erreurs d'autrui, mais exigeant envers ses propres choix.",
+      "Elle défend l'espoir sans prétendre que les choses finiront toujours bien.",
+      "Elle refuse qu’on la traite comme un symbole plutôt que comme une personne.",
+      "Il remarque les efforts que les autres font en silence et les remercie précisément.",
+      "Elle aime les chansons comiques et les raconte avec un sérieux parfaitement feint."
+    ]
+  },
+  "Firbolg": {
+    "names": [
+      "Brannoc Feuillegrise",
+      "Eira Moussevive",
+      "Orren Ruisseau",
+      "Fennel Boiscalme",
+      "Mossan Brume-racine",
+      "Lielle Sève-douce",
+      "Olan Feuille-de-pluie"
+    ],
+    "appearances": [
+      "Des fleurs minuscules poussent dans ses cheveux épais au printemps.",
+      "Sa peau bleutée porte des taches pâles semblables à l'écorce de bouleau.",
+      "Il s'appuie sur un bâton vivant dont les feuilles changent avec la saison.",
+      "Une grande cape cousue de feuilles séchées cache presque entièrement sa silhouette.",
+      "Des traces de terre sur ses bottes sentent encore la forêt après la pluie.",
+      "Des feuilles rouges sont tressées dans sa barbe épaisse.",
+      "Une sacoche de toile contient graines, ficelle et petits outils de jardin.",
+      "Son manteau sent le cèdre et porte des traces de pollen jaune."
+    ],
+    "personalities": [
+      "Elle parle doucement aux animaux et plus franchement aux personnes qui les maltraitent.",
+      "Il préfère réparer un tort sans être vu, mais accepte parfois qu'on le remercie.",
+      "Elle a besoin de temps seule après les foules et prévient ses amis avant de partir.",
+      "Il est curieux des villes, même s'il prétend ne s'y rendre que pour une course.",
+      "Elle protège les lieux sauvages sans croire que toute construction est forcément mauvaise.",
+      "Il respecte les frontières et attend toujours qu’on l’invite avant d’entrer.",
+      "Elle sait écouter longtemps sans presser quelqu’un de trouver une solution.",
+      "Il observe les oiseaux pour se calmer avant une conversation difficile."
+    ]
+  },
+  "Gobelin": {
+    "names": [
+      "Zik Pattes-rapides",
+      "Nix Boulon",
+      "Vikka Gribouille",
+      "Ruk Petit-tonnerre",
+      "Yikka Bric-à-brac",
+      "Grom Pignon",
+      "Skriva Trois-boutons"
+    ],
+    "appearances": [
+      "Ses grandes oreilles sont couvertes de boucles récupérées et soigneusement assorties.",
+      "Une besace pleine d'outils est presque aussi large que ses épaules.",
+      "Des lunettes rondes sont maintenues par un fil de cuivre derrière une oreille.",
+      "Il porte des bottes de tailles différentes, réparées avec des pièces de métal.",
+      "Une écharpe rouge vif lui sert à la fois de ceinture et de réserve de bandages.",
+      "Un casque trop grand est maintenu par une sangle de cuir soigneusement nouée.",
+      "Elle porte un assortiment de clés dont aucune ne semble ouvrir la même porte.",
+      "Des dessins de plans et de créatures couvrent l’intérieur de sa cape."
+    ],
+    "personalities": [
+      "Elle repère les issues d'une pièce par habitude et se détend quand les autres le savent.",
+      "Il négocie avec enthousiasme, mais respecte toujours un accord conclu de bonne foi.",
+      "Elle improvise avec ce qu'elle trouve et garde les objets cassés pour leurs pièces.",
+      "Il semble impatient, mais sait rester concentré quand quelqu'un compte sur lui.",
+      "Elle aime surprendre les gens par sa générosité, surtout ceux qui l'ont sous-estimée.",
+      "Il demande toujours ce qu’un objet cassé peut encore faire avant de le jeter.",
+      "Elle sait reconnaître la peur chez les autres et ne s’en moque jamais.",
+      "Il est fier de ses petites victoires et célèbre celles des autres tout autant."
+    ]
+  },
+  "Kobold": {
+    "names": [
+      "Krix Étincelle",
+      "Sszik Cuivrequeue",
+      "Tikka Petite-flamme",
+      "Vek Poussière-d'or",
+      "Rizzi Éclat-de-laiton",
+      "Kex Griffe-rapide",
+      "Mikka Braiseclaire"
+    ],
+    "appearances": [
+      "Ses écailles rouge sombre sont polies et luisantes comme des pierres précieuses.",
+      "Une longue queue porte plusieurs anneaux récupérés lors de ses voyages.",
+      "Il a fixé une minuscule lanterne à son sac pour garder les mains libres.",
+      "Ses petites cornes sont enveloppées de rubans de couleur différente.",
+      "Un tablier couvert de poches protège ses vêtements des étincelles.",
+      "Des lunettes de protection reposent sur son front entre deux petites cornes.",
+      "Sa queue porte un ruban différent pour chaque lieu où elle a trouvé refuge.",
+      "Un carnet imperméable est attaché à son poignet par une cordelette."
+    ],
+    "personalities": [
+      "Elle réfléchit en parlant et préfère qu'on lui laisse le temps de finir son idée.",
+      "Il adore les plans compliqués, mais sait reconnaître quand une solution simple suffit.",
+      "Elle se montre prudente avec les inconnus et très démonstrative avec ses amis.",
+      "Il admire le travail bien fait et félicite les artisans, même ses rivaux.",
+      "Elle transforme sa nervosité en questions précises et en listes soigneusement rangées.",
+      "Elle demande des consignes précises et devient très inventive quand elles manquent.",
+      "Il protège les objets qu’on lui confie avec une loyauté presque cérémonielle.",
+      "Elle adore les histoires de dragons, mais préfère les héros qui savent s’excuser."
+    ]
+  },
+  "Tabaxi": {
+    "names": [
+      "Moustache-de-Lune",
+      "Pas-de-Pluie",
+      "Œil-sur-l'Horizon",
+      "Rire-de-Corbeau",
+      "Saut-de-Brume",
+      "Murmure-de-Rivière",
+      "Plume-sur-la-Branche"
+    ],
+    "appearances": [
+      "Son pelage tacheté est brossé avec soin, à l'exception d'une mèche rebelle.",
+      "Des bracelets de voyage tintent doucement à chacun de ses pas souples.",
+      "Une cape courte laisse visibles ses motifs rayés et une longue queue expressive.",
+      "Ses oreilles pivotent vers chaque nouveau son avant qu'il ne tourne la tête.",
+      "Des plumes colorées sont attachées à ses cheveux comme des souvenirs de voyage.",
+      "Son pelage roux est plus clair au bout de ses pattes et de ses oreilles.",
+      "Une sacoche est couverte de badges représentant les villes qu’elle a visitées.",
+      "Il porte un monocle qu’il n’utilise que pour lire les cartes anciennes."
+    ],
+    "personalities": [
+      "Elle collectionne les histoires et demande toujours la permission avant de fouiller.",
+      "Il poursuit les mystères avec passion, mais note soigneusement le chemin du retour.",
+      "Elle a besoin de bouger pour réfléchir et respecte ceux qui préfèrent rester tranquilles.",
+      "Il charme facilement les inconnus, puis se montre étonnamment réservé sur son passé.",
+      "Elle prend plaisir aux petites découvertes et partage volontiers ses trouvailles.",
+      "Il pose beaucoup de questions, mais n’insiste jamais quand quelqu’un refuse de répondre.",
+      "Elle se lasse des routines, sauf de son rituel quotidien pour nourrir les oiseaux.",
+      "Il remarque les objets intéressants et demande toujours avant de les toucher."
+    ]
+  }
+}

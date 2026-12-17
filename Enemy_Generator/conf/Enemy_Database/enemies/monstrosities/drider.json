@@ -1,0 +1,304 @@
+{
+  "id": "drider",
+  "name": "Drider",
+  "source": "D&D 5e 2014 (SRD 5.1)",
+  "type": "Monstrosity",
+  "subtype": "",
+  "size": "Large",
+  "alignment": "Chaotic Evil",
+  "challengeRating": 6.0,
+  "experiencePoints": 2300,
+  "proficiencyBonus": 3,
+  "baseValues": {
+    "hitDice": "13d10",
+    "hitPoints": 123,
+    "hitPointsRoll": "13d10+52",
+    "armorClass": 19,
+    "speed": {
+      "walk": 30,
+      "fly": 0,
+      "swim": 0,
+      "climb": 30,
+      "burrow": 0,
+      "hover": false
+    },
+    "strength": 16,
+    "dexterity": 16,
+    "constitution": 18,
+    "intelligence": 13,
+    "wisdom": 14,
+    "charisma": 12
+  },
+  "armorClassDetails": [
+    {
+      "type": "natural",
+      "value": 19,
+      "source": ""
+    }
+  ],
+  "savingThrows": {},
+  "skills": {
+    "perception": 5,
+    "stealth": 9
+  },
+  "damageVulnerabilities": [],
+  "damageResistances": [],
+  "damageImmunities": [],
+  "conditionImmunities": [],
+  "senses": {
+    "darkvision": 120,
+    "blindsight": 0,
+    "truesight": 0,
+    "tremorsense": 0,
+    "passivePerception": 15,
+    "blindBeyondRadius": false,
+    "notes": ""
+  },
+  "languages": [
+    "Elvish",
+    "Undercommon"
+  ],
+  "multiattack": {
+    "description": "The drider makes three attacks, either with its longsword or its longbow. It can replace one of those attacks with a bite attack.",
+    "sequences": [
+      [
+        {
+          "name": "Longsword",
+          "count": 3,
+          "countExpression": "",
+          "type": "melee"
+        }
+      ],
+      [
+        {
+          "name": "Longbow",
+          "count": 3,
+          "countExpression": "",
+          "type": "ranged"
+        }
+      ],
+      [
+        {
+          "name": "Longsword",
+          "count": 2,
+          "countExpression": "",
+          "type": "melee"
+        },
+        {
+          "name": "Bite",
+          "count": 1,
+          "countExpression": "",
+          "type": "melee"
+        }
+      ],
+      [
+        {
+          "name": "Longbow",
+          "count": 2,
+          "countExpression": "",
+          "type": "ranged"
+        },
+        {
+          "name": "Bite",
+          "count": 1,
+          "countExpression": "",
+          "type": "melee"
+        }
+      ]
+    ]
+  },
+  "attacks": [
+    {
+      "name": "Bite",
+      "description": "Melee Weapon Attack: +6 to hit, reach 5 ft., one creature. Hit: 2 (1d4) piercing damage plus 9 (2d8) poison damage.",
+      "attackType": "melee",
+      "attackKind": "weapon",
+      "attackBonus": 6,
+      "reach": 5,
+      "rangeNormal": 0,
+      "rangeLong": 0,
+      "damage": [
+        {
+          "dice": "1d4",
+          "type": "piercing",
+          "notes": "",
+          "savingThrow": {}
+        },
+        {
+          "dice": "2d8",
+          "type": "poison",
+          "notes": "",
+          "savingThrow": {}
+        }
+      ],
+      "damageOptions": [],
+      "savingThrow": {},
+      "usage": {},
+      "variants": []
+    },
+    {
+      "name": "Longsword",
+      "description": "Melee Weapon Attack: +6 to hit, reach 5 ft., one target. Hit: 7 (1d8 + 3) slashing damage, or 8 (1d10 + 3) slashing damage if used with two hands.",
+      "attackType": "melee",
+      "attackKind": "weapon",
+      "attackBonus": 6,
+      "reach": 5,
+      "rangeNormal": 0,
+      "rangeLong": 0,
+      "damage": [],
+      "damageOptions": [
+        {
+          "dice": "1d8+3",
+          "type": "slashing",
+          "notes": "One handed",
+          "savingThrow": {}
+        },
+        {
+          "dice": "1d10+3",
+          "type": "slashing",
+          "notes": "Two handed",
+          "savingThrow": {}
+        }
+      ],
+      "savingThrow": {},
+      "usage": {},
+      "variants": []
+    },
+    {
+      "name": "Longbow",
+      "description": "Ranged Weapon Attack: +6 to hit, range 150/600 ft., one target. Hit: 7 (1d8 + 3) piercing damage plus 4 (1d8) poison damage.",
+      "attackType": "ranged",
+      "attackKind": "weapon",
+      "attackBonus": 6,
+      "reach": 0,
+      "rangeNormal": 150,
+      "rangeLong": 600,
+      "damage": [
+        {
+          "dice": "1d8+3",
+          "type": "piercing",
+          "notes": "",
+          "savingThrow": {}
+        },
+        {
+          "dice": "1d8",
+          "type": "poison",
+          "notes": "",
+          "savingThrow": {}
+        }
+      ],
+      "damageOptions": [],
+      "savingThrow": {},
+      "usage": {},
+      "variants": []
+    }
+  ],
+  "actions": [],
+  "abilities": [
+    {
+      "name": "Fey Ancestry",
+      "description": "The drider has advantage on saving throws against being charmed, and magic can't put the drider to sleep.",
+      "usage": {},
+      "savingThrow": {},
+      "damage": [],
+      "damageOptions": [],
+      "spellcasting": {}
+    },
+    {
+      "name": "Innate Spellcasting",
+      "description": "The drider's innate spellcasting ability is Wisdom (spell save DC 13). The drider can innately cast the following spells, requiring no material components:\nAt will: dancing lights\n1/day each: darkness, faerie fire",
+      "usage": {},
+      "savingThrow": {},
+      "damage": [],
+      "damageOptions": [],
+      "spellcasting": {
+        "level": 0,
+        "ability": "wisdom",
+        "saveDc": 13,
+        "attackBonus": 0,
+        "spellList": "",
+        "slots": {},
+        "componentsRequired": [
+          "V",
+          "S"
+        ],
+        "spells": [
+          {
+            "name": "Dancing Lights",
+            "level": 1,
+            "usage": {
+              "type": "at will",
+              "times": 0,
+              "dice": "",
+              "minValue": 0,
+              "restTypes": []
+            },
+            "notes": ""
+          },
+          {
+            "name": "Darkness",
+            "level": 2,
+            "usage": {
+              "type": "per day",
+              "times": 1,
+              "dice": "",
+              "minValue": 0,
+              "restTypes": []
+            },
+            "notes": ""
+          },
+          {
+            "name": "Faerie Fire",
+            "level": 1,
+            "usage": {
+              "type": "per day",
+              "times": 1,
+              "dice": "",
+              "minValue": 0,
+              "restTypes": []
+            },
+            "notes": ""
+          }
+        ]
+      }
+    },
+    {
+      "name": "Spider Climb",
+      "description": "The drider can climb difficult surfaces, including upside down on ceilings, without needing to make an ability check.",
+      "usage": {},
+      "savingThrow": {},
+      "damage": [],
+      "damageOptions": [],
+      "spellcasting": {}
+    },
+    {
+      "name": "Sunlight Sensitivity",
+      "description": "While in sunlight, the drider has disadvantage on attack rolls, as well as on Wisdom (Perception) checks that rely on sight.",
+      "usage": {},
+      "savingThrow": {},
+      "damage": [],
+      "damageOptions": [],
+      "spellcasting": {}
+    },
+    {
+      "name": "Web Walker",
+      "description": "The drider ignores movement restrictions caused by webbing.",
+      "usage": {},
+      "savingThrow": {},
+      "damage": [],
+      "damageOptions": [],
+      "spellcasting": {}
+    }
+  ],
+  "reactions": [],
+  "legendaryActions": [],
+  "relatedForms": [],
+  "description": "",
+  "dataQuality": {
+    "origin": "5e-bits/5e-database (SRD 5.1, 2014)",
+    "missingFields": [
+      "description"
+    ],
+    "notes": []
+  }
+}

@@ -1,0 +1,9 @@
+NPC Information
+----------------------------------------
+Name: Aldric Voss
+Race: Tieffelin
+Class: Roublard
+Apparence: Cheveux bouclés retenus par un ruban rouge
+Perssonnality: Optimiste à l'excès, même lorsque tout semble perdu
+Motivtion: Protéger un village contre une menace dont personne ne croit l'existence
+Intro: Il sort d'une boutique avec une plante qui semble se débattre dans son pot.

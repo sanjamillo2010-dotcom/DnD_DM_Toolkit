@@ -1,0 +1,96 @@
+{
+  "id": "shrieker",
+  "name": "Shrieker",
+  "source": "D&D 5e 2014 (SRD 5.1)",
+  "type": "Plant",
+  "subtype": "",
+  "size": "Medium",
+  "alignment": "Unaligned",
+  "challengeRating": 0.0,
+  "experiencePoints": 10,
+  "proficiencyBonus": 2,
+  "baseValues": {
+    "hitDice": "3d8",
+    "hitPoints": 13,
+    "hitPointsRoll": "3d8",
+    "armorClass": 5,
+    "speed": {
+      "walk": 0,
+      "fly": 0,
+      "swim": 0,
+      "climb": 0,
+      "burrow": 0,
+      "hover": false
+    },
+    "strength": 1,
+    "dexterity": 1,
+    "constitution": 10,
+    "intelligence": 1,
+    "wisdom": 3,
+    "charisma": 1
+  },
+  "armorClassDetails": [
+    {
+      "type": "dex",
+      "value": 5,
+      "source": ""
+    }
+  ],
+  "savingThrows": {},
+  "skills": {},
+  "damageVulnerabilities": [],
+  "damageResistances": [],
+  "damageImmunities": [],
+  "conditionImmunities": [
+    "blinded",
+    "blinded",
+    "frightened"
+  ],
+  "senses": {
+    "darkvision": 0,
+    "blindsight": 30,
+    "truesight": 0,
+    "tremorsense": 0,
+    "passivePerception": 6,
+    "blindBeyondRadius": true,
+    "notes": ""
+  },
+  "languages": [],
+  "multiattack": {
+    "description": "",
+    "sequences": []
+  },
+  "attacks": [],
+  "actions": [],
+  "abilities": [
+    {
+      "name": "False Appearance",
+      "description": "While the shrieker remains motionless, it is indistinguishable from an ordinary fungus.",
+      "usage": {},
+      "savingThrow": {},
+      "damage": [],
+      "damageOptions": [],
+      "spellcasting": {}
+    }
+  ],
+  "reactions": [
+    {
+      "name": "Shriek",
+      "description": "When bright light or a creature is within 30 feet of the shrieker, it emits a shriek audible within 300 feet of it. The shrieker continues to shriek until the disturbance moves out of range and for 1d4 of the shrieker's turns afterward",
+      "usage": {},
+      "savingThrow": {},
+      "damage": [],
+      "damageOptions": []
+    }
+  ],
+  "legendaryActions": [],
+  "relatedForms": [],
+  "description": "",
+  "dataQuality": {
+    "origin": "5e-bits/5e-database (SRD 5.1, 2014)",
+    "missingFields": [
+      "description"
+    ],
+    "notes": []
+  }
+}

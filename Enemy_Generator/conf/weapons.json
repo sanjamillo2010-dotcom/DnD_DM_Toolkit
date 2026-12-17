@@ -1,0 +1,172 @@
+[
+  {
+    "name": "Massue",
+    "attackType": "melee",
+    "ability": "strength",
+    "damageDice": "1d4",
+    "damageType": "bludgeoning",
+    "reach": 5,
+    "rangeNormal": 0,
+    "rangeLong": 0
+  },
+  {
+    "name": "Dague",
+    "attackType": "melee_or_ranged",
+    "ability": "finesse",
+    "damageDice": "1d4",
+    "damageType": "piercing",
+    "reach": 5,
+    "rangeNormal": 20,
+    "rangeLong": 60
+  },
+  {
+    "name": "Hachette",
+    "attackType": "melee_or_ranged",
+    "ability": "strength",
+    "damageDice": "1d6",
+    "damageType": "slashing",
+    "reach": 5,
+    "rangeNormal": 20,
+    "rangeLong": 60
+  },
+  {
+    "name": "Javelot",
+    "attackType": "melee_or_ranged",
+    "ability": "strength",
+    "damageDice": "1d6",
+    "damageType": "piercing",
+    "reach": 5,
+    "rangeNormal": 30,
+    "rangeLong": 120
+  },
+  {
+    "name": "Masse",
+    "attackType": "melee",
+    "ability": "strength",
+    "damageDice": "1d6",
+    "damageType": "bludgeoning",
+    "reach": 5,
+    "rangeNormal": 0,
+    "rangeLong": 0
+  },
+  {
+    "name": "Bâton",
+    "attackType": "melee",
+    "ability": "strength",
+    "damageDice": "1d6",
+    "damageType": "bludgeoning",
+    "reach": 5,
+    "rangeNormal": 0,
+    "rangeLong": 0
+  },
+  {
+    "name": "Lance",
+    "attackType": "melee_or_ranged",
+    "ability": "strength",
+    "damageDice": "1d6",
+    "damageType": "piercing",
+    "reach": 5,
+    "rangeNormal": 20,
+    "rangeLong": 60
+  },
+  {
+    "name": "Épée courte",
+    "attackType": "melee",
+    "ability": "finesse",
+    "damageDice": "1d6",
+    "damageType": "piercing",
+    "reach": 5,
+    "rangeNormal": 0,
+    "rangeLong": 0
+  },
+  {
+    "name": "Rapière",
+    "attackType": "melee",
+    "ability": "finesse",
+    "damageDice": "1d8",
+    "damageType": "piercing",
+    "reach": 5,
+    "rangeNormal": 0,
+    "rangeLong": 0
+  },
+  {
+    "name": "Épée longue",
+    "attackType": "melee",
+    "ability": "strength",
+    "damageDice": "1d8",
+    "damageType": "slashing",
+    "reach": 5,
+    "rangeNormal": 0,
+    "rangeLong": 0
+  },
+  {
+    "name": "Hache d'armes",
+    "attackType": "melee",
+    "ability": "strength",
+    "damageDice": "1d8",
+    "damageType": "slashing",
+    "reach": 5,
+    "rangeNormal": 0,
+    "rangeLong": 0
+  },
+  {
+    "name": "Marteau de guerre",
+    "attackType": "melee",
+    "ability": "strength",
+    "damageDice": "1d8",
+    "damageType": "bludgeoning",
+    "reach": 5,
+    "rangeNormal": 0,
+    "rangeLong": 0
+  },
+  {
+    "name": "Arc court",
+    "attackType": "ranged",
+    "ability": "dexterity",
+    "damageDice": "1d6",
+    "damageType": "piercing",
+    "reach": 0,
+    "rangeNormal": 80,
+    "rangeLong": 320
+  },
+  {
+    "name": "Arc long",
+    "attackType": "ranged",
+    "ability": "dexterity",
+    "damageDice": "1d8",
+    "damageType": "piercing",
+    "reach": 0,
+    "rangeNormal": 150,
+    "rangeLong": 600
+  },
+  {
+    "name": "Arbalète légère",
+    "attackType": "ranged",
+    "ability": "dexterity",
+    "damageDice": "1d8",
+    "damageType": "piercing",
+    "reach": 0,
+    "rangeNormal": 80,
+    "rangeLong": 320
+  },
+  {
+    "name": "Arbalète de poing",
+    "attackType": "ranged",
+    "ability": "dexterity",
+    "damageDice": "1d6",
+    "damageType": "piercing",
+    "reach": 0,
+    "rangeNormal": 30,
+    "rangeLong": 120
+  },
+  {
+    "name": "Arbalète lourde",
+    "attackType": "ranged",
+    "ability": "dexterity",
+    "damageDice": "1d10",
+    "damageType": "piercing",
+    "reach": 0,
+    "rangeNormal": 100,
+    "rangeLong": 400
+  }
+]

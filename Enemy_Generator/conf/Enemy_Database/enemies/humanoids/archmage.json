@@ -1,0 +1,329 @@
+{
+  "id": "archmage",
+  "name": "Archmage",
+  "source": "D&D 5e 2014 (SRD 5.1)",
+  "type": "Humanoid",
+  "subtype": "Any Race",
+  "size": "Medium",
+  "alignment": "Any Alignment",
+  "challengeRating": 12.0,
+  "experiencePoints": 8400,
+  "proficiencyBonus": 4,
+  "baseValues": {
+    "hitDice": "18d8",
+    "hitPoints": 99,
+    "hitPointsRoll": "18d8+18",
+    "armorClass": 12,
+    "speed": {
+      "walk": 30,
+      "fly": 0,
+      "swim": 0,
+      "climb": 0,
+      "burrow": 0,
+      "hover": false
+    },
+    "strength": 10,
+    "dexterity": 14,
+    "constitution": 12,
+    "intelligence": 20,
+    "wisdom": 15,
+    "charisma": 16
+  },
+  "armorClassDetails": [
+    {
+      "type": "dex",
+      "value": 12,
+      "source": ""
+    },
+    {
+      "type": "spell",
+      "value": 15,
+      "source": "Mage Armor"
+    }
+  ],
+  "savingThrows": {
+    "intelligence": 9,
+    "wisdom": 6
+  },
+  "skills": {
+    "arcana": 13,
+    "history": 13
+  },
+  "damageVulnerabilities": [],
+  "damageResistances": [
+    "damage from spells",
+    "bludgeoning, piercing, and slashing from nonmagical attacks (from stoneskin)"
+  ],
+  "damageImmunities": [],
+  "conditionImmunities": [],
+  "senses": {
+    "darkvision": 0,
+    "blindsight": 0,
+    "truesight": 0,
+    "tremorsense": 0,
+    "passivePerception": 12,
+    "blindBeyondRadius": false,
+    "notes": ""
+  },
+  "languages": [
+    "any six languages"
+  ],
+  "multiattack": {
+    "description": "",
+    "sequences": []
+  },
+  "attacks": [
+    {
+      "name": "Dagger",
+      "description": "Melee or Ranged Weapon Attack: +6 to hit, reach 5 ft. or range 20/60 ft., one target. Hit: 4 (1d4 + 2) piercing damage.",
+      "attackType": "melee_or_ranged",
+      "attackKind": "weapon",
+      "attackBonus": 6,
+      "reach": 5,
+      "rangeNormal": 20,
+      "rangeLong": 60,
+      "damage": [
+        {
+          "dice": "1d4+2",
+          "type": "piercing",
+          "notes": "",
+          "savingThrow": {}
+        }
+      ],
+      "damageOptions": [],
+      "savingThrow": {},
+      "usage": {},
+      "variants": []
+    }
+  ],
+  "actions": [],
+  "abilities": [
+    {
+      "name": "Magic Resistance",
+      "description": "The archmage has advantage on saving throws against spells and other magical effects.",
+      "usage": {},
+      "savingThrow": {},
+      "damage": [],
+      "damageOptions": [],
+      "spellcasting": {}
+    },
+    {
+      "name": "Spellcasting",
+      "description": "The archmage is an 18th-level spellcaster. Its spellcasting ability is Intelligence (spell save DC 17, +9 to hit with spell attacks). The archmage can cast disguise self and invisibility at will and has the following wizard spells prepared:\n\n- Cantrips (at will): fire bolt, light, mage hand, prestidigitation, shocking grasp\n- 1st level (4 slots): detect magic, identify, mage armor*, magic missile\n- 2nd level (3 slots): detect thoughts, mirror image, misty step\n- 3rd level (3 slots): counterspell, fly, lightning bolt\n- 4th level (3 slots): banishment, fire shield, stoneskin*\n- 5th level (3 slots): cone of cold, scrying, wall of force\n- 6th level (1 slot): globe of invulnerability\n- 7th level (1 slot): teleport\n- 8th level (1 slot): mind blank*\n- 9th level (1 slot): time stop\n* The archmage casts these spells on itself before combat.",
+      "usage": {},
+      "savingThrow": {},
+      "damage": [],
+      "damageOptions": [],
+      "spellcasting": {
+        "level": 18,
+        "ability": "intelligence",
+        "saveDc": 17,
+        "attackBonus": 9,
+        "spellList": "wizard",
+        "slots": {
+          "1": 4,
+          "2": 3,
+          "3": 3,
+          "4": 3,
+          "5": 3,
+          "6": 1,
+          "7": 1,
+          "8": 1,
+          "9": 1
+        },
+        "componentsRequired": [
+          "V",
+          "S",
+          "M"
+        ],
+        "spells": [
+          {
+            "name": "Disguise Self",
+            "level": 1,
+            "usage": {
+              "type": "at will",
+              "times": 0,
+              "dice": "",
+              "minValue": 0,
+              "restTypes": []
+            },
+            "notes": ""
+          },
+          {
+            "name": "Invisibility",
+            "level": 2,
+            "usage": {
+              "type": "at will",
+              "times": 0,
+              "dice": "",
+              "minValue": 0,
+              "restTypes": []
+            },
+            "notes": ""
+          },
+          {
+            "name": "Fire Bolt",
+            "level": 0,
+            "usage": {},
+            "notes": ""
+          },
+          {
+            "name": "Light",
+            "level": 0,
+            "usage": {},
+            "notes": ""
+          },
+          {
+            "name": "Mage Hand",
+            "level": 0,
+            "usage": {},
+            "notes": ""
+          },
+          {
+            "name": "Prestidigitation",
+            "level": 0,
+            "usage": {},
+            "notes": ""
+          },
+          {
+            "name": "Shocking Grasp",
+            "level": 0,
+            "usage": {},
+            "notes": ""
+          },
+          {
+            "name": "Detect Magic",
+            "level": 1,
+            "usage": {},
+            "notes": ""
+          },
+          {
+            "name": "Identify",
+            "level": 1,
+            "usage": {},
+            "notes": ""
+          },
+          {
+            "name": "Mage Armor",
+            "level": 1,
+            "usage": {},
+            "notes": "Cast on self before combat"
+          },
+          {
+            "name": "Magic Missile",
+            "level": 1,
+            "usage": {},
+            "notes": ""
+          },
+          {
+            "name": "Detect Thoughts",
+            "level": 2,
+            "usage": {},
+            "notes": ""
+          },
+          {
+            "name": "Mirror Image",
+            "level": 2,
+            "usage": {},
+            "notes": ""
+          },
+          {
+            "name": "Misty Step",
+            "level": 2,
+            "usage": {},
+            "notes": ""
+          },
+          {
+            "name": "Counterspell",
+            "level": 3,
+            "usage": {},
+            "notes": ""
+          },
+          {
+            "name": "Fly",
+            "level": 3,
+            "usage": {},
+            "notes": ""
+          },
+          {
+            "name": "Lightning Bolt",
+            "level": 3,
+            "usage": {},
+            "notes": ""
+          },
+          {
+            "name": "Banishment",
+            "level": 4,
+            "usage": {},
+            "notes": ""
+          },
+          {
+            "name": "Fire Shield",
+            "level": 4,
+            "usage": {},
+            "notes": ""
+          },
+          {
+            "name": "Stoneskin",
+            "level": 4,
+            "usage": {},
+            "notes": "Cast on self before combat"
+          },
+          {
+            "name": "Cone of Cold",
+            "level": 5,
+            "usage": {},
+            "notes": ""
+          },
+          {
+            "name": "Scrying",
+            "level": 5,
+            "usage": {},
+            "notes": ""
+          },
+          {
+            "name": "Wall of Force",
+            "level": 5,
+            "usage": {},
+            "notes": ""
+          },
+          {
+            "name": "Globe of Invulnerability",
+            "level": 6,
+            "usage": {},
+            "notes": ""
+          },
+          {
+            "name": "Teleport",
+            "level": 7,
+            "usage": {},
+            "notes": ""
+          },
+          {
+            "name": "Mind Blank",
+            "level": 8,
+            "usage": {},
+            "notes": "Cast on self before combat"
+          },
+          {
+            "name": "Time Stop",
+            "level": 9,
+            "usage": {},
+            "notes": ""
+          }
+        ]
+      }
+    }
+  ],
+  "reactions": [],
+  "legendaryActions": [],
+  "relatedForms": [],
+  "description": "",
+  "dataQuality": {
+    "origin": "5e-bits/5e-database (SRD 5.1, 2014)",
+    "missingFields": [
+      "description"
+    ],
+    "notes": []
+  }
+}

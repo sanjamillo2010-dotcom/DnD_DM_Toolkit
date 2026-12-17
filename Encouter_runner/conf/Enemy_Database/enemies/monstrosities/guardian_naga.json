@@ -1,0 +1,253 @@
+{
+  "id": "guardian_naga",
+  "name": "Guardian Naga",
+  "source": "D&D 5e 2014 (SRD 5.1)",
+  "type": "Monstrosity",
+  "subtype": "",
+  "size": "Large",
+  "alignment": "Lawful Good",
+  "challengeRating": 10.0,
+  "experiencePoints": 5900,
+  "proficiencyBonus": 4,
+  "baseValues": {
+    "hitDice": "15d10",
+    "hitPoints": 127,
+    "hitPointsRoll": "15d10+45",
+    "armorClass": 18,
+    "speed": {
+      "walk": 40,
+      "fly": 0,
+      "swim": 0,
+      "climb": 0,
+      "burrow": 0,
+      "hover": false
+    },
+    "strength": 19,
+    "dexterity": 18,
+    "constitution": 16,
+    "intelligence": 16,
+    "wisdom": 19,
+    "charisma": 18
+  },
+  "armorClassDetails": [
+    {
+      "type": "natural",
+      "value": 18,
+      "source": ""
+    }
+  ],
+  "savingThrows": {
+    "dexterity": 8,
+    "constitution": 7,
+    "intelligence": 7,
+    "wisdom": 8,
+    "charisma": 8
+  },
+  "skills": {},
+  "damageVulnerabilities": [],
+  "damageResistances": [],
+  "damageImmunities": [
+    "poison"
+  ],
+  "conditionImmunities": [
+    "charmed",
+    "poisoned"
+  ],
+  "senses": {
+    "darkvision": 60,
+    "blindsight": 0,
+    "truesight": 0,
+    "tremorsense": 0,
+    "passivePerception": 14,
+    "blindBeyondRadius": false,
+    "notes": ""
+  },
+  "languages": [
+    "Celestial",
+    "Common"
+  ],
+  "multiattack": {
+    "description": "",
+    "sequences": []
+  },
+  "attacks": [
+    {
+      "name": "Bite",
+      "description": "Melee Weapon Attack: +8 to hit, reach 10 ft., one creature. Hit: 8 (1d8 + 4) piercing damage, and the target must make a DC 15 Constitution saving throw, taking 45 (10d8) poison damage on a failed save, or half as much damage on a successful one.",
+      "attackType": "melee",
+      "attackKind": "weapon",
+      "attackBonus": 8,
+      "reach": 10,
+      "rangeNormal": 0,
+      "rangeLong": 0,
+      "damage": [
+        {
+          "dice": "1d8+4",
+          "type": "piercing",
+          "notes": "",
+          "savingThrow": {}
+        }
+      ],
+      "damageOptions": [],
+      "savingThrow": {},
+      "usage": {},
+      "variants": []
+    },
+    {
+      "name": "Spit Poison",
+      "description": "Ranged Weapon Attack: +8 to hit, range 15/30 ft., one creature. Hit: The target must make a DC 15 Constitution saving throw, taking 45 (10d8) poison damage on a failed save, or half as much damage on a successful one.",
+      "attackType": "ranged",
+      "attackKind": "weapon",
+      "attackBonus": 8,
+      "reach": 0,
+      "rangeNormal": 15,
+      "rangeLong": 30,
+      "damage": [],
+      "damageOptions": [],
+      "savingThrow": {},
+      "usage": {},
+      "variants": []
+    }
+  ],
+  "actions": [],
+  "abilities": [
+    {
+      "name": "Rejuvenation",
+      "description": "If it dies, the naga returns to life in 1d6 days and regains all its hit points. Only a wish spell can prevent this trait from functioning.",
+      "usage": {},
+      "savingThrow": {},
+      "damage": [],
+      "damageOptions": [],
+      "spellcasting": {}
+    },
+    {
+      "name": "Spellcasting",
+      "description": "The naga is an 11th-level spellcaster. Its spellcasting ability is Wisdom (spell save DC 16, +8 to hit with spell attacks), and it needs only verbal components to cast its spells. It has the following cleric spells prepared:\n\n- Cantrips (at will): mending, sacred flame, thaumaturgy\n- 1st level (4 slots): command, cure wounds, shield of faith\n- 2nd level (3 slots): calm emotions, hold person\n- 3rd level (3 slots): bestow curse, clairvoyance\n- 4th level (3 slots): banishment, freedom of movement\n- 5th level (2 slots): flame strike, geas\n- 6th level (1 slot): true seeing",
+      "usage": {},
+      "savingThrow": {},
+      "damage": [],
+      "damageOptions": [],
+      "spellcasting": {
+        "level": 11,
+        "ability": "wisdom",
+        "saveDc": 16,
+        "attackBonus": 8,
+        "spellList": "cleric",
+        "slots": {
+          "1": 4,
+          "2": 3,
+          "3": 3,
+          "4": 3,
+          "5": 2,
+          "6": 1
+        },
+        "componentsRequired": [
+          "V"
+        ],
+        "spells": [
+          {
+            "name": "Mending",
+            "level": 0,
+            "usage": {},
+            "notes": ""
+          },
+          {
+            "name": "Sacred Flame",
+            "level": 0,
+            "usage": {},
+            "notes": ""
+          },
+          {
+            "name": "Thaumaturgy",
+            "level": 0,
+            "usage": {},
+            "notes": ""
+          },
+          {
+            "name": "Command",
+            "level": 1,
+            "usage": {},
+            "notes": ""
+          },
+          {
+            "name": "Cure Wounds",
+            "level": 1,
+            "usage": {},
+            "notes": ""
+          },
+          {
+            "name": "Shield of Faith",
+            "level": 1,
+            "usage": {},
+            "notes": ""
+          },
+          {
+            "name": "Calm Emotions",
+            "level": 2,
+            "usage": {},
+            "notes": ""
+          },
+          {
+            "name": "Hold Person",
+            "level": 2,
+            "usage": {},
+            "notes": ""
+          },
+          {
+            "name": "Bestow Curse",
+            "level": 3,
+            "usage": {},
+            "notes": ""
+          },
+          {
+            "name": "Clairvoyance",
+            "level": 3,
+            "usage": {},
+            "notes": ""
+          },
+          {
+            "name": "Banishment",
+            "level": 4,
+            "usage": {},
+            "notes": ""
+          },
+          {
+            "name": "Freedom of Movement",
+            "level": 4,
+            "usage": {},
+            "notes": ""
+          },
+          {
+            "name": "Flame Strike",
+            "level": 5,
+            "usage": {},
+            "notes": ""
+          },
+          {
+            "name": "Geas",
+            "level": 5,
+            "usage": {},
+            "notes": ""
+          },
+          {
+            "name": "True Seeing",
+            "level": 6,
+            "usage": {},
+            "notes": ""
+          }
+        ]
+      }
+    }
+  ],
+  "reactions": [],
+  "legendaryActions": [],
+  "relatedForms": [],
+  "description": "",
+  "dataQuality": {
+    "origin": "5e-bits/5e-database (SRD 5.1, 2014)",
+    "missingFields": [
+      "description"
+    ],
+    "notes": []
+  }
+}

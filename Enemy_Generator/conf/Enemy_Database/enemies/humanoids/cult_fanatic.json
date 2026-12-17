@@ -1,0 +1,195 @@
+{
+  "id": "cult_fanatic",
+  "name": "Cult Fanatic",
+  "source": "D&D 5e 2014 (SRD 5.1)",
+  "type": "Humanoid",
+  "subtype": "Any Race",
+  "size": "Medium",
+  "alignment": "Any Non-Good Alignment",
+  "challengeRating": 2.0,
+  "experiencePoints": 450,
+  "proficiencyBonus": 2,
+  "baseValues": {
+    "hitDice": "6d8",
+    "hitPoints": 22,
+    "hitPointsRoll": "6d8-5",
+    "armorClass": 13,
+    "speed": {
+      "walk": 30,
+      "fly": 0,
+      "swim": 0,
+      "climb": 0,
+      "burrow": 0,
+      "hover": false
+    },
+    "strength": 11,
+    "dexterity": 14,
+    "constitution": 12,
+    "intelligence": 10,
+    "wisdom": 13,
+    "charisma": 14
+  },
+  "armorClassDetails": [
+    {
+      "type": "armor",
+      "value": 13,
+      "source": "Leather Armor"
+    }
+  ],
+  "savingThrows": {},
+  "skills": {
+    "deception": 4,
+    "persuasion": 4,
+    "religion": 2
+  },
+  "damageVulnerabilities": [],
+  "damageResistances": [],
+  "damageImmunities": [],
+  "conditionImmunities": [],
+  "senses": {
+    "darkvision": 0,
+    "blindsight": 0,
+    "truesight": 0,
+    "tremorsense": 0,
+    "passivePerception": 11,
+    "blindBeyondRadius": false,
+    "notes": ""
+  },
+  "languages": [
+    "any one language (usually Common)"
+  ],
+  "multiattack": {
+    "description": "The fanatic makes two melee attacks.",
+    "sequences": [
+      [
+        {
+          "name": "Dagger",
+          "count": 2,
+          "countExpression": "",
+          "type": "melee"
+        }
+      ]
+    ]
+  },
+  "attacks": [
+    {
+      "name": "Dagger",
+      "description": "Melee or Ranged Weapon Attack: +4 to hit, reach 5 ft. or range 20/60 ft., one creature. Hit: 4 (1d4 + 2) piercing damage.",
+      "attackType": "melee_or_ranged",
+      "attackKind": "weapon",
+      "attackBonus": 4,
+      "reach": 5,
+      "rangeNormal": 20,
+      "rangeLong": 60,
+      "damage": [
+        {
+          "dice": "1d4+2",
+          "type": "piercing",
+          "notes": "",
+          "savingThrow": {}
+        }
+      ],
+      "damageOptions": [],
+      "savingThrow": {},
+      "usage": {},
+      "variants": []
+    }
+  ],
+  "actions": [],
+  "abilities": [
+    {
+      "name": "Dark Devotion",
+      "description": "The fanatic has advantage on saving throws against being charmed or frightened.",
+      "usage": {},
+      "savingThrow": {},
+      "damage": [],
+      "damageOptions": [],
+      "spellcasting": {}
+    },
+    {
+      "name": "Spellcasting",
+      "description": "The fanatic is a 4th-level spellcaster. Its spell casting ability is Wisdom (spell save DC 11, +3 to hit with spell attacks). The fanatic has the following cleric spells prepared:\n\nCantrips (at will): light, sacred flame, thaumaturgy\n- 1st level (4 slots): command, inflict wounds, shield of faith\n- 2nd level (3 slots): hold person, spiritual weapon",
+      "usage": {},
+      "savingThrow": {},
+      "damage": [],
+      "damageOptions": [],
+      "spellcasting": {
+        "level": 4,
+        "ability": "wisdom",
+        "saveDc": 11,
+        "attackBonus": 3,
+        "spellList": "cleric",
+        "slots": {
+          "1": 4,
+          "2": 3
+        },
+        "componentsRequired": [
+          "V",
+          "S",
+          "M"
+        ],
+        "spells": [
+          {
+            "name": "Light",
+            "level": 0,
+            "usage": {},
+            "notes": ""
+          },
+          {
+            "name": "Sacred Flame",
+            "level": 0,
+            "usage": {},
+            "notes": ""
+          },
+          {
+            "name": "Thaumaturgy",
+            "level": 0,
+            "usage": {},
+            "notes": ""
+          },
+          {
+            "name": "Command",
+            "level": 1,
+            "usage": {},
+            "notes": ""
+          },
+          {
+            "name": "Inflict Wounds",
+            "level": 1,
+            "usage": {},
+            "notes": ""
+          },
+          {
+            "name": "Shield of Faith",
+            "level": 1,
+            "usage": {},
+            "notes": ""
+          },
+          {
+            "name": "Hold Person",
+            "level": 2,
+            "usage": {},
+            "notes": ""
+          },
+          {
+            "name": "Spiritual Weapon",
+            "level": 2,
+            "usage": {},
+            "notes": ""
+          }
+        ]
+      }
+    }
+  ],
+  "reactions": [],
+  "legendaryActions": [],
+  "relatedForms": [],
+  "description": "",
+  "dataQuality": {
+    "origin": "5e-bits/5e-database (SRD 5.1, 2014)",
+    "missingFields": [
+      "description"
+    ],
+    "notes": []
+  }
+}

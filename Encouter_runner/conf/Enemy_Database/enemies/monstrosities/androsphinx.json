@@ -1,0 +1,343 @@
+{
+  "id": "androsphinx",
+  "name": "Androsphinx",
+  "source": "D&D 5e 2014 (SRD 5.1)",
+  "type": "Monstrosity",
+  "subtype": "",
+  "size": "Large",
+  "alignment": "Lawful Neutral",
+  "challengeRating": 17.0,
+  "experiencePoints": 18000,
+  "proficiencyBonus": 6,
+  "baseValues": {
+    "hitDice": "19d10",
+    "hitPoints": 199,
+    "hitPointsRoll": "19d10+95",
+    "armorClass": 17,
+    "speed": {
+      "walk": 40,
+      "fly": 60,
+      "swim": 0,
+      "climb": 0,
+      "burrow": 0,
+      "hover": false
+    },
+    "strength": 22,
+    "dexterity": 10,
+    "constitution": 20,
+    "intelligence": 16,
+    "wisdom": 18,
+    "charisma": 23
+  },
+  "armorClassDetails": [
+    {
+      "type": "natural",
+      "value": 17,
+      "source": ""
+    }
+  ],
+  "savingThrows": {
+    "dexterity": 6,
+    "constitution": 11,
+    "intelligence": 9,
+    "wisdom": 10
+  },
+  "skills": {
+    "arcana": 9,
+    "perception": 10,
+    "religion": 15
+  },
+  "damageVulnerabilities": [],
+  "damageResistances": [],
+  "damageImmunities": [
+    "psychic",
+    "bludgeoning, piercing, and slashing from nonmagical weapons"
+  ],
+  "conditionImmunities": [
+    "charmed",
+    "frightened"
+  ],
+  "senses": {
+    "darkvision": 0,
+    "blindsight": 0,
+    "truesight": 120,
+    "tremorsense": 0,
+    "passivePerception": 20,
+    "blindBeyondRadius": false,
+    "notes": ""
+  },
+  "languages": [
+    "Common",
+    "Sphinx"
+  ],
+  "multiattack": {
+    "description": "The sphinx makes two claw attacks.",
+    "sequences": [
+      [
+        {
+          "name": "Claw",
+          "count": 2,
+          "countExpression": "",
+          "type": "melee"
+        }
+      ]
+    ]
+  },
+  "attacks": [
+    {
+      "name": "Claw",
+      "description": "Melee Weapon Attack: +12 to hit, reach 5 ft., one target. Hit: 17 (2d10 + 6) slashing damage.",
+      "attackType": "melee",
+      "attackKind": "weapon",
+      "attackBonus": 12,
+      "reach": 5,
+      "rangeNormal": 0,
+      "rangeLong": 0,
+      "damage": [
+        {
+          "dice": "2d10+6",
+          "type": "slashing",
+          "notes": "",
+          "savingThrow": {}
+        }
+      ],
+      "damageOptions": [],
+      "savingThrow": {},
+      "usage": {},
+      "variants": []
+    }
+  ],
+  "actions": [
+    {
+      "name": "Roar",
+      "description": "The sphinx emits a magical roar. Each time it roars before finishing a long rest, the roar is louder and the effect is different, as detailed below. Each creature within 500 feet of the sphinx and able to hear the roar must make a saving throw.\n\nFirst Roar. Each creature that fails a DC 18 Wisdom saving throw is frightened for 1 minute. A frightened creature can repeat the saving throw at the end of each of its turns, ending the effect on itself on a success.\n\nSecond Roar. Each creature that fails a DC 18 Wisdom saving throw is deafened and frightened for 1 minute. A frightened creature is paralyzed and can repeat the saving throw at the end of each of its turns, ending the effect on itself on a success.\n\nThird Roar. Each creature makes a DC 18 Constitution saving throw. On a failed save, a creature takes 44 (8d10) thunder damage and is knocked prone. On a successful save, the creature takes half as much damage and isn't knocked prone.",
+      "usage": {
+        "type": "per day",
+        "times": 3,
+        "dice": "",
+        "minValue": 0,
+        "restTypes": []
+      },
+      "savingThrow": {},
+      "damage": [],
+      "damageOptions": [],
+      "variants": [
+        {
+          "name": "First Roar",
+          "savingThrow": {
+            "ability": "wisdom",
+            "dc": 18,
+            "onSuccess": "none"
+          },
+          "damage": [],
+          "damageOptions": []
+        },
+        {
+          "name": "Second Roar",
+          "savingThrow": {
+            "ability": "wisdom",
+            "dc": 18,
+            "onSuccess": "none"
+          },
+          "damage": [],
+          "damageOptions": []
+        },
+        {
+          "name": "Third Roar",
+          "savingThrow": {
+            "ability": "constitution",
+            "dc": 18,
+            "onSuccess": "half"
+          },
+          "damage": [
+            {
+              "dice": "8d10",
+              "type": "thunder",
+              "notes": "",
+              "savingThrow": {}
+            }
+          ],
+          "damageOptions": []
+        }
+      ]
+    }
+  ],
+  "abilities": [
+    {
+      "name": "Inscrutable",
+      "description": "The sphinx is immune to any effect that would sense its emotions or read its thoughts, as well as any divination spell that it refuses. Wisdom (Insight) checks made to ascertain the sphinx's intentions or sincerity have disadvantage.",
+      "usage": {},
+      "savingThrow": {},
+      "damage": [],
+      "damageOptions": [],
+      "spellcasting": {}
+    },
+    {
+      "name": "Magic Weapons",
+      "description": "The sphinx's weapon attacks are magical.",
+      "usage": {},
+      "savingThrow": {},
+      "damage": [],
+      "damageOptions": [],
+      "spellcasting": {}
+    },
+    {
+      "name": "Spellcasting",
+      "description": "The sphinx is a 12th-level spellcaster. Its spellcasting ability is Wisdom (spell save DC 18, +10 to hit with spell attacks). It requires no material components to cast its spells. The sphinx has the following cleric spells prepared:\n\n- Cantrips (at will): sacred flame, spare the dying, thaumaturgy\n- 1st level (4 slots): command, detect evil and good, detect magic\n- 2nd level (3 slots): lesser restoration, zone of truth\n- 3rd level (3 slots): dispel magic, tongues\n- 4th level (3 slots): banishment, freedom of movement\n- 5th level (2 slots): flame strike, greater restoration\n- 6th level (1 slot): heroes' feast",
+      "usage": {},
+      "savingThrow": {},
+      "damage": [],
+      "damageOptions": [],
+      "spellcasting": {
+        "level": 12,
+        "ability": "wisdom",
+        "saveDc": 18,
+        "attackBonus": 10,
+        "spellList": "cleric",
+        "slots": {
+          "1": 4,
+          "2": 3,
+          "3": 3,
+          "4": 3,
+          "5": 2,
+          "6": 1
+        },
+        "componentsRequired": [
+          "V",
+          "S"
+        ],
+        "spells": [
+          {
+            "name": "Sacred Flame",
+            "level": 0,
+            "usage": {},
+            "notes": ""
+          },
+          {
+            "name": "Spare the Dying",
+            "level": 0,
+            "usage": {},
+            "notes": ""
+          },
+          {
+            "name": "Thaumaturgy",
+            "level": 0,
+            "usage": {},
+            "notes": ""
+          },
+          {
+            "name": "Command",
+            "level": 1,
+            "usage": {},
+            "notes": ""
+          },
+          {
+            "name": "Detect Evil and Good",
+            "level": 1,
+            "usage": {},
+            "notes": ""
+          },
+          {
+            "name": "Detect Magic",
+            "level": 1,
+            "usage": {},
+            "notes": ""
+          },
+          {
+            "name": "Lesser Restoration",
+            "level": 2,
+            "usage": {},
+            "notes": ""
+          },
+          {
+            "name": "Zone of Truth",
+            "level": 2,
+            "usage": {},
+            "notes": ""
+          },
+          {
+            "name": "Dispel Magic",
+            "level": 3,
+            "usage": {},
+            "notes": ""
+          },
+          {
+            "name": "Tongues",
+            "level": 3,
+            "usage": {},
+            "notes": ""
+          },
+          {
+            "name": "Banishment",
+            "level": 4,
+            "usage": {},
+            "notes": ""
+          },
+          {
+            "name": "Freedom of Movement",
+            "level": 4,
+            "usage": {},
+            "notes": ""
+          },
+          {
+            "name": "Flame Strike",
+            "level": 5,
+            "usage": {},
+            "notes": ""
+          },
+          {
+            "name": "Greater Restoration",
+            "level": 5,
+            "usage": {},
+            "notes": ""
+          },
+          {
+            "name": "Heroes' Feast",
+            "level": 6,
+            "usage": {},
+            "notes": ""
+          }
+        ]
+      }
+    }
+  ],
+  "reactions": [],
+  "legendaryActions": [
+    {
+      "name": "Claw Attack",
+      "description": "The sphinx makes one claw attack.",
+      "cost": 1,
+      "attackBonus": 0,
+      "savingThrow": {},
+      "damage": [],
+      "damageOptions": []
+    },
+    {
+      "name": "Teleport",
+      "description": "The sphinx magically teleports, along with any equipment it is wearing or carrying, up to 120 feet to an unoccupied space it can see.",
+      "cost": 2,
+      "attackBonus": 0,
+      "savingThrow": {},
+      "damage": [],
+      "damageOptions": []
+    },
+    {
+      "name": "Cast a Spell",
+      "description": "The sphinx casts a spell from its list of prepared spells, using a spell slot as normal.",
+      "cost": 3,
+      "attackBonus": 0,
+      "savingThrow": {},
+      "damage": [],
+      "damageOptions": []
+    }
+  ],
+  "relatedForms": [],
+  "description": "",
+  "dataQuality": {
+    "origin": "5e-bits/5e-database (SRD 5.1, 2014)",
+    "missingFields": [
+      "description"
+    ],
+    "notes": []
+  }
+}

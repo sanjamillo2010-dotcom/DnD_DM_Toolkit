@@ -1,0 +1,187 @@
+{
+  "id": "assassin",
+  "name": "Assassin",
+  "source": "D&D 5e 2014 (SRD 5.1)",
+  "type": "Humanoid",
+  "subtype": "Any Race",
+  "size": "Medium",
+  "alignment": "Any Non-Good Alignment",
+  "challengeRating": 8.0,
+  "experiencePoints": 3900,
+  "proficiencyBonus": 3,
+  "baseValues": {
+    "hitDice": "12d8",
+    "hitPoints": 78,
+    "hitPointsRoll": "12d8+24",
+    "armorClass": 15,
+    "speed": {
+      "walk": 30,
+      "fly": 0,
+      "swim": 0,
+      "climb": 0,
+      "burrow": 0,
+      "hover": false
+    },
+    "strength": 11,
+    "dexterity": 16,
+    "constitution": 14,
+    "intelligence": 13,
+    "wisdom": 11,
+    "charisma": 10
+  },
+  "armorClassDetails": [
+    {
+      "type": "armor",
+      "value": 15,
+      "source": "Studded Leather Armor"
+    }
+  ],
+  "savingThrows": {
+    "dexterity": 6,
+    "intelligence": 4
+  },
+  "skills": {
+    "acrobatics": 6,
+    "deception": 3,
+    "perception": 3,
+    "stealth": 9
+  },
+  "damageVulnerabilities": [],
+  "damageResistances": [
+    "poison"
+  ],
+  "damageImmunities": [],
+  "conditionImmunities": [],
+  "senses": {
+    "darkvision": 0,
+    "blindsight": 0,
+    "truesight": 0,
+    "tremorsense": 0,
+    "passivePerception": 13,
+    "blindBeyondRadius": false,
+    "notes": ""
+  },
+  "languages": [
+    "Thieves' cant plus any two languages"
+  ],
+  "multiattack": {
+    "description": "The assassin makes two shortsword attacks.",
+    "sequences": [
+      [
+        {
+          "name": "Shortsword",
+          "count": 2,
+          "countExpression": "",
+          "type": "melee"
+        }
+      ]
+    ]
+  },
+  "attacks": [
+    {
+      "name": "Shortsword",
+      "description": "Melee Weapon Attack: +6 to hit, reach 5 ft., one target. Hit: 6 (1d6 + 3) piercing damage, and the target must make a DC 15 Constitution saving throw, taking 24 (7d6) poison damage on a failed save, or half as much damage on a successful one.",
+      "attackType": "melee",
+      "attackKind": "weapon",
+      "attackBonus": 6,
+      "reach": 5,
+      "rangeNormal": 0,
+      "rangeLong": 0,
+      "damage": [
+        {
+          "dice": "1d6+3",
+          "type": "piercing",
+          "notes": "",
+          "savingThrow": {}
+        },
+        {
+          "dice": "7d6",
+          "type": "poison",
+          "notes": "",
+          "savingThrow": {
+            "ability": "constitution",
+            "dc": 15,
+            "onSuccess": "half"
+          }
+        }
+      ],
+      "damageOptions": [],
+      "savingThrow": {},
+      "usage": {},
+      "variants": []
+    },
+    {
+      "name": "Light Crossbow",
+      "description": "Ranged Weapon Attack: +6 to hit, range 80/320 ft., one target. Hit: 7 (1d8 + 3) piercing damage, and the target must make a DC 15 Constitution saving throw, taking 24 (7d6) poison damage on a failed save, or half as much damage on a successful one.",
+      "attackType": "ranged",
+      "attackKind": "weapon",
+      "attackBonus": 6,
+      "reach": 0,
+      "rangeNormal": 80,
+      "rangeLong": 320,
+      "damage": [
+        {
+          "dice": "1d8+3",
+          "type": "piercing",
+          "notes": "",
+          "savingThrow": {}
+        },
+        {
+          "dice": "7d6",
+          "type": "poison",
+          "notes": "",
+          "savingThrow": {
+            "ability": "constitution",
+            "dc": 15,
+            "onSuccess": "half"
+          }
+        }
+      ],
+      "damageOptions": [],
+      "savingThrow": {},
+      "usage": {},
+      "variants": []
+    }
+  ],
+  "actions": [],
+  "abilities": [
+    {
+      "name": "Assassinate",
+      "description": "During its first turn, the assassin has advantage on attack rolls against any creature that hasn't taken a turn. Any hit the assassin scores against a surprised creature is a critical hit.",
+      "usage": {},
+      "savingThrow": {},
+      "damage": [],
+      "damageOptions": [],
+      "spellcasting": {}
+    },
+    {
+      "name": "Evasion",
+      "description": "If the assassin is subjected to an effect that allows it to make a Dexterity saving throw to take only half damage, the assassin instead takes no damage if it succeeds on the saving throw, and only half damage if it fails.",
+      "usage": {},
+      "savingThrow": {},
+      "damage": [],
+      "damageOptions": [],
+      "spellcasting": {}
+    },
+    {
+      "name": "Sneak Attack (1/Turn)",
+      "description": "The assassin deals an extra 13 (4d6) damage when it hits a target with a weapon attack and has advantage on the attack roll, or when the target is within 5 ft. of an ally of the assassin that isn't incapacitated and the assassin doesn't have disadvantage on the attack roll.",
+      "usage": {},
+      "savingThrow": {},
+      "damage": [],
+      "damageOptions": [],
+      "spellcasting": {}
+    }
+  ],
+  "reactions": [],
+  "legendaryActions": [],
+  "relatedForms": [],
+  "description": "",
+  "dataQuality": {
+    "origin": "5e-bits/5e-database (SRD 5.1, 2014)",
+    "missingFields": [
+      "description"
+    ],
+    "notes": []
+  }
+}

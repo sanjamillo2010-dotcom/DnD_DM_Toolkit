@@ -1,0 +1,227 @@
+{
+  "id": "balor",
+  "name": "Balor",
+  "source": "D&D 5e 2014 (SRD 5.1)",
+  "type": "Fiend",
+  "subtype": "Demon",
+  "size": "Huge",
+  "alignment": "Chaotic Evil",
+  "challengeRating": 19.0,
+  "experiencePoints": 22000,
+  "proficiencyBonus": 6,
+  "baseValues": {
+    "hitDice": "21d12",
+    "hitPoints": 262,
+    "hitPointsRoll": "21d12+126",
+    "armorClass": 19,
+    "speed": {
+      "walk": 40,
+      "fly": 80,
+      "swim": 0,
+      "climb": 0,
+      "burrow": 0,
+      "hover": false
+    },
+    "strength": 26,
+    "dexterity": 15,
+    "constitution": 22,
+    "intelligence": 20,
+    "wisdom": 16,
+    "charisma": 22
+  },
+  "armorClassDetails": [
+    {
+      "type": "natural",
+      "value": 19,
+      "source": ""
+    }
+  ],
+  "savingThrows": {
+    "strength": 14,
+    "constitution": 12,
+    "wisdom": 9,
+    "charisma": 12
+  },
+  "skills": {},
+  "damageVulnerabilities": [],
+  "damageResistances": [
+    "cold",
+    "lightning",
+    "bludgeoning, piercing, and slashing from nonmagical weapons"
+  ],
+  "damageImmunities": [
+    "fire",
+    "poison"
+  ],
+  "conditionImmunities": [
+    "poisoned"
+  ],
+  "senses": {
+    "darkvision": 0,
+    "blindsight": 0,
+    "truesight": 120,
+    "tremorsense": 0,
+    "passivePerception": 13,
+    "blindBeyondRadius": false,
+    "notes": ""
+  },
+  "languages": [
+    "Abyssal",
+    "telepathy 120 ft."
+  ],
+  "multiattack": {
+    "description": "The balor makes two attacks: one with its longsword and one with its whip.",
+    "sequences": [
+      [
+        {
+          "name": "Longsword",
+          "count": 1,
+          "countExpression": "",
+          "type": "melee"
+        },
+        {
+          "name": "Whip",
+          "count": 1,
+          "countExpression": "",
+          "type": "melee"
+        }
+      ]
+    ]
+  },
+  "attacks": [
+    {
+      "name": "Longsword",
+      "description": "Melee Weapon Attack: +14 to hit, reach 10 ft., one target. Hit: 21 (3d8 + 8) slashing damage plus 13 (3d8) lightning damage. If the balor scores a critical hit, it rolls damage dice three times, instead of twice.",
+      "attackType": "melee",
+      "attackKind": "weapon",
+      "attackBonus": 14,
+      "reach": 10,
+      "rangeNormal": 0,
+      "rangeLong": 0,
+      "damage": [
+        {
+          "dice": "3d8+8",
+          "type": "slashing",
+          "notes": "",
+          "savingThrow": {}
+        },
+        {
+          "dice": "3d8",
+          "type": "lightning",
+          "notes": "",
+          "savingThrow": {}
+        }
+      ],
+      "damageOptions": [],
+      "savingThrow": {},
+      "usage": {},
+      "variants": []
+    },
+    {
+      "name": "Whip",
+      "description": "Melee Weapon Attack: +14 to hit, reach 30 ft., one target. Hit: 15 (2d6 + 8) slashing damage plus 10 (3d6) fire damage, and the target must succeed on a DC 20 Strength saving throw or be pulled up to 25 feet toward the balor.",
+      "attackType": "melee",
+      "attackKind": "weapon",
+      "attackBonus": 14,
+      "reach": 30,
+      "rangeNormal": 0,
+      "rangeLong": 0,
+      "damage": [
+        {
+          "dice": "2d6+8",
+          "type": "slashing",
+          "notes": "",
+          "savingThrow": {}
+        },
+        {
+          "dice": "3d6",
+          "type": "fire",
+          "notes": "",
+          "savingThrow": {}
+        }
+      ],
+      "damageOptions": [],
+      "savingThrow": {},
+      "usage": {},
+      "variants": []
+    }
+  ],
+  "actions": [
+    {
+      "name": "Teleport",
+      "description": "The balor magically teleports, along with any equipment it is wearing or carrying, up to 120 feet to an unoccupied space it can see.",
+      "usage": {},
+      "savingThrow": {},
+      "damage": [],
+      "damageOptions": [],
+      "variants": []
+    }
+  ],
+  "abilities": [
+    {
+      "name": "Death Throes",
+      "description": "When the balor dies, it explodes, and each creature within 30 feet of it must make a DC 20 Dexterity saving throw, taking 70 (20d6) fire damage on a failed save, or half as much damage on a successful one. The explosion ignites flammable objects in that area that aren't being worn or carried, and it destroys the balor's weapons.",
+      "usage": {},
+      "savingThrow": {
+        "ability": "dexterity",
+        "dc": 20,
+        "onSuccess": "half"
+      },
+      "damage": [
+        {
+          "dice": "20d6",
+          "type": "fire",
+          "notes": "",
+          "savingThrow": {}
+        }
+      ],
+      "damageOptions": [],
+      "spellcasting": {}
+    },
+    {
+      "name": "Fire Aura",
+      "description": "At the start of each of the balor's turns, each creature within 5 feet of it takes 10 (3d6) fire damage, and flammable objects in the aura that aren't being worn or carried ignite. A creature that touches the balor or hits it with a melee attack while within 5 feet of it takes 10 (3d6) fire damage.",
+      "usage": {},
+      "savingThrow": {},
+      "damage": [
+        {
+          "dice": "3d6",
+          "type": "fire",
+          "notes": "",
+          "savingThrow": {}
+        }
+      ],
+      "damageOptions": [],
+      "spellcasting": {}
+    },
+    {
+      "name": "Magic Resistance",
+      "description": "The balor has advantage on saving throws against spells and other magical effects.",
+      "usage": {},
+      "savingThrow": {},
+      "damage": [],
+      "damageOptions": [],
+      "spellcasting": {}
+    },
+    {
+      "name": "Magic Weapons",
+      "description": "The balor's weapon attacks are magical.",
+      "usage": {},
+      "savingThrow": {},
+      "damage": [],
+      "damageOptions": [],
+      "spellcasting": {}
+    }
+  ],
+  "reactions": [],
+  "legendaryActions": [],
+  "relatedForms": [],
+  "description": "",
+  "dataQuality": {
+    "origin": "5e-bits/5e-database (SRD 5.1, 2014)",
+    "missingFields": [
+      "description"
+    ],
+    "notes": []
+  }
+}

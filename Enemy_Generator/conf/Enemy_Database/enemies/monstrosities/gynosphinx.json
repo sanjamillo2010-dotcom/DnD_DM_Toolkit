@@ -1,0 +1,285 @@
+{
+  "id": "gynosphinx",
+  "name": "Gynosphinx",
+  "source": "D&D 5e 2014 (SRD 5.1)",
+  "type": "Monstrosity",
+  "subtype": "",
+  "size": "Large",
+  "alignment": "Lawful Neutral",
+  "challengeRating": 11.0,
+  "experiencePoints": 7200,
+  "proficiencyBonus": 4,
+  "baseValues": {
+    "hitDice": "16d10",
+    "hitPoints": 136,
+    "hitPointsRoll": "16d10+48",
+    "armorClass": 17,
+    "speed": {
+      "walk": 40,
+      "fly": 60,
+      "swim": 0,
+      "climb": 0,
+      "burrow": 0,
+      "hover": false
+    },
+    "strength": 18,
+    "dexterity": 15,
+    "constitution": 16,
+    "intelligence": 18,
+    "wisdom": 18,
+    "charisma": 18
+  },
+  "armorClassDetails": [
+    {
+      "type": "natural",
+      "value": 17,
+      "source": ""
+    }
+  ],
+  "savingThrows": {},
+  "skills": {
+    "arcana": 12,
+    "history": 12,
+    "perception": 8,
+    "religion": 8
+  },
+  "damageVulnerabilities": [],
+  "damageResistances": [
+    "bludgeoning, piercing, and slashing from nonmagical weapons"
+  ],
+  "damageImmunities": [
+    "psychic"
+  ],
+  "conditionImmunities": [
+    "charmed",
+    "frightened"
+  ],
+  "senses": {
+    "darkvision": 0,
+    "blindsight": 0,
+    "truesight": 120,
+    "tremorsense": 0,
+    "passivePerception": 18,
+    "blindBeyondRadius": false,
+    "notes": ""
+  },
+  "languages": [
+    "Common",
+    "Sphinx"
+  ],
+  "multiattack": {
+    "description": "The sphinx makes two claw attacks.",
+    "sequences": [
+      [
+        {
+          "name": "Claw",
+          "count": 2,
+          "countExpression": "",
+          "type": "melee"
+        }
+      ]
+    ]
+  },
+  "attacks": [
+    {
+      "name": "Claw",
+      "description": "Melee Weapon Attack: +9 to hit, reach 5 ft., one target. Hit: 13 (2d8 + 4) slashing damage.",
+      "attackType": "melee",
+      "attackKind": "weapon",
+      "attackBonus": 9,
+      "reach": 5,
+      "rangeNormal": 0,
+      "rangeLong": 0,
+      "damage": [
+        {
+          "dice": "2d8+4",
+          "type": "slashing",
+          "notes": "",
+          "savingThrow": {}
+        }
+      ],
+      "damageOptions": [],
+      "savingThrow": {},
+      "usage": {},
+      "variants": []
+    }
+  ],
+  "actions": [],
+  "abilities": [
+    {
+      "name": "Inscrutable",
+      "description": "The sphinx is immune to any effect that would sense its emotions or read its thoughts, as well as any divination spell that it refuses. Wisdom (Insight) checks made to ascertain the sphinx's intentions or sincerity have disadvantage.",
+      "usage": {},
+      "savingThrow": {},
+      "damage": [],
+      "damageOptions": [],
+      "spellcasting": {}
+    },
+    {
+      "name": "Magic Weapons",
+      "description": "The sphinx's weapon attacks are magical.",
+      "usage": {},
+      "savingThrow": {},
+      "damage": [],
+      "damageOptions": [],
+      "spellcasting": {}
+    },
+    {
+      "name": "Spellcasting",
+      "description": "The sphinx is a 9th-level spellcaster. Its spellcasting ability is Intelligence (spell save DC 16, +8 to hit with spell attacks). It requires no material components to cast its spells. The sphinx has the following wizard spells prepared:\n\n- Cantrips (at will): mage hand, minor illusion, prestidigitation\n- 1st level (4 slots): detect magic, identify, shield\n- 2nd level (3 slots): darkness, locate object, suggestion\n- 3rd level (3 slots): dispel magic, remove curse, tongues\n- 4th level (3 slots): banishment, greater invisibility\n- 5th level (1 slot): legend lore",
+      "usage": {},
+      "savingThrow": {},
+      "damage": [],
+      "damageOptions": [],
+      "spellcasting": {
+        "level": 9,
+        "ability": "intelligence",
+        "saveDc": 16,
+        "attackBonus": 8,
+        "spellList": "wizard",
+        "slots": {
+          "1": 4,
+          "2": 3,
+          "3": 3,
+          "4": 3,
+          "5": 1
+        },
+        "componentsRequired": [
+          "V",
+          "S"
+        ],
+        "spells": [
+          {
+            "name": "Mage Hand",
+            "level": 0,
+            "usage": {},
+            "notes": ""
+          },
+          {
+            "name": "Minor Illusion",
+            "level": 0,
+            "usage": {},
+            "notes": ""
+          },
+          {
+            "name": "Prestidigitation",
+            "level": 0,
+            "usage": {},
+            "notes": ""
+          },
+          {
+            "name": "Detect Magic",
+            "level": 1,
+            "usage": {},
+            "notes": ""
+          },
+          {
+            "name": "Identify",
+            "level": 1,
+            "usage": {},
+            "notes": ""
+          },
+          {
+            "name": "Shield",
+            "level": 1,
+            "usage": {},
+            "notes": ""
+          },
+          {
+            "name": "Darkness",
+            "level": 2,
+            "usage": {},
+            "notes": ""
+          },
+          {
+            "name": "Locate Object",
+            "level": 2,
+            "usage": {},
+            "notes": ""
+          },
+          {
+            "name": "Suggestion",
+            "level": 2,
+            "usage": {},
+            "notes": ""
+          },
+          {
+            "name": "Dispel Magic",
+            "level": 3,
+            "usage": {},
+            "notes": ""
+          },
+          {
+            "name": "Remove Curse",
+            "level": 3,
+            "usage": {},
+            "notes": ""
+          },
+          {
+            "name": "Tongues",
+            "level": 3,
+            "usage": {},
+            "notes": ""
+          },
+          {
+            "name": "Banishment",
+            "level": 4,
+            "usage": {},
+            "notes": ""
+          },
+          {
+            "name": "Greater Invisibility",
+            "level": 4,
+            "usage": {},
+            "notes": ""
+          },
+          {
+            "name": "Legend Lore",
+            "level": 5,
+            "usage": {},
+            "notes": ""
+          }
+        ]
+      }
+    }
+  ],
+  "reactions": [],
+  "legendaryActions": [
+    {
+      "name": "Claw Attack",
+      "description": "The sphinx makes one claw attack.",
+      "cost": 1,
+      "attackBonus": 0,
+      "savingThrow": {},
+      "damage": [],
+      "damageOptions": []
+    },
+    {
+      "name": "Teleport",
+      "description": "The sphinx magically teleports, along with any equipment it is wearing or carrying, up to 120 feet to an unoccupied space it can see.",
+      "cost": 2,
+      "attackBonus": 0,
+      "savingThrow": {},
+      "damage": [],
+      "damageOptions": []
+    },
+    {
+      "name": "Cast a Spell",
+      "description": "The sphinx casts a spell from its list of prepared spells, using a spell slot as normal.",
+      "cost": 3,
+      "attackBonus": 0,
+      "savingThrow": {},
+      "damage": [],
+      "damageOptions": []
+    }
+  ],
+  "relatedForms": [],
+  "description": "",
+  "dataQuality": {
+    "origin": "5e-bits/5e-database (SRD 5.1, 2014)",
+    "missingFields": [
+      "description"
+    ],
+    "notes": []
+  }
+}

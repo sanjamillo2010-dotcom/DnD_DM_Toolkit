@@ -1,0 +1,155 @@
+{
+  "id": "stone_giant",
+  "name": "Stone Giant",
+  "source": "D&D 5e 2014 (SRD 5.1)",
+  "type": "Giant",
+  "subtype": "",
+  "size": "Huge",
+  "alignment": "Neutral",
+  "challengeRating": 7.0,
+  "experiencePoints": 2900,
+  "proficiencyBonus": 3,
+  "baseValues": {
+    "hitDice": "11d12",
+    "hitPoints": 126,
+    "hitPointsRoll": "11d12+55",
+    "armorClass": 17,
+    "speed": {
+      "walk": 40,
+      "fly": 0,
+      "swim": 0,
+      "climb": 0,
+      "burrow": 0,
+      "hover": false
+    },
+    "strength": 23,
+    "dexterity": 15,
+    "constitution": 20,
+    "intelligence": 10,
+    "wisdom": 12,
+    "charisma": 9
+  },
+  "armorClassDetails": [
+    {
+      "type": "natural",
+      "value": 17,
+      "source": ""
+    }
+  ],
+  "savingThrows": {
+    "dexterity": 5,
+    "constitution": 8,
+    "wisdom": 4
+  },
+  "skills": {
+    "athletics": 12,
+    "perception": 4
+  },
+  "damageVulnerabilities": [],
+  "damageResistances": [],
+  "damageImmunities": [],
+  "conditionImmunities": [],
+  "senses": {
+    "darkvision": 60,
+    "blindsight": 0,
+    "truesight": 0,
+    "tremorsense": 0,
+    "passivePerception": 14,
+    "blindBeyondRadius": false,
+    "notes": ""
+  },
+  "languages": [
+    "Giant"
+  ],
+  "multiattack": {
+    "description": "The giant makes two greatclub attacks.",
+    "sequences": [
+      [
+        {
+          "name": "Greatclub",
+          "count": 2,
+          "countExpression": "",
+          "type": "melee"
+        }
+      ]
+    ]
+  },
+  "attacks": [
+    {
+      "name": "Greatclub",
+      "description": "Melee Weapon Attack: +9 to hit, reach 15 ft., one target. Hit: 19 (3d8 + 6) bludgeoning damage.",
+      "attackType": "melee",
+      "attackKind": "weapon",
+      "attackBonus": 9,
+      "reach": 15,
+      "rangeNormal": 0,
+      "rangeLong": 0,
+      "damage": [
+        {
+          "dice": "3d8+6",
+          "type": "bludgeoning",
+          "notes": "",
+          "savingThrow": {}
+        }
+      ],
+      "damageOptions": [],
+      "savingThrow": {},
+      "usage": {},
+      "variants": []
+    },
+    {
+      "name": "Rock",
+      "description": "Ranged Weapon Attack: +9 to hit, range 60/240 ft., one target. Hit: 28 (4d10 + 6) bludgeoning damage. If the target is a creature, it must succeed on a DC 17 Strength saving throw or be knocked prone.",
+      "attackType": "ranged",
+      "attackKind": "weapon",
+      "attackBonus": 9,
+      "reach": 0,
+      "rangeNormal": 60,
+      "rangeLong": 240,
+      "damage": [
+        {
+          "dice": "4d10+6",
+          "type": "bludgeoning",
+          "notes": "",
+          "savingThrow": {}
+        }
+      ],
+      "damageOptions": [],
+      "savingThrow": {},
+      "usage": {},
+      "variants": []
+    }
+  ],
+  "actions": [],
+  "abilities": [
+    {
+      "name": "Stone Camouflage",
+      "description": "The giant has advantage on Dexterity (Stealth) checks made to hide in rocky terrain.",
+      "usage": {},
+      "savingThrow": {},
+      "damage": [],
+      "damageOptions": [],
+      "spellcasting": {}
+    }
+  ],
+  "reactions": [
+    {
+      "name": "Rock Catching",
+      "description": "If a rock or similar object is hurled at the giant, the giant can, with a successful DC 10 Dexterity saving throw, catch the missile and take no bludgeoning damage from it.",
+      "usage": {},
+      "savingThrow": {},
+      "damage": [],
+      "damageOptions": []
+    }
+  ],
+  "legendaryActions": [],
+  "relatedForms": [],
+  "description": "",
+  "dataQuality": {
+    "origin": "5e-bits/5e-database (SRD 5.1, 2014)",
+    "missingFields": [
+      "description"
+    ],
+    "notes": []
+  }
+}

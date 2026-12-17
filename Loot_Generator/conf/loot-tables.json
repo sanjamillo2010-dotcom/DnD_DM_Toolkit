@@ -1,0 +1,174 @@
+{
+  "locations": [
+    {
+      "id": "forest",
+      "name": "Forêt",
+      "aliases": ["forest", "woodland", "woods"],
+      "items": [
+        { "name": "Médaillon d'argent moussu", "description": "Une fougère séchée repose derrière le verre trouble.", "value": "8 po" },
+        { "name": "Couteau de chasse à manche de bois de cerf", "description": "La lame est ébréchée, mais reste utilisable.", "value": "5 po" },
+        { "name": "Herbes médicinales séchées", "description": "Un petit paquet enveloppé de larges feuilles vertes.", "value": "3 po" },
+        { "name": "Breloque en gland sculpté", "description": "De minuscules runes décorent ce jeton de bois poli.", "value": "2 po" },
+        { "name": "Perle de verre vert", "description": "Elle capte la lumière comme le soleil entre les feuilles.", "value": "1 po" },
+        { "name": "Flûte taillée dans une branche", "description": "Son chant imite à la perfection le cri d'un merle.", "value": "4 po" },
+        { "name": "Bourse de graines rares", "description": "Certaines graines brillent d'un éclat bleu sous la lune.", "value": "6 po" },
+        { "name": "Carte gravée sur écorce", "description": "Un sentier discret contourne un vieux cercle de pierres.", "value": "7 po" },
+        { "name": "Bouton en bois de cerf", "description": "Un blason presque effacé est gravé au dos.", "value": "3 po" },
+        { "name": "Petite fiole de sève dorée", "description": "La sève embaume le pin et n'a pas encore durci.", "value": "5 po" }
+      ]
+    },
+    {
+      "id": "mountain",
+      "name": "Montagne",
+      "aliases": ["mountain", "mountains", "highlands"],
+      "items": [
+        { "name": "Pitons d'escalade argentés", "description": "Une solide pointe porte la marque usée de son fabricant.", "value": "4 po" },
+        { "name": "Géode de quartz bleu", "description": "Des pointes cristallines s'accrochent à la roche sombre.", "value": "12 po" },
+        { "name": "Étui à cartes doublé de laine", "description": "Le cuir ciré a gardé son contenu au sec.", "value": "6 po" },
+        { "name": "Boussole en cuivre", "description": "Son aiguille tremble près des pierres aimantées.", "value": "10 po" },
+        { "name": "Talisman à plume d'aigle", "description": "Une cordelette tressée retient une plume pâle.", "value": "2 po" },
+        { "name": "Flacon d'air des sommets", "description": "Un bouchon scellé conserve une bouffée d'air glacé.", "value": "8 po" },
+        { "name": "Morceau de corde nouée", "description": "Les nœuds indiquent une ancienne voie d'escalade.", "value": "3 po" },
+        { "name": "Broche en ardoise", "description": "Une silhouette de chèvre est gravée dans la pierre.", "value": "5 po" },
+        { "name": "Cristal rouge veiné d'or", "description": "La lumière semble circuler lentement dans ses fissures.", "value": "18 po" },
+        { "name": "Gourde cabossée d'un guide", "description": "Son nom et l'altitude d'un col sont gravés dessous.", "value": "4 po" }
+      ]
+    },
+    {
+      "id": "cave",
+      "name": "Grotte",
+      "aliases": ["cave", "cavern", "underground"],
+      "items": [
+        { "name": "Bocal à vers luisants", "description": "Une faible lueur verte filtre à travers le verre.", "value": "5 po" },
+        { "name": "Éclat de géode", "description": "La coquille fendue révèle des cristaux violets.", "value": "8 po" },
+        { "name": "Dés en os", "description": "Les points sont tachés de poussière minérale.", "value": "3 po" },
+        { "name": "Bâtons de craie", "description": "Plusieurs couleurs sont enveloppées dans une toile huilée.", "value": "1 po" },
+        { "name": "Pierre résonnante", "description": "Cette pierre creuse tinte clairement lorsqu'on la frappe.", "value": "7 po" },
+        { "name": "Champignon bleu séché", "description": "Il luit faiblement et dégage une odeur de noisette.", "value": "4 po" },
+        { "name": "Boucle de ceinture en pyrite", "description": "Elle ressemble à de l'or dans la pénombre.", "value": "6 po" },
+        { "name": "Petit marteau de géologue", "description": "Son manche porte des entailles de mesure.", "value": "5 po" },
+        { "name": "Flacon d'eau souterraine", "description": "Des particules argentées tourbillonnent dans l'eau.", "value": "9 po" },
+        { "name": "Collier de dents de chauve-souris", "description": "Un charme de pierre noire pend au milieu des dents.", "value": "3 po" }
+      ]
+    },
+    {
+      "id": "desert",
+      "name": "Désert",
+      "aliases": ["desert", "dunes", "wasteland"],
+      "items": [
+        { "name": "Disque solaire en laiton", "description": "Un petit soleil est gravé sur sa face.", "value": "9 po" },
+        { "name": "Perle de verre polie par le sable", "description": "Sa surface est lisse comme un galet roulé par l'eau.", "value": "3 po" },
+        { "name": "Bourse d'épices", "description": "Un parfum chaud et piquant a résisté à l'air sec.", "value": "4 po" },
+        { "name": "Outre en toile", "description": "Une pièce cousue témoigne d'une ancienne réparation.", "value": "2 po" },
+        { "name": "Fragment de carte des dunes", "description": "Un itinéraire relie deux puits.", "value": "6 po" },
+        { "name": "Masque contre les tempêtes de sable", "description": "Son tissu filtrant est brodé de fils rouges.", "value": "5 po" },
+        { "name": "Pendentif en pierre de soleil", "description": "Il garde une douce chaleur même après le coucher du soleil.", "value": "11 po" },
+        { "name": "Jeton de caravane", "description": "Une caravane marchande pourrait encore le reconnaître.", "value": "3 po" },
+        { "name": "Boussole des vents", "description": "Au lieu du nord, son aiguille pointe vers la prochaine tempête.", "value": "14 po" },
+        { "name": "Petit sachet de sel bleu", "description": "Ce sel rare est récolté dans un lac asséché.", "value": "7 po" }
+      ]
+    },
+    {
+      "id": "swamp",
+      "name": "Marais",
+      "aliases": ["swamp", "marsh", "bog"],
+      "items": [
+        { "name": "Fiole ambrée de lucioles", "description": "Les insectes clignotent doucement derrière le verre trouble.", "value": "5 po" },
+        { "name": "Boucle en fer des marais", "description": "Le métal sombre dessine un serpent lové.", "value": "3 po" },
+        { "name": "Pochette d'herbes imperméable", "description": "Ses feuilles amères éloignent les insectes ordinaires.", "value": "4 po" },
+        { "name": "Sifflet en roseau sculpté", "description": "Sa note grave porte étonnamment loin.", "value": "2 po" },
+        { "name": "Perle verte", "description": "Elle est boueuse, mais retrouve son éclat une fois nettoyée.", "value": "15 po" },
+        { "name": "Bocal de spores luminescentes", "description": "Les spores dessinent des spirales sur les parois.", "value": "8 po" },
+        { "name": "Amulette en bois flotté", "description": "Un symbole protecteur est gravé sous les algues séchées.", "value": "4 po" },
+        { "name": "Flacon de remède contre la fièvre", "description": "L'étiquette conseille trois gouttes au crépuscule.", "value": "6 po" },
+        { "name": "Couronne de roseaux tressés", "description": "Des fleurs jaunes fanées sont encore attachées.", "value": "2 po" },
+        { "name": "Pièce ancienne couverte de limon", "description": "Un roi sans visage apparaît sous la couche de vase.", "value": "10 po" }
+      ]
+    },
+    {
+      "id": "arctic",
+      "name": "Arctique",
+      "aliases": ["arctic", "tundra", "snowfield"],
+      "items": [
+        { "name": "Cristal bleu de givre", "description": "Il reste froid même après plusieurs minutes dans la main.", "value": "12 po" },
+        { "name": "Flasque doublée de fourrure", "description": "Une lanière tressée permet de la garder contre soi.", "value": "5 po" },
+        { "name": "Bouton d'ivoire sculpté", "description": "Un minuscule ours est gravé sur sa face.", "value": "4 po" },
+        { "name": "Lunettes des neiges", "description": "Leurs fentes étroites protègent de l'éblouissement.", "value": "3 po" },
+        { "name": "Allume-feu à la résine de pin", "description": "Enveloppé dans de l'écorce sèche, il est prêt à servir.", "value": "2 po" },
+        { "name": "Moufle perdue brodée d'argent", "description": "Une initiale est cousue près du poignet.", "value": "6 po" },
+        { "name": "Petit grelot de traîneau", "description": "Il tinte encore malgré une fêlure dans le bronze.", "value": "3 po" },
+        { "name": "Carte des vents polaires", "description": "Des annotations indiquent les passages épargnés par les blizzards.", "value": "9 po" },
+        { "name": "Dent de morse gravée", "description": "Des vagues et une lune sont gravées dans l'ivoire.", "value": "11 po" },
+        { "name": "Bourse de baies gelées", "description": "Elles sont encore bonnes et étonnamment sucrées.", "value": "2 po" }
+      ]
+    },
+    {
+      "id": "coast",
+      "name": "Côte",
+      "aliases": ["coast", "shore", "beach"],
+      "items": [
+        { "name": "Pendentif en verre de mer", "description": "Un fil terni entoure le verre bleu-vert poli par les vagues.", "value": "7 po" },
+        { "name": "Boussole des marées en laiton", "description": "Un motif de vagues entoure le cadran.", "value": "12 po" },
+        { "name": "Bouton de nacre", "description": "Il est toujours cousu à un morceau de tissu raidi par le sel.", "value": "5 po" },
+        { "name": "Pièce couverte de balanes", "description": "La date est presque cachée sous les coquillages.", "value": "2 po" },
+        { "name": "Charme de pêche en nœuds marins", "description": "Un nœud de marin enlace un coquillage lisse.", "value": "3 po" },
+        { "name": "Bouteille contenant un message", "description": "Le papier roulé porte une adresse dans un port voisin.", "value": "4 po" },
+        { "name": "Harpon miniature en argent", "description": "Un minuscule poisson est gravé sur sa hampe.", "value": "9 po" },
+        { "name": "Fiole de sable noir", "description": "Le sable volcanique colle aux parois comme de la fumée.", "value": "6 po" },
+        { "name": "Bracelet de coquillages", "description": "L'un des coquillages contient une petite perle rose.", "value": "8 po" },
+        { "name": "Jeton de traversée", "description": "Une face montre un navire, l'autre une tour de phare.", "value": "2 po" }
+      ]
+    },
+    {
+      "id": "urban",
+      "name": "Ville",
+      "aliases": ["urban", "city", "town"],
+      "items": [
+        { "name": "Bague sigillaire", "description": "Le blason a été limé, mais l'anneau est en or.", "value": "20 po" },
+        { "name": "Billet de théâtre plié", "description": "Une heure de rendez-vous est inscrite au dos.", "value": "1 po" },
+        { "name": "Dé à coudre d'orfèvre", "description": "De petites initiales sont gravées à l'intérieur.", "value": "6 po" },
+        { "name": "Jeton en laiton estampillé", "description": "Un établissement du quartier pourrait le reconnaître.", "value": "2 po" },
+        { "name": "Fiole d'encre fine", "description": "L'encre bleu sombre est scellée à la cire rouge.", "value": "4 po" },
+        { "name": "Plan griffonné des égouts", "description": "Une croix rouge marque une porte condamnée.", "value": "5 po" },
+        { "name": "Clé d'une chambre louée", "description": "Une étiquette indique le nom d'une auberge disparue.", "value": "2 po" },
+        { "name": "Montre de poche arrêtée", "description": "Ses aiguilles se sont immobilisées à minuit pile.", "value": "18 po" },
+        { "name": "Invitation gaufrée", "description": "Elle donne accès à un bal masqué ce soir.", "value": "7 po" },
+        { "name": "Craie de faussaire", "description": "La poudre révèle les marques laissées sur les serrures.", "value": "3 po" }
+      ]
+    },
+    {
+      "id": "dungeon",
+      "name": "Donjon",
+      "aliases": ["dungeon", "crypt", "vault"],
+      "items": [
+        { "name": "Clé de fer à la dent cassée", "description": "Un numéro est frappé sur son anneau.", "value": "3 po" },
+        { "name": "Encensoir d'argent poussiéreux", "description": "Une trace d'encens subsiste au fond de la coupe.", "value": "14 po" },
+        { "name": "Pièce de jeu ébréchée", "description": "Le roi sculpté dans la pierre a perdu sa couronne.", "value": "5 po" },
+        { "name": "Ancien sceau de cuivre", "description": "L'emblème usé ressemble à un œil fermé.", "value": "8 po" },
+        { "name": "Note cachetée à la cire", "description": "Le sceau est fendu, mais le texte reste lisible.", "value": "1 po" },
+        { "name": "Petit miroir noir", "description": "Le reflet semble avoir une fraction de seconde de retard.", "value": "11 po" },
+        { "name": "Gant de cérémonie rapiécé", "description": "Une poussière dorée est incrustée dans les coutures.", "value": "4 po" },
+        { "name": "Bougie qui ne fond pas", "description": "Sa flamme bleue vacille même sans courant d'air.", "value": "9 po" },
+        { "name": "Jeton de cellule", "description": "Un côté porte un numéro, l'autre une date ancienne.", "value": "2 po" },
+        { "name": "Petit coffret de pierre", "description": "Il s'ouvre seulement lorsqu'on le place à l'envers.", "value": "16 po" }
+      ]
+    },
+    {
+      "id": "ruins",
+      "name": "Ruines",
+      "aliases": ["ruins", "ancient ruins", "temple ruins"],
+      "items": [
+        { "name": "Fragment de mosaïque", "description": "Le motif décoloré représente un serpent couronné.", "value": "6 po" },
+        { "name": "Broche solaire en bronze", "description": "Une patine verte se forme autour de ses petits rayons.", "value": "9 po" },
+        { "name": "Tablette d'argile fissurée", "description": "Quelques lignes d'une inscription ancienne subsistent.", "value": "11 po" },
+        { "name": "Collier de perles de pierre", "description": "Une perle est d'une couleur différente des autres.", "value": "7 po" },
+        { "name": "Pièce de monnaie-relique", "description": "Le profil d'un souverain inconnu y est frappé.", "value": "4 po" },
+        { "name": "Tuile portant une carte", "description": "Les lignes sous le vernis semblent former un plan de la cité.", "value": "13 po" },
+        { "name": "Clochette de bronze fêlée", "description": "Elle ne sonne qu'à proximité des vieilles pierres.", "value": "8 po" },
+        { "name": "Fragment de fresque", "description": "Un œil peint observe toujours celui qui le transporte.", "value": "10 po" },
+        { "name": "Sceau d'argile intact", "description": "Il porte l'empreinte d'une famille dont le nom a disparu.", "value": "5 po" },
+        { "name": "Petit scarabée de jade", "description": "Ses pattes sont articulées et ses ailes s'ouvrent.", "value": "22 po" }
+      ]
+    }
+  ]
+}

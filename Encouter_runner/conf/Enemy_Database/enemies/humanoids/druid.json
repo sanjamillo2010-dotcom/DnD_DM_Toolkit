@@ -1,0 +1,200 @@
+{
+  "id": "druid",
+  "name": "Druid",
+  "source": "D&D 5e 2014 (SRD 5.1)",
+  "type": "Humanoid",
+  "subtype": "Any Race",
+  "size": "Medium",
+  "alignment": "Any Alignment",
+  "challengeRating": 2.0,
+  "experiencePoints": 450,
+  "proficiencyBonus": 2,
+  "baseValues": {
+    "hitDice": "5d8",
+    "hitPoints": 27,
+    "hitPointsRoll": "5d8+5",
+    "armorClass": 11,
+    "speed": {
+      "walk": 30,
+      "fly": 0,
+      "swim": 0,
+      "climb": 0,
+      "burrow": 0,
+      "hover": false
+    },
+    "strength": 10,
+    "dexterity": 12,
+    "constitution": 13,
+    "intelligence": 12,
+    "wisdom": 15,
+    "charisma": 11
+  },
+  "armorClassDetails": [
+    {
+      "type": "dex",
+      "value": 11,
+      "source": ""
+    },
+    {
+      "type": "spell",
+      "value": 16,
+      "source": "Barkskin"
+    }
+  ],
+  "savingThrows": {},
+  "skills": {
+    "medicine": 4,
+    "nature": 3,
+    "perception": 4
+  },
+  "damageVulnerabilities": [],
+  "damageResistances": [],
+  "damageImmunities": [],
+  "conditionImmunities": [],
+  "senses": {
+    "darkvision": 0,
+    "blindsight": 0,
+    "truesight": 0,
+    "tremorsense": 0,
+    "passivePerception": 14,
+    "blindBeyondRadius": false,
+    "notes": ""
+  },
+  "languages": [
+    "Druidic plus any two languages"
+  ],
+  "multiattack": {
+    "description": "",
+    "sequences": []
+  },
+  "attacks": [
+    {
+      "name": "Quarterstaff",
+      "description": "Melee Weapon Attack: +2 to hit (+4 to hit with shillelagh), reach 5 ft., one target. Hit: 3 (1d6) bludgeoning damage, 4 (1d8) bludgeoning damage if wielded with two hands, or 6 (1d8 + 2) bludgeoning damage with shillelagh.",
+      "attackType": "melee",
+      "attackKind": "weapon",
+      "attackBonus": 2,
+      "reach": 5,
+      "rangeNormal": 0,
+      "rangeLong": 0,
+      "damage": [],
+      "damageOptions": [
+        {
+          "dice": "1d6",
+          "type": "bludgeoning",
+          "notes": "One handed",
+          "savingThrow": {}
+        },
+        {
+          "dice": "1d8",
+          "type": "bludgeoning",
+          "notes": "Two handed",
+          "savingThrow": {}
+        },
+        {
+          "dice": "1d8+2",
+          "type": "bludgeoning",
+          "notes": "With shillelagh",
+          "savingThrow": {}
+        }
+      ],
+      "savingThrow": {},
+      "usage": {},
+      "variants": []
+    }
+  ],
+  "actions": [],
+  "abilities": [
+    {
+      "name": "Spellcasting",
+      "description": "The druid is a 4th-level spellcaster. Its spellcasting ability is Wisdom (spell save DC 12, +4 to hit with spell attacks). It has the following druid spells prepared:\n\n- Cantrips (at will): druidcraft, produce flame, shillelagh\n- 1st level (4 slots): entangle, longstrider, speak with animals, thunderwave\n- 2nd level (3 slots): animal messenger, barkskin",
+      "usage": {},
+      "savingThrow": {},
+      "damage": [],
+      "damageOptions": [],
+      "spellcasting": {
+        "level": 4,
+        "ability": "wisdom",
+        "saveDc": 12,
+        "attackBonus": 4,
+        "spellList": "druid",
+        "slots": {
+          "1": 4,
+          "2": 3
+        },
+        "componentsRequired": [
+          "V",
+          "S",
+          "M"
+        ],
+        "spells": [
+          {
+            "name": "Druidcraft",
+            "level": 0,
+            "usage": {},
+            "notes": ""
+          },
+          {
+            "name": "Produce Flame",
+            "level": 0,
+            "usage": {},
+            "notes": ""
+          },
+          {
+            "name": "Shillelagh",
+            "level": 0,
+            "usage": {},
+            "notes": ""
+          },
+          {
+            "name": "Entangle",
+            "level": 1,
+            "usage": {},
+            "notes": ""
+          },
+          {
+            "name": "Longstrider",
+            "level": 1,
+            "usage": {},
+            "notes": ""
+          },
+          {
+            "name": "Speak with Animals",
+            "level": 1,
+            "usage": {},
+            "notes": ""
+          },
+          {
+            "name": "Thunderwave",
+            "level": 1,
+            "usage": {},
+            "notes": ""
+          },
+          {
+            "name": "Animal Messenger",
+            "level": 2,
+            "usage": {},
+            "notes": ""
+          },
+          {
+            "name": "Barkskin",
+            "level": 2,
+            "usage": {},
+            "notes": ""
+          }
+        ]
+      }
+    }
+  ],
+  "reactions": [],
+  "legendaryActions": [],
+  "relatedForms": [],
+  "description": "",
+  "dataQuality": {
+    "origin": "5e-bits/5e-database (SRD 5.1, 2014)",
+    "missingFields": [
+      "description"
+    ],
+    "notes": []
+  }
+}

@@ -1,0 +1,95 @@
+{
+  "id": "frog",
+  "name": "Frog",
+  "source": "D&D 5e 2014 (SRD 5.1)",
+  "type": "Beast",
+  "subtype": "",
+  "size": "Tiny",
+  "alignment": "Unaligned",
+  "challengeRating": 0.0,
+  "experiencePoints": 0,
+  "proficiencyBonus": 2,
+  "baseValues": {
+    "hitDice": "1d4",
+    "hitPoints": 1,
+    "hitPointsRoll": "1d4-1",
+    "armorClass": 11,
+    "speed": {
+      "walk": 20,
+      "fly": 0,
+      "swim": 20,
+      "climb": 0,
+      "burrow": 0,
+      "hover": false
+    },
+    "strength": 1,
+    "dexterity": 13,
+    "constitution": 8,
+    "intelligence": 1,
+    "wisdom": 8,
+    "charisma": 3
+  },
+  "armorClassDetails": [
+    {
+      "type": "dex",
+      "value": 11,
+      "source": ""
+    }
+  ],
+  "savingThrows": {},
+  "skills": {
+    "perception": 1,
+    "stealth": 3
+  },
+  "damageVulnerabilities": [],
+  "damageResistances": [],
+  "damageImmunities": [],
+  "conditionImmunities": [],
+  "senses": {
+    "darkvision": 30,
+    "blindsight": 0,
+    "truesight": 0,
+    "tremorsense": 0,
+    "passivePerception": 11,
+    "blindBeyondRadius": false,
+    "notes": ""
+  },
+  "languages": [],
+  "multiattack": {
+    "description": "",
+    "sequences": []
+  },
+  "attacks": [],
+  "actions": [],
+  "abilities": [
+    {
+      "name": "Amphibious",
+      "description": "The frog can breathe air and water",
+      "usage": {},
+      "savingThrow": {},
+      "damage": [],
+      "damageOptions": [],
+      "spellcasting": {}
+    },
+    {
+      "name": "Standing Leap",
+      "description": "The frog's long jump is up to 10 ft. and its high jump is up to 5 ft., with or without a running start.",
+      "usage": {},
+      "savingThrow": {},
+      "damage": [],
+      "damageOptions": [],
+      "spellcasting": {}
+    }
+  ],
+  "reactions": [],
+  "legendaryActions": [],
+  "relatedForms": [],
+  "description": "",
+  "dataQuality": {
+    "origin": "5e-bits/5e-database (SRD 5.1, 2014)",
+    "missingFields": [
+      "description"
+    ],
+    "notes": []
+  }
+}

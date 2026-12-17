@@ -1,0 +1,16 @@
+[
+  { "name": "Drakéide", "probability": 4 },
+  { "name": "Nain", "probability": 10 },
+  { "name": "Elfe", "probability": 12 },
+  { "name": "Gnome", "probability": 7 },
+  { "name": "Goliath", "probability": 5 },
+  { "name": "Halfelin", "probability": 7 },
+  { "name": "Humain", "probability": 28 },
+  { "name": "Orc", "probability": 7 },
+  { "name": "Tieffelin", "probability": 6 },
+  { "name": "Aasimar", "probability": 3 },
+  { "name": "Firbolg", "probability": 3 },
+  { "name": "Gobelin", "probability": 3 },
+  { "name": "Kobold", "probability": 3 },
+  { "name": "Tabaxi", "probability": 2 }
+]

@@ -1,0 +1,226 @@
+{
+  "id": "erinyes",
+  "name": "Erinyes",
+  "source": "D&D 5e 2014 (SRD 5.1)",
+  "type": "Fiend",
+  "subtype": "Devil",
+  "size": "Medium",
+  "alignment": "Lawful Evil",
+  "challengeRating": 12.0,
+  "experiencePoints": 8400,
+  "proficiencyBonus": 4,
+  "baseValues": {
+    "hitDice": "18d8",
+    "hitPoints": 153,
+    "hitPointsRoll": "18d8+72",
+    "armorClass": 18,
+    "speed": {
+      "walk": 30,
+      "fly": 60,
+      "swim": 0,
+      "climb": 0,
+      "burrow": 0,
+      "hover": false
+    },
+    "strength": 18,
+    "dexterity": 16,
+    "constitution": 18,
+    "intelligence": 14,
+    "wisdom": 14,
+    "charisma": 18
+  },
+  "armorClassDetails": [
+    {
+      "type": "armor",
+      "value": 18,
+      "source": "Plate Armor"
+    }
+  ],
+  "savingThrows": {
+    "dexterity": 7,
+    "constitution": 8,
+    "wisdom": 6,
+    "charisma": 8
+  },
+  "skills": {},
+  "damageVulnerabilities": [],
+  "damageResistances": [
+    "cold",
+    "bludgeoning, piercing, and slashing from nonmagical weapons that aren't silvered"
+  ],
+  "damageImmunities": [
+    "fire",
+    "poison"
+  ],
+  "conditionImmunities": [
+    "poisoned"
+  ],
+  "senses": {
+    "darkvision": 0,
+    "blindsight": 0,
+    "truesight": 120,
+    "tremorsense": 0,
+    "passivePerception": 12,
+    "blindBeyondRadius": false,
+    "notes": ""
+  },
+  "languages": [
+    "Infernal",
+    "telepathy 120 ft."
+  ],
+  "multiattack": {
+    "description": "The erinyes makes three attacks",
+    "sequences": [
+      [
+        {
+          "name": "Longsword",
+          "count": 3,
+          "countExpression": "",
+          "type": "melee"
+        }
+      ],
+      [
+        {
+          "name": "Longbow",
+          "count": 3,
+          "countExpression": "",
+          "type": "ranged"
+        }
+      ],
+      [
+        {
+          "name": "Longsword",
+          "count": 2,
+          "countExpression": "",
+          "type": "melee"
+        },
+        {
+          "name": "Longbow",
+          "count": 1,
+          "countExpression": "",
+          "type": "ranged"
+        }
+      ],
+      [
+        {
+          "name": "Longsword",
+          "count": 1,
+          "countExpression": "",
+          "type": "melee"
+        },
+        {
+          "name": "Longbow",
+          "count": 2,
+          "countExpression": "",
+          "type": "ranged"
+        }
+      ]
+    ]
+  },
+  "attacks": [
+    {
+      "name": "Longsword",
+      "description": "Melee Weapon Attack: +8 to hit, reach 5 ft., one target. Hit: 8 (1d8 + 4) slashing damage, or 9 (1d10 + 4) slashing damage if used with two hands, plus 13 (3d8) poison damage.",
+      "attackType": "melee",
+      "attackKind": "weapon",
+      "attackBonus": 8,
+      "reach": 5,
+      "rangeNormal": 0,
+      "rangeLong": 0,
+      "damage": [
+        {
+          "dice": "3d8",
+          "type": "poison",
+          "notes": "",
+          "savingThrow": {}
+        }
+      ],
+      "damageOptions": [
+        {
+          "dice": "1d8+4",
+          "type": "slashing",
+          "notes": "One handed",
+          "savingThrow": {}
+        },
+        {
+          "dice": "1d10+4",
+          "type": "slashing",
+          "notes": "Two handed",
+          "savingThrow": {}
+        }
+      ],
+      "savingThrow": {},
+      "usage": {},
+      "variants": []
+    },
+    {
+      "name": "Longbow",
+      "description": "Ranged Weapon Attack: +7 to hit, range 150/600 ft., one target. Hit: 7 (1d8 + 3) piercing damage plus 13 (3d8) poison damage, and the target must succeed on a DC 14 Constitution saving throw or be poisoned. The poison lasts until it is removed by the lesser restoration spell or similar magic.",
+      "attackType": "ranged",
+      "attackKind": "weapon",
+      "attackBonus": 7,
+      "reach": 0,
+      "rangeNormal": 150,
+      "rangeLong": 600,
+      "damage": [
+        {
+          "dice": "1d8+3",
+          "type": "piercing",
+          "notes": "",
+          "savingThrow": {}
+        },
+        {
+          "dice": "3d8",
+          "type": "poison",
+          "notes": "",
+          "savingThrow": {}
+        }
+      ],
+      "damageOptions": [],
+      "savingThrow": {},
+      "usage": {},
+      "variants": []
+    }
+  ],
+  "actions": [],
+  "abilities": [
+    {
+      "name": "Hellish Weapons",
+      "description": "The erinyes's weapon attacks are magical and deal an extra 13 (3d8) poison damage on a hit (included in the attacks).",
+      "usage": {},
+      "savingThrow": {},
+      "damage": [],
+      "damageOptions": [],
+      "spellcasting": {}
+    },
+    {
+      "name": "Magic Resistance",
+      "description": "The erinyes has advantage on saving throws against spells and other magical effects.",
+      "usage": {},
+      "savingThrow": {},
+      "damage": [],
+      "damageOptions": [],
+      "spellcasting": {}
+    }
+  ],
+  "reactions": [
+    {
+      "name": "Parry",
+      "description": "The erinyes adds 4 to its AC against one melee attack that would hit it. To do so, the erinyes must see the attacker and be wielding a melee weapon.",
+      "usage": {},
+      "savingThrow": {},
+      "damage": [],
+      "damageOptions": []
+    }
+  ],
+  "legendaryActions": [],
+  "relatedForms": [],
+  "description": "",
+  "dataQuality": {
+    "origin": "5e-bits/5e-database (SRD 5.1, 2014)",
+    "missingFields": [
+      "description"
+    ],
+    "notes": []
+  }
+}
