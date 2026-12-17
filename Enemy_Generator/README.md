@@ -1,4 +1,4 @@
-# Générateur d'ennemis (`ennemi`)
+# Générateur d'ennemis (`EnemyGenerator`)
 
 A DnD DM Toolkit project.
 

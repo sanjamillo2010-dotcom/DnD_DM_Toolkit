@@ -1,5 +1,5 @@
 
-# Lanceur de dés (`des`)
+# Lanceur de dés (`DiceRoller`)
 
 A command-line dice roller built with .NET 10. It supports configurable dice rolls and D&D-style ability-score generation.
 
@@ -97,4 +97,4 @@ Create self-contained Linux x64, macOS ARM64, and Windows x64 builds with:
 The outputs are written to `publish/linux/`, `publish/macos/`, and
 `publish/windows/`.
 
-L'exécutable publié s'appelle `des` (ou `des.exe` sous Windows).
+L'exécutable publié s'appelle `DiceRoller` (ou `DiceRoller.exe` sous Windows).

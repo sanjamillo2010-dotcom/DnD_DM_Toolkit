@@ -1,4 +1,4 @@
-# Générateur de butin (`butin`)
+# Générateur de butin (`LootGenerator`)
 
 A DnD DM Toolkit project.
 

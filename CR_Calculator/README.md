@@ -1,4 +1,4 @@
-# Calculateur de FP (`cr`)
+# Calculateur de FP (`CRCalculator`)
 
 A DnD DM Toolkit project.
 

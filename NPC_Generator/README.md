@@ -1,4 +1,4 @@
-# Générateur de PNJ (`pnj`)
+# Générateur de PNJ (`NPCGenerator`)
 
 A command-line tool that creates a Dungeons & Dragons NPC with a randomly
 selected name, race, class, appearance, personality, motivation, and introduction.
@@ -19,11 +19,11 @@ publish the Linux, macOS, and Windows versions:
 ./publish.sh
 ```
 
-The Linux executable is created at `publish/linux/pnj`; it is not
+The Linux executable is created at `publish/linux/NPCGenerator`; it is not
 placed in the repository root. From the repository directory, launch it with:
 
 ```bash
-./publish/linux/pnj --help
+./publish/linux/NPCGenerator --help
 ```
 
 The published executable needs the adjacent `conf/` directory, which contains
@@ -44,8 +44,8 @@ The script publishes self-contained, single-file builds for:
 - macOS ARM64 (Apple Silicon): `publish/macos/`
 - Windows x64: `publish/windows/`
 
-On macOS, run the executable from `publish/macos/` with `./pnj`. On
-Windows, run `pnj.exe` from `publish/windows/`.
+On macOS, run the executable from `publish/macos/` with `./NPCGenerator`. On
+Windows, run `NPCGenerator.exe` from `publish/windows/`.
 
 ## Commands
 
@@ -71,12 +71,12 @@ imported, values from that file are used only for fields that are still random;
 explicit command-line arguments always override imported values. For example:
 
 ```bash
-./pnj
-./pnj --name "Mira Thorn" --race Humain
-./pnj --class "Barde du savoir" --verbose
-./pnj --apparence
-./pnj -in ../../exports/test.json
-./pnj -in ../../exports/test.json --name Bob
+./NPCGenerator
+./NPCGenerator --name "Mira Thorn" --race Humain
+./NPCGenerator --class "Barde du savoir" --verbose
+./NPCGenerator --apparence
+./NPCGenerator -in ../../exports/test.json
+./NPCGenerator -in ../../exports/test.json --name Bob
 ```
 
 Quote values that contain spaces so the shell passes each value as one argument.
@@ -128,8 +128,8 @@ Each value must be an `#RRGGBB` color.
 - If race selection fails because of invalid data, check that every race entry
   has a non-empty `name`, a positive `probability`, and that the probabilities
   total `100`.
-- If `./pnj` reports “No such file or directory” from the repository
-  root, use `./publish/linux/pnj` after publishing, or `dotnet run --`
+- If `./NPCGenerator` reports “No such file or directory” from the repository
+  root, use `./publish/linux/NPCGenerator` after publishing, or `dotnet run --`
   while developing. The executable is not created in the repository root.
 - Run `./publish.sh` from the repository/project directory so it can find
   `NPC_Generator.csproj`.

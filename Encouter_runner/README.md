@@ -1,4 +1,4 @@
-# Suivi de rencontre (`rencontre`)
+# Suivi de rencontre (`EncounterRunner`)
 
 A compact, argument-driven D&D 5e encounter planner and initiative/HP tracker. It reads
 enemy records from `conf/Enemy_Database/enemies/` and can load additional records from
