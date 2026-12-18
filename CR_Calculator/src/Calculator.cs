@@ -17,22 +17,21 @@ public sealed record EncounterReport(
 
 public static class Calculator
 {
-    public static void Get_Party_XP_Buget()
+    /// <summary>Party XP budget: per-character budget × number of characters.</summary>
+    /// <exception cref="ArgumentOutOfRangeException">Fewer than one PC.</exception>
+    public static int Get_Party_XP_Buget(int numOfPc, int pcLevel, int difficulty)
     {
-        if (Options.Num_of_PC < 1)
+        if (numOfPc < 1)
         {
-            throw new ArgumentOutOfRangeException(nameof(Options.Num_of_PC), "Le groupe doit compter au moins un personnage.");
+            throw new ArgumentOutOfRangeException(nameof(numOfPc), "Le groupe doit compter au moins un personnage.");
         }
 
-        Options.XP_Budgets = 0;
-        for (int i = 0; i < Options.Num_of_PC; i++)
+        var budget = 0;
+        for (var i = 0; i < numOfPc; i++)
         {
-            Options.XP_Budgets += Tables.Get_XP_Buget(Options.PC_level, Options.Difficulty);
-            if (Options.is_verbose)
-            {
-                Console.WriteLine("Budget d'XP : " + Options.XP_Budgets);
-            }
+            budget += Tables.Get_XP_Buget(pcLevel, difficulty);
         }
+        return budget;
     }
 
     public static EncounterReport Generate_Encounter_Report(int xpBudget, int maxMonsters = 10)

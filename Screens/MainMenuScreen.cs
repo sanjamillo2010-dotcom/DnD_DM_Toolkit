@@ -75,10 +75,10 @@ public sealed class MainMenuScreen : IScreen
         switch (index)
         {
             case 0:
-                _manager.ReplaceTop(new PlaceholderScreen("Lancer les Dés"));
+                _manager.ReplaceTop(new DiceScreen(_manager));
                 break;
             case 1:
-                _manager.ReplaceTop(new PlaceholderScreen("Calculateur de CR"));
+                _manager.ReplaceTop(new CrCalculatorScreen(_manager));
                 break;
             case 2:
                 _manager.ReplaceTop(new PlaceholderScreen("Générateur de Butin"));

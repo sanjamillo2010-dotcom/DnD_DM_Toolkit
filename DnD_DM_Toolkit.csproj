@@ -22,8 +22,6 @@
   </PropertyGroup>
 
   <ItemGroup>
-    <Compile Remove="Dice_Roller/**/*.cs" />
-    <Compile Remove="CR_Calculator/**/*.cs" />
     <Compile Remove="Loot_Generator/**/*.cs" />
     <Compile Remove="NPC_Generator/**/*.cs" />
     <Compile Remove="Enemy_Generator/**/*.cs" />
@@ -36,7 +34,6 @@
   </ItemGroup>
 
   <!--
-    Phase 2:  <Compile Include="Dice_Roller/**/*.cs" /> + <Compile Include="CR_Calculator/**/*.cs" />
     Phase 3:  <Compile Include="NPC_Generator/**/*.cs" />
     Phase 4:  <Compile Include="Enemy_Generator/**/*.cs" />
     Phase 5:  <Compile Include="Encouter_runner/**/*.cs" /> + <Compile Include="Loot_Generator/**/*.cs" />

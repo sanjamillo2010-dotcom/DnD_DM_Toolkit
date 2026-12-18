@@ -1,60 +1,55 @@
 namespace Dice_Roller;
 
-class Dice
+/// <summary>One roll of <c>Rolls.Length</c> identical dice plus a flat modifier.</summary>
+/// <param name="Sides">Die size ("d20" → 20).</param>
+/// <param name="Rolls">Each individual die result.</param>
+/// <param name="Modifier">Flat bonus added once to the sum.</param>
+/// <param name="Total">Sum of all rolls plus the modifier.</param>
+public sealed record DiceRoll(int Sides, int[] Rolls, int Modifier, int Total);
+
+/// <summary>Six ability scores, each 4d6 keep-best-3 plus a flat modifier, sorted high to low.</summary>
+/// <param name="Scores">The six final scores.</param>
+/// <param name="KeptRolls">The three best dice kept for each score (parallel to <see cref="Scores"/>).</param>
+public sealed record AbilityScoreSet(int[] Scores, int[][] KeptRolls);
+
+/// <summary>
+/// Pure dice-rolling logic (data in, data out) for the GUI. The old console
+/// front-end printed here; the app now renders <see cref="DiceRoll"/> and
+/// <see cref="AbilityScoreSet"/> itself.
+/// </summary>
+public static class Dice
 {
-    public static void Roll_Dice()
+    /// <summary>Roll <paramref name="count"/> dice of <paramref name="sides"/> sides, then add <paramref name="modifier"/>.</summary>
+    public static DiceRoll RollDice(int sides, int count, int modifier)
     {
-        int full_roll = 0;
-        for (int i = 0; i < Program.options.num_of_dice ; i++)
+        var rolls = new int[Math.Max(1, count)];
+        for (var i = 0; i < rolls.Length; i++)
         {
-            int roll = Random.Shared.Next(1, Program.options.DiceValue + 1);
-            if (Program.options.is_Verbose == true)
-            {
-                Console.WriteLine("Debug : dé " + (i + 1) + " : " + roll);
-            }
-            full_roll = full_roll + roll;
+            rolls[i] = Random.Shared.Next(1, sides + 1);
         }
-        full_roll = full_roll + Program.options.Modifiers;
-        if (Program.options.Modifiers == 0)
-        {
-            Console.WriteLine("Résultat : " + full_roll);
-            return;
-        }
-        else
-        {
-            Console.WriteLine("Résultat : " + (full_roll - Program.options.Modifiers) + " + " + Program.options.Modifiers + " = " + full_roll);
-        } 
+        return new DiceRoll(sides, rolls, modifier, rolls.Sum() + modifier);
     }
 
-    public static void Roll_Carac()
+    /// <summary>Roll six ability scores: 4d6, keep the best 3, add <paramref name="modifier"/>.</summary>
+    public static AbilityScoreSet RollAbilityScores(int modifier)
     {
-        int[] caraks = new int[6];
-        for (int i = 0; i < caraks.Length ; i++) {
-            int[] rolls = new int[4];
-            for (int j = 0 ; j < 4 ; j++)
+        var scores = new int[6];
+        var kept = new int[6][];
+        for (var i = 0; i < scores.Length; i++)
+        {
+            var rolls = new int[4];
+            for (var j = 0; j < rolls.Length; j++)
             {
-                int roll = Random.Shared.Next(1 , 7);
-                rolls[j] = roll;
-                if (Program.options.is_Verbose == true)
-                {
-                    Console.WriteLine("Debug : caractéristique " + (i + 1) + ", dé " + (j + 1) + " : " + roll);
-                }
+                rolls[j] = Random.Shared.Next(1, 7);
             }
-
             Array.Sort(rolls);
             Array.Reverse(rolls);
-            caraks[i] = rolls[0] + rolls[1] + rolls[2] + Program.options.Modifiers;
-            if (Program.options.is_Verbose == true) {
-                Console.WriteLine("Debug : caractéristique " + (i + 1) + " : " + caraks[i]);
-            }
+            kept[i] = [rolls[0], rolls[1], rolls[2]];
+            scores[i] = rolls[0] + rolls[1] + rolls[2] + modifier;
         }
-        Array.Sort(caraks);
-        Array.Reverse(caraks);
-        for (int i = 0; i < caraks.Length; i++)
-        {
-            int bonus = (int)Math.Floor((caraks[i] - 10) / 2.0);
-            string formattedBonus = bonus >= 0 ? "+" + bonus : bonus.ToString();
-            Console.WriteLine("Caractéristique " + (i + 1) + " : " + caraks[i] + " (modificateur : " + formattedBonus + ")");
-        }
+        Array.Sort(scores, kept);
+        Array.Reverse(scores);
+        Array.Reverse(kept);
+        return new AbilityScoreSet(scores, kept);
     }
 }
