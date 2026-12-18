@@ -17,10 +17,10 @@ internal static class HumanoidGenerator
 
     private static Configuration? _configuration;
 
-    public static void Apply()
+    public static void Apply(Enemy enemy)
     {
-        if (!Output_Enemy.type.Equals("Humanoid", StringComparison.OrdinalIgnoreCase) ||
-            !Output_Enemy.subtype.Equals("Any Race", StringComparison.OrdinalIgnoreCase))
+        if (!enemy.type.Equals("Humanoid", StringComparison.OrdinalIgnoreCase) ||
+            !enemy.subtype.Equals("Any Race", StringComparison.OrdinalIgnoreCase))
         {
             return;
         }
@@ -29,9 +29,9 @@ internal static class HumanoidGenerator
         RaceOption race = ChooseRace(configuration.Races);
         string characterName = Choose(configuration.Names);
         string characterClass = Choose(configuration.Classes);
-        List<string> weapons = ApplyWeapons(configuration.Weapons);
+        List<string> weapons = ApplyWeapons(enemy, configuration.Weapons);
 
-        Output_Enemy.subtype = race.name;
+        enemy.subtype = race.name;
         string characterDetails = string.Join(
             Environment.NewLine,
             $"Nom : {characterName}",
@@ -42,15 +42,14 @@ internal static class HumanoidGenerator
             $"Motivation : {Choose(configuration.Motivations)}",
             $"Armes : {(weapons.Count == 0 ? "aucune" : string.Join(", ", weapons.Distinct(StringComparer.OrdinalIgnoreCase)))}");
 
-        Output_Enemy.description = string.IsNullOrWhiteSpace(Output_Enemy.description)
+        enemy.description = string.IsNullOrWhiteSpace(enemy.description)
             ? characterDetails
-            : $"{Output_Enemy.description.TrimEnd()}{Environment.NewLine}{Environment.NewLine}{characterDetails}";
+            : $"{enemy.description.TrimEnd()}{Environment.NewLine}{Environment.NewLine}{characterDetails}";
     }
 
     private static Configuration LoadConfiguration()
     {
-        string databaseDirectory = DatabaseValidator.FindDefaultDirectory();
-        string configurationDirectory = Path.GetFullPath(Path.Combine(databaseDirectory, "..", ".."));
+        string configurationDirectory = Path.Combine(AppContext.BaseDirectory, "conf", "Enemy_Generator");
 
         string[] names = LoadList<string>(configurationDirectory, "names.json");
         RaceOption[] races = LoadList<RaceOption>(configurationDirectory, "race.json");
@@ -167,30 +166,30 @@ internal static class HumanoidGenerator
     private static string Choose(IReadOnlyList<string> values) =>
         values[Random.Shared.Next(values.Count)];
 
-    private static List<string> ApplyWeapons(IReadOnlyList<WeaponOption> weaponOptions)
+    private static List<string> ApplyWeapons(Enemy enemy, IReadOnlyList<WeaponOption> weaponOptions)
     {
         List<(string OriginalName, string NewName)> renamedAttacks = [];
         List<string> selectedWeapons = [];
 
-        foreach (Attack attack in Output_Enemy.attacks)
+        foreach (Attack attack in enemy.attacks)
         {
             if (!attack.attackKind.Equals("weapon", StringComparison.OrdinalIgnoreCase))
             {
                 continue;
             }
 
-            WeaponOption weapon = ChooseWeapon(attack, weaponOptions);
+            WeaponOption weapon = ChooseWeapon(enemy, attack, weaponOptions);
             string originalName = attack.name;
-            ApplyWeapon(attack, weapon);
+            ApplyWeapon(enemy, attack, weapon);
             renamedAttacks.Add((originalName, weapon.name));
             selectedWeapons.Add(weapon.name);
         }
 
-        UpdateMultiattackNames(renamedAttacks);
+        UpdateMultiattackNames(enemy, renamedAttacks);
         return selectedWeapons;
     }
 
-    private static WeaponOption ChooseWeapon(Attack attack, IReadOnlyList<WeaponOption> weaponOptions)
+    private static WeaponOption ChooseWeapon(Enemy enemy, Attack attack, IReadOnlyList<WeaponOption> weaponOptions)
     {
         WeaponOption[] compatibleWeapons = weaponOptions
             .Where(weapon => IsCompatible(attack.attackType, weapon.attackType))
@@ -205,9 +204,9 @@ internal static class HumanoidGenerator
         if (originalDamage.HasValue)
         {
             double closestDifference = compatibleWeapons
-                .Min(weapon => Math.Abs(GetExpectedDamage(weapon) - originalDamage.Value));
+                .Min(weapon => Math.Abs(GetExpectedDamage(enemy, weapon) - originalDamage.Value));
             compatibleWeapons = compatibleWeapons
-                .Where(weapon => Math.Abs(GetExpectedDamage(weapon) - originalDamage.Value) <= closestDifference + 0.001)
+                .Where(weapon => Math.Abs(GetExpectedDamage(enemy, weapon) - originalDamage.Value) <= closestDifference + 0.001)
                 .ToArray();
         }
 
@@ -246,19 +245,19 @@ internal static class HumanoidGenerator
         return count * (dieValue + 1) / 2d + modifier;
     }
 
-    private static double GetExpectedDamage(WeaponOption weapon)
+    private static double GetExpectedDamage(Enemy enemy, WeaponOption weapon)
     {
         Match match = DicePattern.Match(weapon.damageDice);
         int count = int.Parse(match.Groups["count"].Value, CultureInfo.InvariantCulture);
         int dieValue = int.Parse(match.Groups["die"].Value, CultureInfo.InvariantCulture);
-        int abilityModifier = GetAbilityModifier(weapon.ability);
+        int abilityModifier = GetAbilityModifier(enemy, weapon.ability);
         return count * (dieValue + 1) / 2d + abilityModifier;
     }
 
-    private static void ApplyWeapon(Attack attack, WeaponOption weapon)
+    private static void ApplyWeapon(Enemy enemy, Attack attack, WeaponOption weapon)
     {
-        int abilityModifier = GetAbilityModifier(weapon.ability);
-        int proficiencyBonus = int.Parse(Output_Enemy.proficiencyBonus, CultureInfo.InvariantCulture);
+        int abilityModifier = GetAbilityModifier(enemy, weapon.ability);
+        int proficiencyBonus = int.Parse(enemy.proficiencyBonus, CultureInfo.InvariantCulture);
         int attackBonus = proficiencyBonus + abilityModifier;
         Match damageDice = DicePattern.Match(weapon.damageDice);
 
@@ -286,9 +285,9 @@ internal static class HumanoidGenerator
         attack.description = BuildAttackDescription(weapon, attackBonus, attack.damage[0].dice);
     }
 
-    private static int GetAbilityModifier(string ability)
+    private static int GetAbilityModifier(Enemy enemy, string ability)
     {
-        carac scores = Output_Enemy.base_Values.carac;
+        carac scores = enemy.BaseValues.carac;
         int strengthModifier = AbilityModifier(scores.strength);
         int dexterityModifier = AbilityModifier(scores.dexterity);
 
@@ -327,7 +326,7 @@ internal static class HumanoidGenerator
     private static string FormatBonus(int bonus) =>
         bonus >= 0 ? $"+{bonus}" : bonus.ToString(CultureInfo.InvariantCulture);
 
-    private static void UpdateMultiattackNames(IReadOnlyList<(string OriginalName, string NewName)> renamedAttacks)
+    private static void UpdateMultiattackNames(Enemy enemy, IReadOnlyList<(string OriginalName, string NewName)> renamedAttacks)
     {
         if (renamedAttacks.Count == 0)
         {
@@ -344,13 +343,13 @@ internal static class HumanoidGenerator
         }
 
         string pattern = string.Join("|", replacements.Keys.OrderByDescending(name => name.Length).Select(Regex.Escape));
-        Output_Enemy.multiattack.description = Regex.Replace(
-            Output_Enemy.multiattack.description,
+        enemy.multiattack.description = Regex.Replace(
+            enemy.multiattack.description,
             pattern,
             match => replacements[match.Value],
             RegexOptions.IgnoreCase);
 
-        foreach (Sequence sequence in Output_Enemy.multiattack.sequences.SelectMany(group => group))
+        foreach (Sequence sequence in enemy.multiattack.sequences.SelectMany(group => group))
         {
             if (replacements.TryGetValue(sequence.name, out string? newName))
             {

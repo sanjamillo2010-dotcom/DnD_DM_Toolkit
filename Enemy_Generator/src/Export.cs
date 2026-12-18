@@ -1,5 +1,4 @@
 using System.Globalization;
-using System.Reflection;
 using System.Text;
 using System.Text.Json;
 using System.Text.RegularExpressions;
@@ -8,27 +7,16 @@ namespace Enemy_Generator;
 
 static class EnemyExporter
 {
-    public static string Export(string filePath)
+    public static string ExportEnemy(string filePath, Enemy enemy, bool metric)
     {
         return Path.GetExtension(filePath).ToLowerInvariant() switch
         {
-            ".txt" => ConsoleTextExporter.Export(filePath),
-            ".json" => JsonEnemyExporter.Export(filePath),
-            ".pdf" => PdfEnemyExporter.Export(filePath),
+            ".txt" => ConsoleTextExporter.Export(filePath, enemy, metric),
+            ".json" => JsonEnemyExporter.Export(filePath, enemy),
+            ".pdf" => PdfEnemyExporter.Export(filePath, enemy, metric),
             _ => throw new NotSupportedException(
                 $"Export file extension '{Path.GetExtension(filePath)}' is not supported. Use .txt, .json, or .pdf.")
         };
-    }
-
-    public static string Export()
-    {
-        string filePath = Options.export_location;
-        if (filePath == Path.Combine("exports", "Enemy.txt"))
-        {
-            filePath = Path.Combine("exports", $"{Output_Enemy.name}.txt");
-        }
-
-        return Export(filePath);
     }
 
     internal static string WriteFile(string filePath, string content)
@@ -55,74 +43,60 @@ static class ConsoleTextExporter
         @"(?<value>\d+(?:,\d{3})*(?:\.\d+)?)\s*(?<unit>feet|foot|ft\.?|miles?|mile|inches?|inch|yards?|yard)(?![A-Za-z])",
         RegexOptions.IgnoreCase | RegexOptions.Compiled);
 
-    public static void Display(int index = 1, int total = 1)
+    public static string Export(string filePath, Enemy enemy, bool metric)
     {
-        if (total > 1)
-        {
-            string separator = new('=', Width);
-            Console.WriteLine();
-            Console.WriteLine(separator);
-            Console.WriteLine($"ENNEMI {index} SUR {total}");
-            Console.WriteLine(separator);
-        }
-
-        Console.WriteLine(Render());
+        return EnemyExporter.WriteFile(filePath, Render(enemy, metric));
     }
 
-    public static string Export(string filePath)
-    {
-        return EnemyExporter.WriteFile(filePath, Render());
-    }
-
-    internal static string Render()
+    internal static string Render(Enemy enemy, bool metric)
     {
         List<string> lines = [];
         string border = new('=', Width);
         string divider = new('-', Width);
         lines.Add(border);
-        lines.Add(CenterText(Output_Enemy.name.ToUpperInvariant()));
-        lines.Add(CenterText($"{Output_Enemy.size} {Output_Enemy.type}{FormatOptional(Output_Enemy.subtype)} | {Output_Enemy.alignment}"));
+        lines.Add(CenterText(enemy.name.ToUpperInvariant()));
+        lines.Add(CenterText($"{enemy.size} {enemy.type}{FormatOptional(enemy.subtype)} | {enemy.alignment}"));
         lines.Add(border);
-        lines.Add($"Classe d'armure {Output_Enemy.base_Values.armorClass}{FormatArmorClassDetails(Output_Enemy.armorClassDetails)}");
-        lines.Add($"Points de vie {Output_Enemy.base_Values.hitPoints} ({FormatDice(Output_Enemy.base_Values.hitDice)})");
-        lines.Add($"Vitesse {FormatSpeed(Output_Enemy.base_Values.speed)}");
+        lines.Add($"Classe d'armure {enemy.BaseValues.armorClass}{FormatArmorClassDetails(enemy.armorClassDetails)}");
+        lines.Add($"Points de vie {enemy.BaseValues.hitPoints} ({FormatDice(enemy.BaseValues.hitDice)})");
+        lines.Add($"Vitesse {FormatSpeed(enemy.BaseValues.speed)}");
         lines.Add(divider);
-        lines.AddRange(FormatAbilityScores());
+        lines.AddRange(FormatAbilityScores(enemy.BaseValues.carac));
         lines.Add(divider);
-        lines.Add($"Facteur de puissance {Output_Enemy.challengeRating.ToString(CultureInfo.InvariantCulture)}  |  {Output_Enemy.experiencePoints} XP  |  Bonus de maîtrise +{Output_Enemy.proficiencyBonus}");
+        lines.Add($"Facteur de puissance {enemy.challengeRating.ToString(CultureInfo.InvariantCulture)}  |  {enemy.experiencePoints} XP  |  Bonus de maîtrise +{enemy.proficiencyBonus}");
 
-        AddSection(lines, "Jets de sauvegarde", Output_Enemy.savingThrows.SavingThrows);
-        AddSection(lines, "Compétences", Output_Enemy.skills.skills);
-        AddSection(lines, "Vulnérabilités aux dégâts", Output_Enemy.damageVulnerabilities.damageVulnerabilities);
-        AddSection(lines, "Résistances aux dégâts", Output_Enemy.damageResistances.damageResistances);
-        AddSection(lines, "Immunités aux dégâts", Output_Enemy.damageImmunities.damageImmunities);
-        AddSection(lines, "Immunités aux états", Output_Enemy.conditionImmunities.conditionImmunities);
+        AddSection(lines, "Jets de sauvegarde", enemy.savingThrows.SavingThrows);
+        AddSection(lines, "Compétences", enemy.skills.skills);
+        AddSection(lines, "Vulnérabilités aux dégâts", enemy.damageVulnerabilities.damageVulnerabilities);
+        AddSection(lines, "Résistances aux dégâts", enemy.damageResistances.damageResistances);
+        AddSection(lines, "Immunités aux dégâts", enemy.damageImmunities.damageImmunities);
+        AddSection(lines, "Immunités aux états", enemy.conditionImmunities.conditionImmunities);
 
-        string senses = FormatSenses();
+        string senses = FormatSenses(enemy.senses);
         if (senses.Length > 0)
         {
             AddLabeledLine(lines, "Sens", senses);
         }
 
-        if (Output_Enemy.languages.languages.Length > 0)
+        if (enemy.languages.languages.Length > 0)
         {
-            AddLabeledLine(lines, "Langues", string.Join(", ", Output_Enemy.languages.languages));
+            AddLabeledLine(lines, "Langues", string.Join(", ", enemy.languages.languages));
         }
 
-        AddLabeledLine(lines, "Source", $"{Output_Enemy.source} | ID {Output_Enemy.id}");
-        AddDescription(lines, "Description", Output_Enemy.description);
-        AddDescription(lines, "Attaques multiples", Output_Enemy.multiattack.description);
-        AddActions(lines, "Attaques", Output_Enemy.attacks);
-        AddActions(lines, "Actions", Output_Enemy.actions);
-        AddActions(lines, "Capacités", Output_Enemy.abilities);
-        AddActions(lines, "Réactions", Output_Enemy.reactions);
-        AddActions(lines, "Actions légendaires", Output_Enemy.legendaryActions);
+        AddLabeledLine(lines, "Source", $"{enemy.source} | ID {enemy.id}");
+        AddDescription(lines, "Description", enemy.description);
+        AddDescription(lines, "Attaques multiples", enemy.multiattack.description);
+        AddActions(lines, "Attaques", enemy.attacks);
+        AddActions(lines, "Actions", enemy.actions);
+        AddActions(lines, "Capacités", enemy.abilities);
+        AddActions(lines, "Réactions", enemy.reactions);
+        AddActions(lines, "Actions légendaires", enemy.legendaryActions);
 
-        if (Output_Enemy.spellcastings.Length > 0)
+        if (enemy.spellcastings.Length > 0)
         {
             lines.Add("");
             AddSectionHeading(lines, "Sorts");
-            foreach (Spellcasting spellcasting in Output_Enemy.spellcastings)
+            foreach (Spellcasting spellcasting in enemy.spellcastings)
             {
                 string statistics = $"Incantation basée sur {spellcasting.ability}";
                 if (spellcasting.saveDc > 0)
@@ -148,12 +122,12 @@ static class ConsoleTextExporter
             }
         }
 
-        if (Output_Enemy.relatedForms.Length > 0)
+        if (enemy.relatedForms.Length > 0)
         {
-            AddLabeledLine(lines, "Formes associées", string.Join(", ", Output_Enemy.relatedForms));
+            AddLabeledLine(lines, "Formes associées", string.Join(", ", enemy.relatedForms));
         }
 
-        IEnumerable<string> formattedLines = Options.UseImperialUnits
+        IEnumerable<string> formattedLines = metric
             ? lines
             : lines.Select(ConvertToMetric);
         return string.Join(Environment.NewLine, formattedLines.SelectMany(WrapConsoleLine));
@@ -285,9 +259,8 @@ static class ConsoleTextExporter
         lines.Add($"{label} {value}");
     }
 
-    private static string[] FormatAbilityScores()
+    private static string[] FormatAbilityScores(carac scores)
     {
-        carac scores = Output_Enemy.base_Values.carac;
         return
         [
             $"FOR {scores.strength} ({Modifier(scores.strength):+0;-0;0}) | " +
@@ -337,20 +310,20 @@ static class ConsoleTextExporter
         }
     }
 
-    private static string FormatSenses()
+    private static string FormatSenses(Senses senses)
     {
         List<string> values = [];
-        AddSense(values, "vision dans le noir", Output_Enemy.senses.darkvision);
-        AddSense(values, "perception aveugle", Output_Enemy.senses.blindsight);
-        AddSense(values, "vision véritable", Output_Enemy.senses.truesight);
-        AddSense(values, "perception des vibrations", Output_Enemy.senses.tremorsense);
-        if (Output_Enemy.senses.passivePerception > 0)
+        AddSense(values, "vision dans le noir", senses.darkvision);
+        AddSense(values, "perception aveugle", senses.blindsight);
+        AddSense(values, "vision véritable", senses.truesight);
+        AddSense(values, "perception des vibrations", senses.tremorsense);
+        if (senses.passivePerception > 0)
         {
-            values.Add($"Perception passive {Output_Enemy.senses.passivePerception}");
+            values.Add($"Perception passive {senses.passivePerception}");
         }
-        if (!string.IsNullOrWhiteSpace(Output_Enemy.senses.notes))
+        if (!string.IsNullOrWhiteSpace(senses.notes))
         {
-            values.Add(Output_Enemy.senses.notes);
+            values.Add(senses.notes);
         }
 
         return string.Join(", ", values);
@@ -495,18 +468,12 @@ static class ConsoleTextExporter
 
 static class JsonEnemyExporter
 {
-    private static readonly JsonSerializerOptions Options = new()
+    public static string Export(string filePath, Enemy enemy)
     {
-        WriteIndented = true
-    };
-
-    public static string Export(string filePath)
-    {
-        Dictionary<string, object?> data = typeof(Output_Enemy)
-            .GetProperties(BindingFlags.Public | BindingFlags.Static)
-            .ToDictionary(property => property.Name, property => property.GetValue(null));
-
-        string json = JsonSerializer.Serialize(data, Options);
+        string json = JsonSerializer.Serialize(enemy, new JsonSerializerOptions
+        {
+            WriteIndented = true
+        });
         return EnemyExporter.WriteFile(filePath, json);
     }
 }
@@ -530,19 +497,19 @@ static class PdfEnemyExporter
         "SORTS"
     ];
 
-    public static string Export(string filePath)
+    public static string Export(string filePath, Enemy enemy, bool metric)
     {
-        string pdf = CreatePdf(ConsoleTextExporter.Render());
+        string pdf = CreatePdf(ConsoleTextExporter.Render(enemy, metric), enemy);
         return EnemyExporter.WriteFile(filePath, pdf);
     }
 
-    private static string CreatePdf(string text)
+    private static string CreatePdf(string text, Enemy enemy)
     {
         string[] lines = text
             .Split(Environment.NewLine)
             .SelectMany(WrapLine)
             .ToArray();
-        List<string[]> pages = Paginate(lines);
+        List<string[]> pages = Paginate(lines, enemy);
 
         List<string> objects = [];
         objects.Add("<< /Type /Catalog /Pages 2 0 R >>");
@@ -560,7 +527,7 @@ static class PdfEnemyExporter
             objects.Add(
                 $"<< /Type /Page /Parent 2 0 R /MediaBox [0 0 {PageWidth} {PageHeight}] " +
                 $"/Resources << /Font << /F1 3 0 R /F2 4 0 R /F3 5 0 R >> >> /Contents {contentObjectId} 0 R >>");
-            string content = CreatePageContent(pages[pageIndex], pageIndex + 1, pages.Count);
+            string content = CreatePageContent(pages[pageIndex], pageIndex + 1, pages.Count, enemy);
             objects.Add($"<< /Length {Encoding.ASCII.GetByteCount(content)} >>\nstream\n{content}endstream");
         }
 
@@ -586,7 +553,7 @@ static class PdfEnemyExporter
         return output.ToString();
     }
 
-    private static List<string[]> Paginate(string[] lines)
+    private static List<string[]> Paginate(string[] lines, Enemy enemy)
     {
         List<string[]> pages = [];
         List<string> page = [];
@@ -594,7 +561,7 @@ static class PdfEnemyExporter
 
         foreach (string line in lines)
         {
-            float lineHeight = GetLineHeight(line);
+            float lineHeight = GetLineHeight(line, enemy);
             if (page.Count > 0 && lineHeight > remainingHeight)
             {
                 pages.Add(page.ToArray());
@@ -614,17 +581,17 @@ static class PdfEnemyExporter
         return pages;
     }
 
-    private static float GetLineHeight(string line)
+    private static float GetLineHeight(string line, Enemy enemy)
     {
         if (line.Length == 0)
         {
             return 8;
         }
-        if (IsTitle(line))
+        if (IsTitle(line, enemy))
         {
             return 32;
         }
-        if (IsSubtitle(line))
+        if (IsSubtitle(line, enemy))
         {
             return 20;
         }
@@ -640,18 +607,18 @@ static class PdfEnemyExporter
         return 14;
     }
 
-    private static string CreatePageContent(string[] lines, int pageNumber, int pageCount)
+    private static string CreatePageContent(string[] lines, int pageNumber, int pageCount, Enemy enemy)
     {
         StringBuilder content = new();
         content.Append("0.36 0.13 0.15 rg\n");
         content.Append("40 808 515 4 re f\n");
         content.Append("BT /F1 8 Tf 0.38 0.13 0.15 rg 42 795 Td (")
-            .Append(EscapePdfText(ToAscii(Output_Enemy.name))).Append("  |  ")
-            .Append(EscapePdfText(ToAscii(Output_Enemy.type))).Append(") Tj ET\n");
+            .Append(EscapePdfText(ToAscii(enemy.name))).Append("  |  ")
+            .Append(EscapePdfText(ToAscii(enemy.type))).Append(") Tj ET\n");
         float y = PageTop;
         foreach (string line in lines)
         {
-            float lineHeight = GetLineHeight(line);
+            float lineHeight = GetLineHeight(line, enemy);
             y -= lineHeight;
 
             if (IsRule(line))
@@ -669,11 +636,11 @@ static class PdfEnemyExporter
                 continue;
             }
 
-            if (IsTitle(line))
+            if (IsTitle(line, enemy))
             {
                 DrawCenteredText(content, ToAscii(line), y, 23, "F2", "0.20 0.08 0.08 rg");
             }
-            else if (IsSubtitle(line))
+            else if (IsSubtitle(line, enemy))
             {
                 DrawCenteredText(content, ToAscii(line), y, 10, "F3", "0.32 0.28 0.27 rg");
             }
@@ -750,11 +717,11 @@ static class PdfEnemyExporter
             .Append(EscapePdfText(ToAscii(text))).Append(") Tj ET\n");
     }
 
-    private static bool IsTitle(string line) =>
-        line == Output_Enemy.name.ToUpperInvariant();
+    private static bool IsTitle(string line, Enemy enemy) =>
+        line == enemy.name.ToUpperInvariant();
 
-    private static bool IsSubtitle(string line) =>
-        line.StartsWith(Output_Enemy.size + " ", StringComparison.Ordinal);
+    private static bool IsSubtitle(string line, Enemy enemy) =>
+        line.StartsWith(enemy.size + " ", StringComparison.Ordinal);
 
     private static bool IsRule(string line) =>
         line.Length > 0 && line.All(character => character is '=' or '-');

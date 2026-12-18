@@ -2,63 +2,73 @@ using System.Text.Json;
 
 namespace Enemy_Generator;
 
-class Enemy_Root_Data
+class Enemy
 {
-    static public string id { get; set; } = "";
-    static public string name { get; set; } = "";
-    static public string source { get; set; } = "";
-    static public string type { get; set; } = "";
-    static public string subtype { get; set; } = "";
-    static public string size { get; set; } = "";
-    static public string alignment { get; set; } = "";
-    static public double challengeRating { get; set; }
-    static public string experiencePoints { get; set; } = "";
-    static public string proficiencyBonus { get; set; } = "";
-    static public baseValues BaseValues { get; set; } = new baseValues();
-    static public armorClassDetails[] armorClassDetails { get; set; } = [];
-    static public savingThrows savingThrows { get; set; } = new savingThrows();
-    static public Skills skills { get; set; } = new Skills();
-    static public DamageVulnerabilities damageVulnerabilities { get; set; } = new DamageVulnerabilities();
-    static public DamageResistances damageResistances { get; set; } = new DamageResistances();
-    static public DamageImmunities damageImmunities { get; set; } = new DamageImmunities();
-    static public ConditionImmunities conditionImmunities { get; set; } = new ConditionImmunities();
-    static public Senses senses { get; set; } = new Senses();
-    static public Languages languages { get; set; } = new Languages();
-    static public Multiattack multiattack { get; set; } = new Multiattack();
-    static public Attack[] attacks { get; set; } = [];
-    static public Action[] actions { get; set; } = [];
-    static public Abilitie[] abilities { get; set; } = [];
-    static public Spellcasting[] spellcastings { get; set; } = [];
-    static public Action[] reactions { get; set; } = [];
-    static public LegendaryAction[] legendaryActions { get; set; } = [];
-    static public string[] relatedForms { get; set; } = [];
-    static public string description { get; set; } = "";
+    public string id { get; set; } = "";
+    public string name { get; set; } = "";
+    public string source { get; set; } = "";
+    public string type { get; set; } = "";
+    public string subtype { get; set; } = "";
+    public string size { get; set; } = "";
+    public string alignment { get; set; } = "";
+    public double challengeRating { get; set; }
+    public string experiencePoints { get; set; } = "";
+    public string proficiencyBonus { get; set; } = "";
+    public baseValues BaseValues { get; set; } = new baseValues();
+    public armorClassDetails[] armorClassDetails { get; set; } = [];
+    public savingThrows savingThrows { get; set; } = new savingThrows();
+    public Skills skills { get; set; } = new Skills();
+    public DamageVulnerabilities damageVulnerabilities { get; set; } = new DamageVulnerabilities();
+    public DamageResistances damageResistances { get; set; } = new DamageResistances();
+    public DamageImmunities damageImmunities { get; set; } = new DamageImmunities();
+    public ConditionImmunities conditionImmunities { get; set; } = new ConditionImmunities();
+    public Senses senses { get; set; } = new Senses();
+    public Languages languages { get; set; } = new Languages();
+    public Multiattack multiattack { get; set; } = new Multiattack();
+    public Attack[] attacks { get; set; } = [];
+    public Action[] actions { get; set; } = [];
+    public Abilitie[] abilities { get; set; } = [];
+    public Spellcasting[] spellcastings { get; set; } = [];
+    public Action[] reactions { get; set; } = [];
+    public LegendaryAction[] legendaryActions { get; set; } = [];
+    public string[] relatedForms { get; set; } = [];
+    public string description { get; set; } = "";
+}
 
-    static public void Set_Root_Data()
-    {
-        Set_Root_Data(Options.json_file_path);
-    }
+class baseValues
+{
+    public Dice hitDice { get; set; } = new Dice();
+    public int hitPoints { get; set; } = 0;
+    public Dice hitPointsRoll { get; set; } = new Dice();
+    public int armorClass { get; set; } = 0;
+    public speed speed { get; set; } = new speed();
+    public carac carac { get; set; } = new carac();
+}
 
-    static public void Set_Root_Data(string filePath)
+/// <summary>Parses one enemy JSON file into an <see cref="Enemy"/> instance.</summary>
+static class EnemyReader
+{
+    public static Enemy Load(string filePath)
     {
+        Enemy enemy = new();
         using JsonDocument document = JsonDocument.Parse(File.ReadAllText(filePath));
         JsonElement root = document.RootElement;
 
-        id = ReadString(root, "id", "$");
-        name = ReadString(root, "name", "$");
-        source = ReadString(root, "source", "$");
-        type = ReadString(root, "type", "$");
-        subtype = ReadString(root, "subtype", "$");
-        size = ReadString(root, "size", "$");
-        alignment = ReadString(root, "alignment", "$");
-        challengeRating = GetProperty(root, "challengeRating", "$").GetDouble();
-        experiencePoints = GetProperty(root, "experiencePoints", "$").ToString();
-        proficiencyBonus = GetProperty(root, "proficiencyBonus", "$").ToString();
-        description = ReadString(root, "description", "$");
+        enemy.id = ReadString(root, "id", "$");
+        enemy.name = ReadString(root, "name", "$");
+        enemy.source = ReadString(root, "source", "$");
+        enemy.type = ReadString(root, "type", "$");
+        enemy.subtype = ReadString(root, "subtype", "$");
+        enemy.size = ReadString(root, "size", "$");
+        enemy.alignment = ReadString(root, "alignment", "$");
+        enemy.challengeRating = GetProperty(root, "challengeRating", "$").GetDouble();
+        enemy.experiencePoints = GetProperty(root, "experiencePoints", "$").ToString();
+        enemy.proficiencyBonus = GetProperty(root, "proficiencyBonus", "$").ToString();
+        enemy.description = ReadString(root, "description", "$");
 
         JsonElement baseJson = GetProperty(root, "baseValues", "$");
         JsonElement speedJson = GetProperty(baseJson, "speed", "$.baseValues");
-        BaseValues = new baseValues
+        enemy.BaseValues = new baseValues
         {
             hitDice = ParseDice(ReadString(baseJson, "hitDice", "$.baseValues")),
             hitPoints = GetProperty(baseJson, "hitPoints", "$.baseValues").GetInt32(),
@@ -84,7 +94,10 @@ class Enemy_Root_Data
             }
         };
 
-        armorClassDetails = ReadArray(root, "armorClassDetails", "$")
+        // La moyenne JSON est remplacée par le lancer effectif des PV.
+        enemy.BaseValues.hitPoints = RollHitPoints(enemy.BaseValues.hitPointsRoll);
+
+        enemy.armorClassDetails = ReadArray(root, "armorClassDetails", "$")
             .Select((item, index) => new armorClassDetails
             {
                 type = ReadString(item, "type", $"$.armorClassDetails[{index}]"),
@@ -93,15 +106,15 @@ class Enemy_Root_Data
             })
             .ToArray();
 
-        savingThrows.SavingThrows = ReadObjectProperties(root, "savingThrows", "$");
-        skills.skills = ReadObjectProperties(root, "skills", "$");
-        damageVulnerabilities.damageVulnerabilities = ReadStringArray(root, "damageVulnerabilities", "$");
-        damageResistances.damageResistances = ReadStringArray(root, "damageResistances", "$");
-        damageImmunities.damageImmunities = ReadStringArray(root, "damageImmunities", "$");
-        conditionImmunities.conditionImmunities = ReadStringArray(root, "conditionImmunities", "$");
+        enemy.savingThrows.SavingThrows = ReadObjectProperties(root, "savingThrows", "$");
+        enemy.skills.skills = ReadObjectProperties(root, "skills", "$");
+        enemy.damageVulnerabilities.damageVulnerabilities = ReadStringArray(root, "damageVulnerabilities", "$");
+        enemy.damageResistances.damageResistances = ReadStringArray(root, "damageResistances", "$");
+        enemy.damageImmunities.damageImmunities = ReadStringArray(root, "damageImmunities", "$");
+        enemy.conditionImmunities.conditionImmunities = ReadStringArray(root, "conditionImmunities", "$");
 
         JsonElement sensesJson = GetProperty(root, "senses", "$");
-        senses = new Senses
+        enemy.senses = new Senses
         {
             darkvision = ReadInt32(sensesJson, "darkvision", "$.senses"),
             blindsight = ReadInt32(sensesJson, "blindsight", "$.senses"),
@@ -111,10 +124,10 @@ class Enemy_Root_Data
             blindBeyondRadius = GetProperty(sensesJson, "blindBeyondRadius", "$.senses").GetBoolean(),
             notes = ReadString(sensesJson, "notes", "$.senses")
         };
-        languages.languages = ReadStringArray(root, "languages", "$");
+        enemy.languages.languages = ReadStringArray(root, "languages", "$");
 
         JsonElement multiattackJson = GetProperty(root, "multiattack", "$");
-        multiattack = new Multiattack
+        enemy.multiattack = new Multiattack
         {
             description = ReadString(multiattackJson, "description", "$.multiattack"),
             sequences = ReadArray(multiattackJson, "sequences", "$.multiattack")
@@ -130,26 +143,42 @@ class Enemy_Root_Data
                 .ToList()
         };
 
-        attacks = ReadArray(root, "attacks", "$")
+        enemy.attacks = ReadArray(root, "attacks", "$")
             .Select((item, index) => ReadAttack(item, $"$.attacks[{index}]"))
             .ToArray();
-        actions = ReadArray(root, "actions", "$")
+        enemy.actions = ReadArray(root, "actions", "$")
             .Select((item, index) => ReadAction(item, $"$.actions[{index}]"))
             .ToArray();
-        abilities = ReadArray(root, "abilities", "$")
+        enemy.abilities = ReadArray(root, "abilities", "$")
             .Select((item, index) => ReadAbility(item, $"$.abilities[{index}]"))
             .ToArray();
-        reactions = ReadArray(root, "reactions", "$")
+        enemy.reactions = ReadArray(root, "reactions", "$")
             .Select((item, index) => ReadAction(item, $"$.reactions[{index}]", hasVariants: false))
             .ToArray();
-        legendaryActions = ReadArray(root, "legendaryActions", "$")
+        enemy.legendaryActions = ReadArray(root, "legendaryActions", "$")
             .Select((item, index) => ReadLegendaryAction(item, $"$.legendaryActions[{index}]"))
             .ToArray();
-        relatedForms = ReadStringArray(root, "relatedForms", "$");
-        spellcastings = abilities
+        enemy.relatedForms = ReadStringArray(root, "relatedForms", "$");
+        enemy.spellcastings = enemy.abilities
             .Select(ability => ability.spellcasting)
             .Where(spellcasting => spellcasting.spells.Length > 0)
             .ToArray();
+
+        return enemy;
+    }
+
+    private static int RollHitPoints(Dice hitPointsRoll)
+    {
+        int numberOfDice = int.Parse(hitPointsRoll.NumOfDice);
+        int dieValue = int.Parse(hitPointsRoll.DiceValue);
+        int hitPoints = int.Parse(hitPointsRoll.Mod);
+
+        for (int i = 0; i < numberOfDice; i++)
+        {
+            hitPoints += Random.Shared.Next(1, dieValue + 1);
+        }
+
+        return hitPoints;
     }
 
     private static Attack ReadAttack(JsonElement json, string path) => new()
@@ -402,14 +431,4 @@ class Enemy_Root_Data
             Mod = modifier
         };
     }
-}
-
-class baseValues
-{   
-    public Dice hitDice { get; set; } = new Dice();
-    public int hitPoints { get; set; } = 0;
-    public Dice hitPointsRoll { get; set; } = new Dice();
-    public int armorClass { get; set; } = 0;
-    public speed speed { get; set; } = new speed();
-    public carac carac { get; set; } = new carac();
 }

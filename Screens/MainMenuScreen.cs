@@ -87,7 +87,7 @@ public sealed class MainMenuScreen : IScreen
                 _manager.ReplaceTop(new NpcScreen(_manager));
                 break;
             case 4:
-                _manager.ReplaceTop(new PlaceholderScreen("Générateur d'Ennemi"));
+                _manager.ReplaceTop(new EnemyScreen(_manager));
                 break;
             case 5:
                 _manager.ReplaceTop(new PlaceholderScreen("Régie de Rencontre"));

@@ -226,41 +226,9 @@ public class Search
             .ToArray();
     }
 
-    public static void PrintAllFiles(string directoryPath)
-    {
-        string[] files = SearchEnemies("all", directoryPath);
-        foreach (string file in files)
-        {
-            Console.WriteLine(file);
-        }
-
-        Console.WriteLine($"{files.Length} fiches d'ennemis trouvées.");
-    }
-
     public static string[] SaveAllFilesToList(string directoryPath)
     {
         return SearchEnemies("all", directoryPath);
-    }
-
-    public static void PrintSearchResults(
-        string searchText,
-        string directoryPath,
-        EnemySearchFilters? filters = null)
-    {
-        string[] files = SearchEnemies(searchText, directoryPath, filters);
-        foreach (string file in files)
-        {
-            Console.WriteLine(file);
-        }
-
-        if (files.Length == 0)
-        {
-            string query = string.IsNullOrWhiteSpace(searchText) ? "les filtres indiqués" : $"« {searchText} » et les filtres indiqués";
-            Console.WriteLine($"Aucun ennemi ne correspond à {query}.");
-            return;
-        }
-
-        Console.WriteLine($"{files.Length} fiche(s) d'ennemi correspondante(s).");
     }
 
     private static bool MatchesFilters(string relativePath, string directoryPath, EnemySearchFilters filters)
