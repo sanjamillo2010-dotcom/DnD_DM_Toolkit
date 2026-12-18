@@ -45,7 +45,7 @@ internal static class DatabaseValidator
             DirectoryInfo? directory = new(startPath);
             while (directory is not null)
             {
-                string candidate = Path.Combine(directory.FullName, "conf", "Enemy_Database", "enemies");
+                string candidate = Path.Combine(directory.FullName, "conf", "Enemy_Generator", "Enemy_Database", "enemies");
                 if (Directory.Exists(candidate))
                 {
                     return candidate;
@@ -56,6 +56,6 @@ internal static class DatabaseValidator
         }
 
         throw new DirectoryNotFoundException(
-            "Impossible de trouver conf/Enemy_Database/enemies. Indiquez son chemin avec --validate-database.");
+            "Impossible de trouver conf/Enemy_Generator/Enemy_Database/enemies. Indiquez son chemin avec --validate-database.");
     }
 }

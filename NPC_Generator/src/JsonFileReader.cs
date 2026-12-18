@@ -9,7 +9,7 @@ internal static class JsonFileReader
 
     public static string[] ReadOptions(string fileName)
     {
-        var filePath = Path.Combine(AppContext.BaseDirectory, "conf", fileName);
+        var filePath = Path.Combine(AppContext.BaseDirectory, "conf", "NPC_Generator", fileName);
         var json = File.ReadAllText(filePath);
 
         return JsonSerializer.Deserialize<string[]>(json)
@@ -18,7 +18,7 @@ internal static class JsonFileReader
 
     public static WeightedOption[] ReadWeightedOptions(string fileName)
     {
-        var filePath = Path.Combine(AppContext.BaseDirectory, "conf", fileName);
+        var filePath = Path.Combine(AppContext.BaseDirectory, "conf", "NPC_Generator", fileName);
         var json = File.ReadAllText(filePath);
         var options = JsonSerializer.Deserialize<WeightedOption[]>(json)
             ?? throw new JsonException($"The JSON file '{fileName}' did not contain an array of weighted options.");
@@ -41,7 +41,7 @@ internal static class JsonFileReader
 
     public static PdfTheme ReadPdfTheme()
     {
-        var filePath = Path.Combine(AppContext.BaseDirectory, "conf", "theme.json");
+        var filePath = Path.Combine(AppContext.BaseDirectory, "conf", "NPC_Generator", "theme.json");
         var json = File.ReadAllText(filePath);
         var theme = JsonSerializer.Deserialize<PdfTheme>(json)
             ?? throw new JsonException("The theme configuration did not contain a valid object.");
@@ -58,7 +58,7 @@ internal static class JsonFileReader
 
     private static Dictionary<string, RaceProfile> ReadRaceProfiles()
     {
-        var filePath = Path.Combine(AppContext.BaseDirectory, "conf", "race_profiles.json");
+        var filePath = Path.Combine(AppContext.BaseDirectory, "conf", "NPC_Generator", "race_profiles.json");
         var json = File.ReadAllText(filePath);
         var profiles = JsonSerializer.Deserialize<Dictionary<string, RaceProfile>>(json)
             ?? throw new JsonException("The race profile configuration did not contain a valid object.");

@@ -37,6 +37,7 @@ publish_target() {
         --runtime "$runtime" \
         --self-contained true \
         --property:PublishSingleFile=true \
+        --property:IncludeNativeLibrariesForSelfExtract=true \
         --property:PublishReadyToRun=true \
         --output "$output_directory"
 

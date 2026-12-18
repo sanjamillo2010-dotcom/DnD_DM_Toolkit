@@ -57,8 +57,12 @@ Phase order = ship value early. Each phase ends with a working app.
 
 - **Phase 0 — Root project + shell.** One root csproj `DnD_DM_Toolkit.csproj`
   (MonoGame DesktopGL, net10.0, same pattern as `RPG_Game_UI/RPGGame.csproj`).
-  It globs all tool source folders (`**/*.cs`, excluding `Program.cs`,
-  `UI.cs`, `bin/`, `obj/`). No per-tool csproj. Single `conf/` at root.
+  Implemented as a **shell-only compile**: the root csproj has a
+  `<Compile Remove>` per tool folder, because tool sources still reference
+  their deleted `Program.*` members (`Program.options`, `ParseEnemyRequest`)
+  until their phase de-tangles them. Each phase adds its tool folder back
+  with a `<Compile Include>`. No per-tool csproj. Single `conf/` at root,
+  namespaced as `conf/<Tool>/`.
   Window 1280×720, Main Menu with 6 entries + Quit. Screen = class with
   `Update(input)` / `Draw(ui)`; a tiny `ScreenManager` stack handles
   Esc = back. The 6 `Program.Main` methods are dropped — the app `Main`
@@ -103,10 +107,13 @@ DnD_DM_Toolkit/
   Ideas.md, Big UI Update.md, README.md
 ```
 
-The root csproj `<Compile>` glob is `**/*.cs`, with `Remove` for the six
-`Program.cs` (dropped `Main`s) and `**/bin/**`, `**/obj/**`, and
-`**/Exports/**` (data, not code). Each tool folder keeps its layout but
-loses its `*.csproj`, `publish.sh`, `Program.cs`, and `UI.cs`.
+The root csproj starts shell-only: `Compile Remove` for each of the six
+tool folders (their sources still reference deleted `Program.*` members).
+Phases 2–5 flip each folder back on with a `<Compile Include>` once its
+console coupling is removed. `bin/`/`obj/` are already outside the SDK
+glob at the root level (each tool's stale `obj/` was deleted in Phase 0).
+Each tool folder keeps its layout but loses its `*.csproj`, `publish.sh`,
+`Program.cs`, and `UI.cs` (done in Phase 0).
 
 **Chosen approach (simple + no new repo):** one csproj at root, tool
 folders are source-only. No `<ProjectReference>`, no `ToolkitUI/`, no

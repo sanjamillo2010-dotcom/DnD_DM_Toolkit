@@ -4,49 +4,47 @@ Kit d'outils pour Maître du Donjon (D&D) : dés, rencontres, ennemis, PNJ,
 butin et facteur de puissance.
 
 **Conventions de nommage.** Les commandes, fichiers et noms techniques sont
-anglais (`DiceRoller`, `LootGenerator`, …). L'interface (console et future UI)
-est française. La traduction automatique viendra plus tard.
+anglais (`DiceRoller`, `LootGenerator`, …). L'interface (application) est
+française. La traduction automatique viendra plus tard.
 
-## Outils (console)
+## Application unique
 
-| Commande | Outil | Dossier |
-| --- | --- | --- |
-| `DiceRoller` | Lanceur de dés | `Dice_Roller/` |
-| `CRCalculator` | Calculateur de facteur de puissance | `CR_Calculator/` |
-| `EncounterRunner` | Préparation et suivi de combat | `Encouter_runner/` |
-| `EnemyGenerator` | Recherche et génération d'ennemis | `Enemy_Generator/` |
-| `LootGenerator` | Génération de butin par lieu | `Loot_Generator/` |
-| `NPCGenerator` | Génération de personnages non joueurs | `NPC_Generator/` |
+Une seule application graphique (MonoGame, 1280×720, style livre de règles
+D&D) réunit les six outils. Point d'entrée : `Program.cs`. Projet :
+`DnD_DM_Toolkit.csproj` à la racine — les dossiers d'outils ne contiennent
+que le code source, plus de projet par outil.
 
-Chaque outil affiche son aide avec `--help`.
+```
+DnD_DM_Toolkit/
+  DnD_DM_Toolkit.csproj   # le seul projet ; compile Core/ Ui/ Screens/ puis les outils
+  conf/                   # configuration unique, un sous-dossier par outil
+  Program.cs              # entrée de l'application
+  Core/  Ui/  Screens/    # bibliothèque UI intégrée
+  Dice_Roller/  CR_Calculator/  Loot_Generator/
+  NPC_Generator/  Enemy_Generator/  Encouter_runner/
+  PublishProfiles/
+```
+
+Lancer en développement :
+
+```
+dotnet run --project DnD_DM_Toolkit.csproj
+```
 
 ## Builds
 
-Exécutables autonomes (Linux x64, macOS arm64, Windows x64) dans
-`<Outil>/publish/<plateforme>/`. Reconstruire avec le `publish.sh` de
-chaque dossier de projet (requiert le SDK .NET 10).
+Exécutable autonome unique par plateforme (Linux x64, macOS arm64,
+Windows x64) dans `publish/<plateforme>/`. Reconstruire avec
+`PublishProfiles/publish.sh` (requiert le SDK .NET 10).
 
 Des versions pré-compilées sont jointes aux
 [releases GitHub](https://github.com/sanjamillo2010-dotcom/DnD_DM_Toolkit/releases).
 
-| Commande | Outil | Exécutable Linux |
-| --- | --- | --- |
-| `DiceRoller` | Lanceur de dés | `Dice_Roller/publish/linux/DiceRoller` |
-| `CRCalculator` | Calculateur de facteur de puissance | `CR_Calculator/publish/linux/CRCalculator` |
-| `EncounterRunner` | Préparation et suivi de combat | `Encouter_runner/publish/linux/EncounterRunner` |
-| `EnemyGenerator` | Recherche et génération d'ennemis | `Enemy_Generator/publish/linux/EnemyGenerator` |
-| `LootGenerator` | Génération de butin par lieu | `Loot_Generator/publish/linux/LootGenerator` |
-| `NPCGenerator` | Génération de personnages non joueurs | `NPC_Generator/publish/linux/NPCGenerator` |
-
-Pour reconstruire toutes les versions Linux, macOS et Windows, exécutez le
-`publish.sh` de chaque dossier de projet.
-
 ## Big UI Update
 
-Un plan pour réunir tous les outils dans une seule application graphique
-(MonoGame, style livre de règles D&D) se trouve dans
-[`Big UI Update.md`](./Big%20UI%20Update.md). Les outils console restent
-inchangés ; l'interface graphique réutilisera leur logique.
+Le plan de conversion outil par outil se trouve dans
+[`Big UI Update.md`](./Big%20UI%20Update.md). La v1.0 (six exécutables
+console, historique) reste téléchargeable sur GitHub.
 
 ## Idées
 

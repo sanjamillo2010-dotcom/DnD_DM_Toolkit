@@ -101,14 +101,13 @@ internal static class LootGenerator
     {
         var candidates = new[]
         {
-            Path.Combine(AppContext.BaseDirectory, "conf", "loot-tables.json"),
-            Path.Combine(Environment.CurrentDirectory, "conf", "loot-tables.json"),
-            Path.Combine(Environment.CurrentDirectory, "Loot_Generator", "conf", "loot-tables.json")
+            Path.Combine(AppContext.BaseDirectory, "conf", "Loot_Generator", "loot-tables.json"),
+            Path.Combine(Environment.CurrentDirectory, "conf", "Loot_Generator", "loot-tables.json")
         };
 
         var path = candidates.FirstOrDefault(File.Exists);
         return path ?? throw new FileNotFoundException(
-            "Cannot find conf/loot-tables.json. Keep the conf folder beside the executable or project.");
+            "Cannot find conf/Loot_Generator/loot-tables.json. Keep the conf folder beside the executable or project.");
     }
 
     public static void Export(LootReport report, string path)
