@@ -26,6 +26,7 @@ public sealed class MainMenuScreen : IScreen
     private readonly Core.ScreenManager _manager;
     private KeyboardState _previousKeyboard;
     private int _selection;
+    private int _hover = -1;
 
     public MainMenuScreen(Core.ScreenManager manager) => _manager = manager;
 
@@ -44,6 +45,26 @@ public sealed class MainMenuScreen : IScreen
         if (UiCanvas.Pressed(keyboard, _previousKeyboard, Keys.Enter))
         {
             Select(_selection);
+        }
+
+        // Mouse: hover moves the selection, click opens the tool.
+        var hoverIndex = -1;
+        for (var index = 0; index < Options.Length; index++)
+        {
+            if (input.Inside(Widgets.OptionRect(index, 640, 220, 58, 420)))
+            {
+                hoverIndex = index;
+                break;
+            }
+        }
+        _hover = hoverIndex;
+        if (hoverIndex >= 0)
+        {
+            _selection = hoverIndex;
+            if (input.LeftClicked())
+            {
+                Select(hoverIndex);
+            }
         }
 
         _previousKeyboard = keyboard;
@@ -80,7 +101,8 @@ public sealed class MainMenuScreen : IScreen
     public void Draw(UiCanvas canvas)
     {
         canvas.DrawText("Boîte à Outils du MJ", 640, 120, 4, Theme.Highlight);
-        canvas.DrawOptions(Options, _selection, 640, 220, 58, 2, 420);
+        canvas.DrawDivider(440, 160, 400);
+        canvas.Widgets.DrawOptions(Options, _selection, _hover, 640, 220, 58, 2, 420);
     }
 }
 
@@ -97,7 +119,7 @@ public sealed class PlaceholderScreen : IScreen
 
     public void Draw(UiCanvas canvas)
     {
-        canvas.DrawText(_title, 640, 120, 3, Theme.Highlight);
+        canvas.DrawTitle(_title);
         canvas.DrawText("En cours de construction", 640, 200, 2, Theme.Text);
         canvas.DrawText("Retour avec Esc", 640, 240, 2, Theme.Text);
     }
