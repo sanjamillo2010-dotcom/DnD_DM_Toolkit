@@ -84,7 +84,7 @@ public sealed class MainMenuScreen : IScreen
                 _manager.ReplaceTop(new PlaceholderScreen("Générateur de Butin"));
                 break;
             case 3:
-                _manager.ReplaceTop(new PlaceholderScreen("Générateur de PNJ"));
+                _manager.ReplaceTop(new NpcScreen(_manager));
                 break;
             case 4:
                 _manager.ReplaceTop(new PlaceholderScreen("Générateur d'Ennemi"));

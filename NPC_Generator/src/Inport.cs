@@ -3,7 +3,12 @@ using System.Text.Json.Serialization;
 
 namespace NPC_Generator;
 
-internal sealed class ImportedNpc
+/// <summary>
+/// The shape of an exported NPC file. Field names mirror <see cref="Npc"/> so the
+/// app's own exports round-trip; blank fields are optional so a partial export
+/// can be re-imported and completed with random values.
+/// </summary>
+public sealed class ImportedNpc
 {
     [JsonPropertyName("Name")]
     public string? Name { get; set; }
@@ -11,8 +16,8 @@ internal sealed class ImportedNpc
     [JsonPropertyName("Race")]
     public string? Race { get; set; }
 
-    [JsonPropertyName("Class")]
-    public string? Class { get; set; }
+    [JsonPropertyName("Classe")]
+    public string? Classe { get; set; }
 
     [JsonPropertyName("Apparence")]
     public string? Apparence { get; set; }
@@ -27,59 +32,30 @@ internal sealed class ImportedNpc
     public string? Intro { get; set; }
 }
 
-class Inport
+/// <summary>Pure NPC import: reads an exported .json file into an <see cref="Npc"/>. No console.</summary>
+public static class Inport
 {
-    public static void Inport_json()
+    /// <summary>
+    /// Read the NPC exported at <paramref name="filePath"/>. Blank fields are filled
+    /// with random values so the result is a complete <see cref="Npc"/>.
+    /// </summary>
+    public static Npc ImportNpc(string filePath)
     {
-        string filePath = Options.inport_file_path;
-        string fullPath = Path.GetFullPath(filePath);
-
-        var json = File.ReadAllText(fullPath);
-        var importedNpc = JsonSerializer.Deserialize<ImportedNpc>(json, new JsonSerializerOptions
+        var json = File.ReadAllText(Path.GetFullPath(filePath));
+        var imported = JsonSerializer.Deserialize<ImportedNpc>(json, new JsonSerializerOptions
         {
-            PropertyNameCaseInsensitive = true
+            PropertyNameCaseInsensitive = true,
         }) ?? throw new JsonException($"The JSON file '{filePath}' did not contain a valid NPC object.");
 
-        if (NPC_Options.is_name_random && !string.IsNullOrWhiteSpace(importedNpc.Name))
-        {
-            NPC_Options.name = importedNpc.Name;
-            NPC_Options.is_name_random = false;
-        }
+        var race = string.IsNullOrWhiteSpace(imported.Race) ? NpcGenerator.RandomRace() : imported.Race;
 
-        if (NPC_Options.is_race_random && !string.IsNullOrWhiteSpace(importedNpc.Race))
-        {
-            NPC_Options.race = importedNpc.Race;
-            NPC_Options.is_race_random = false;
-        }
-
-        if (NPC_Options.is_classe_random && !string.IsNullOrWhiteSpace(importedNpc.Class))
-        {
-            NPC_Options.classe = importedNpc.Class;
-            NPC_Options.is_classe_random = false;
-        }
-
-        if (NPC_Options.is_apparence_random && !string.IsNullOrWhiteSpace(importedNpc.Apparence))
-        {
-            NPC_Options.apparence = importedNpc.Apparence;
-            NPC_Options.is_apparence_random = false;
-        }
-
-        if (NPC_Options.is_perssonnality_random && !string.IsNullOrWhiteSpace(importedNpc.Perssonnality))
-        {
-            NPC_Options.perssonnality = importedNpc.Perssonnality;
-            NPC_Options.is_perssonnality_random = false;
-        }
-
-        if (NPC_Options.is_motivtion_random && !string.IsNullOrWhiteSpace(importedNpc.Motivtion))
-        {
-            NPC_Options.motivtion = importedNpc.Motivtion;
-            NPC_Options.is_motivtion_random = false;
-        }
-
-        if (NPC_Options.is_intro_random && !string.IsNullOrWhiteSpace(importedNpc.Intro))
-        {
-            NPC_Options.intro = importedNpc.Intro;
-            NPC_Options.is_intro_random = false;
-        }
+        return new Npc(
+            string.IsNullOrWhiteSpace(imported.Name) ? NpcGenerator.RandomName(race) : imported.Name,
+            race,
+            string.IsNullOrWhiteSpace(imported.Classe) ? NpcGenerator.RandomClasse() : imported.Classe,
+            string.IsNullOrWhiteSpace(imported.Apparence) ? NpcGenerator.RandomApparence(race) : imported.Apparence,
+            string.IsNullOrWhiteSpace(imported.Perssonnality) ? NpcGenerator.RandomPerssonnality(race) : imported.Perssonnality,
+            string.IsNullOrWhiteSpace(imported.Motivtion) ? NpcGenerator.RandomMotivtion() : imported.Motivtion,
+            string.IsNullOrWhiteSpace(imported.Intro) ? NpcGenerator.RandomIntro() : imported.Intro);
     }
 }

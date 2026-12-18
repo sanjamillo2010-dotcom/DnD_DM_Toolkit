@@ -22,8 +22,9 @@
   </PropertyGroup>
 
   <ItemGroup>
+    <!-- Data files next to the binary, the layout the tools' readers expect. -->
+    <None Include="conf/**/*" CopyToOutputDirectory="PreserveNewest" LinkBase="conf" />
     <Compile Remove="Loot_Generator/**/*.cs" />
-    <Compile Remove="NPC_Generator/**/*.cs" />
     <Compile Remove="Enemy_Generator/**/*.cs" />
     <Compile Remove="Encouter_runner/**/*.cs" />
   </ItemGroup>
@@ -34,7 +35,6 @@
   </ItemGroup>
 
   <!--
-    Phase 3:  <Compile Include="NPC_Generator/**/*.cs" />
     Phase 4:  <Compile Include="Enemy_Generator/**/*.cs" />
     Phase 5:  <Compile Include="Encouter_runner/**/*.cs" /> + <Compile Include="Loot_Generator/**/*.cs" />
   -->
